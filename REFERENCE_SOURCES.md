@@ -131,6 +131,16 @@ This document contains official links to LLM benchmark suites, leaderboards, and
 | 免费/无会员确认：文小言、腾讯元宝、DeepSeek、清言/AutoGLM | 新浪/AI Stack Nav 等 | 2025-04 ~ 2026-10 已核验（媒体/官方） |
 | 待核实项：小米 MiMo 四档、智谱清言会员档、讯飞 Token Plan 额度、混元 API | 单一二手来源 | 标记 `verified: 待核`，以 App 内/控制台为准 |
 
+## 硬件算力与规格（gpus.json）
+
+| 来源 | 用途与口径 | 核验情况 |
+| :--- | :--- | :--- |
+| [GetDeploying GPU models](https://getdeploying.com/dataset/gpu-models)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)） | `scripts/sync-gpu-compute.mjs` 拉取其 [GPU CSV](https://getdeploying.com/dataset/gpu-models/gpu-models.csv)，以显式别名、显存和形态匹配；提供稠密/稀疏算力、支持精度和厂商数据表链接 | 2026-12-06 快照：295 条硬件中匹配 83 条；未匹配项不做相似型号猜测 |
+| 厂商规格页 / 数据表 | 脚本 `CURATED` 人工修正 H100 PCIe/NVL、H200 NVL、V100S、MI300A、Gaudi 2/3 和部分 Intel Arc 等 15 条记录；每条均保留 URL | 2026-12-06；覆盖第三方同名字段，并标记为已核验 |
+| 同架构 / 同源精度倍率 | 脚本 `DERIVED`、`scale` 和 `sparsePair` 只补有明确依据的缺失值，前端以 `≈` 标识；推算值与已核验值互斥 | 不是厂商逐项公布值；无依据时保留 `—` |
+
+所有算力按稠密、不含结构化稀疏口径写入独立字段；FP16/BF16 采用 FP32 累加口径。`×` 表示无原生支持，`—` 表示未公布或未核验，两者都不是 0。FP64、FP32、TF32、FP16、BF16、FP8、FP4 使用 TFLOPS，INT8 使用 TOPS。更新命令为 `npm run gpu-compute`；离线复现使用 `node scripts/sync-gpu-compute.mjs --offline`，加 `--dry-run` 可不写回。
+
 ## 🗓 数据快照时间线
 
 | 数据集 | 快照日期 | 说明 |
@@ -140,8 +150,9 @@ This document contains official links to LLM benchmark suites, leaderboards, and
 | `data/models.json` Arena Elo | 2026-08-01（arena.ai 文本榜全量快照，386 个模型） | arena.ai 已改为 SSR 表格，脚本 `extract_arena_elo_data` 可直接解析（优先读 `.cache/model-sources/arena_text_leaderboard.json` 浏览器快照）；xhigh/max/high 等模式变体经 `ARENA_ELO_ALIASES` 映射到 API 基础模型；仅 gpt-5.1-codex-mini 仍为 2026-05-21 旧值（已下榜，记录中带警示备注） |
 | `data/agent-tools.json` 工具数据 | 2026-08-06：新增 Google Antigravity、腾讯 WorkBuddy；移除通义灵码（2026-05-20 升级为 Qoder CN），Qoder 更新为国产多模型支持；其余核验于 2026-08-06 / 2026-05-19 | 套餐价格随计划变化，使用前请抽查官方页；Windsurf 已并入 Cognition/Devin 统一订阅体系 |
 | `data/subscriptions.json` 国内订阅 | 2026-11-13（90 档 / 4 类 / 28 厂商） | 新收录：C 端助手、编程订阅、API 平台、算力租赁；各行带 source/asOf/verified，详见上方「国内订阅与算力价格」 |
+| `data/gpus.json` 浮点/整数算力 | 2026-12-06（295 条；83 条匹配公开数据集，15 条厂商规格人工修正） | 稠密/稀疏分列，含来源、已核验字段、推算字段与不支持标记；详见上方「硬件算力与规格」 |
 | `data/gpus.json` / `data/prices.json` GPU 价格 | 2026-08-05 新增 5 条（RTX 5060/RX 9060 XT/M4 Ultra/B300/MI325X）；其余为 2026-04~2026-05 人工报价快照 | 新增 GPU 价格为 MSRP，二手/市场价需另行更新 |
 | GitHub Stars | 2026-08-06 | 见上方 Agent Coding Tools 备注 |
 
 ---
-*Last Updated: 2026-09-26*
+*Last Updated: 2026-12-06*

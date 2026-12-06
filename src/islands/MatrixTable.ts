@@ -42,7 +42,7 @@ const state = {
   sortDirection: "desc" as SortDirection,
   globalSearch: "",
   rules: [] as FilterRule[],
-  compact: false,
+  compact: true,
   config: null as MatrixPageConfig | null,
   perfMax: null as PerfMax | null,
   autoHiddenCount: 0,

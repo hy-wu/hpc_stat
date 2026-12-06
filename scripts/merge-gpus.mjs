@@ -9,7 +9,10 @@ const SCHEMA_KEYS = [
   "id", "model", "vendor", "segment", "acceleratorType", "architecture", "gpuDie",
   "releaseDate", "processNode", "cudaCores", "tensorCores", "rtCores", "computeUnits",
   "vramGB", "memoryType", "memoryBusBit", "memoryClockGbps", "bandwidthGBs",
-  "fp32TFLOPS", "fp16TFLOPS", "bf16TFLOPS", "fp8TFLOPS", "int8TOPS",
+  "fp64TFLOPS", "fp64SparseTFLOPS", "fp32TFLOPS", "fp32SparseTFLOPS",
+  "tf32TFLOPS", "tf32SparseTFLOPS", "fp16TFLOPS", "fp16SparseTFLOPS",
+  "bf16TFLOPS", "bf16SparseTFLOPS", "fp8TFLOPS", "fp8SparseTFLOPS",
+  "fp4TFLOPS", "fp4SparseTFLOPS", "int8TOPS", "int8SparseTOPS",
   "powerW", "pcie", "nvlinkGBs", "msrpUSD", "priceUSD", "priceCNY", "priceUpdated",
   "availability", "softwareStack", "merchant", "source", "notes",
 ];

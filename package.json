@@ -9,7 +9,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check && tsc --noEmit",
-    "model-bridge": "node scripts/model-access-bridge.mjs"
+    "model-bridge": "node scripts/model-access-bridge.mjs",
+    "gpu-compute": "node scripts/sync-gpu-compute.mjs"
   },
   "keywords": [],
   "author": "",

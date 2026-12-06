@@ -45,6 +45,9 @@ export function matchesRules<T>(
     if (!expected) return true;
 
     if (field?.type === "number") {
+      if (actual == null || actual === "") {
+        return opts.invalidNumberBehavior === "pass";
+      }
       const left = Number(actual);
       const right = Number(expected);
       if (!Number.isFinite(left) || !Number.isFinite(right)) {

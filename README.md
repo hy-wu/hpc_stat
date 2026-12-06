@@ -16,6 +16,7 @@
 - 全局搜索：型号、架构、显存、备注等字段都会参与搜索。
 - 字段筛选：可添加多个条件，支持文本包含和数值比较。
 - 列设置：显示或隐藏任意字段。
+- 紧凑表格：所有表格默认使用紧凑模式，可切换的表格保留标准模式选项。
 - 价格更新：支持粘贴 JSON，或读取 `data/prices.json`。
 - 数据导入/导出：用 JSON 合并 GPU 数据，按 `id` 覆盖。
 - 本地持久化：导入和价格更新会保存到浏览器 `localStorage`。数据带种子版本号（`src/islands/FlatTable.ts` 的 `GPU_SEED_VERSION`），修改 `data/gpus.json` 种子数据后递增该值，旧缓存会被丢弃并重新加载最新种子。
@@ -75,6 +76,25 @@ npm run build
 ```bash
 npm run check
 ```
+
+## 硬件算力数据核验
+
+硬件页的 `data/gpus.json` 当前包含 295 条记录。2026-12-06 快照中，83 条通过显式型号别名、显存和形态匹配到 [GetDeploying GPU 数据集](https://getdeploying.com/dataset/gpu-models)，另对 H100/H200、MI300A、Gaudi、部分 Intel Arc 等 15 条记录使用厂商规格页人工修正。GetDeploying 数据按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用，具体规格来源和推算规则见 `scripts/sync-gpu-compute.mjs` 与 `REFERENCE_SOURCES.md`。
+
+在线拉取并写回硬件算力：
+
+```bash
+npm run gpu-compute
+```
+
+在线命令会把 CSV 缓存到 `.cache/gpu-models.csv`。使用已有缓存复现结果，或只检查而不写回：
+
+```bash
+node scripts/sync-gpu-compute.mjs --offline
+node scripts/sync-gpu-compute.mjs --offline --dry-run
+```
+
+脚本只匹配置信度足够的型号，不会把未匹配项强行映射到相近产品。FP64、FP32、TF32、FP16、BF16、FP8、FP4 和 INT8 均区分稠密与结构化稀疏列；稠密列不含稀疏加速，FP16/BF16 使用 FP32 累加口径。页面符号约定：`×` 表示无原生硬件支持，`—` 表示厂商未公布或尚未核验，`≈` 表示按同架构或同源倍率推算。未知和不支持值不会作为 0 参与派生指标或数值筛选。
 
 ## LLM 数据核验
 

@@ -215,10 +215,19 @@
     },
     {
       "key": "fp64TFLOPS",
-      "label": "FP64 TFLOPS",
+      "label": "FP64 稠密",
       "type": "number",
       "visible": false,
-      "heatmap": true
+      "heatmap": true,
+      "description": "FP64 稠密峰值 TFLOPS，不含结构化稀疏"
+    },
+    {
+      "key": "fp64SparseTFLOPS",
+      "label": "FP64 稀疏",
+      "type": "number",
+      "visible": false,
+      "heatmap": true,
+      "description": "FP64 结构化稀疏峰值 TFLOPS；× 表示无原生支持"
     },
     {
       "key": "fp64Ratio",
@@ -228,45 +237,99 @@
     },
     {
       "key": "fp32TFLOPS",
-      "label": "FP32 TFLOPS",
+      "label": "FP32 稠密",
       "type": "number",
       "visible": true,
-      "heatmap": true
+      "heatmap": true,
+      "description": "FP32 稠密峰值 TFLOPS，不含结构化稀疏"
+    },
+    {
+      "key": "fp32SparseTFLOPS",
+      "label": "FP32 稀疏",
+      "type": "number",
+      "visible": false,
+      "heatmap": true,
+      "description": "FP32 结构化稀疏峰值 TFLOPS；× 表示无原生支持"
     },
     {
       "key": "fp16TFLOPS",
-      "label": "FP16 TFLOPS",
+      "label": "FP16 稠密",
       "type": "number",
       "visible": true,
-      "heatmap": true
+      "heatmap": true,
+      "description": "FP16 矩阵稠密峰值 TFLOPS（FP32 累加口径），不含结构化稀疏"
+    },
+    {
+      "key": "fp16SparseTFLOPS",
+      "label": "FP16 稀疏",
+      "type": "number",
+      "visible": true,
+      "heatmap": true,
+      "description": "FP16 矩阵结构化稀疏峰值 TFLOPS；× 表示无原生稀疏加速"
     },
     {
       "key": "bf16TFLOPS",
-      "label": "BF16 TFLOPS",
+      "label": "BF16 稠密",
       "type": "number",
       "visible": true,
-      "heatmap": true
+      "heatmap": true,
+      "description": "BF16 矩阵稠密峰值 TFLOPS（FP32 累加口径），不含结构化稀疏"
+    },
+    {
+      "key": "bf16SparseTFLOPS",
+      "label": "BF16 稀疏",
+      "type": "number",
+      "visible": true,
+      "heatmap": true,
+      "description": "BF16 矩阵结构化稀疏峰值 TFLOPS；× 表示无原生稀疏加速"
     },
     {
       "key": "tf32TFLOPS",
-      "label": "TF32 TFLOPS",
+      "label": "TF32 稠密",
       "type": "number",
       "visible": false,
-      "heatmap": true
+      "heatmap": true,
+      "description": "TF32 矩阵稠密峰值 TFLOPS，不含结构化稀疏"
+    },
+    {
+      "key": "tf32SparseTFLOPS",
+      "label": "TF32 稀疏",
+      "type": "number",
+      "visible": false,
+      "heatmap": true,
+      "description": "TF32 矩阵结构化稀疏峰值 TFLOPS；× 表示无原生稀疏加速"
     },
     {
       "key": "fp8TFLOPS",
-      "label": "FP8 TFLOPS",
+      "label": "FP8 稠密",
       "type": "number",
       "visible": true,
-      "heatmap": true
+      "heatmap": true,
+      "description": "FP8 矩阵稠密峰值 TFLOPS，不含结构化稀疏"
+    },
+    {
+      "key": "fp8SparseTFLOPS",
+      "label": "FP8 稀疏",
+      "type": "number",
+      "visible": true,
+      "heatmap": true,
+      "description": "FP8 矩阵结构化稀疏峰值 TFLOPS；× 表示无原生稀疏加速"
     },
     {
       "key": "int8TOPS",
-      "label": "INT8 TOPS",
+      "label": "INT8 稠密",
       "type": "number",
       "visible": true,
-      "heatmap": true
+      "heatmap": true,
+      "description": "INT8 矩阵稠密峰值 TOPS，不含结构化稀疏"
+    },
+    {
+      "key": "int8SparseTOPS",
+      "label": "INT8 稀疏",
+      "type": "number",
+      "visible": true,
+      "heatmap": true,
+      "description": "INT8 矩阵结构化稀疏峰值 TOPS；× 表示无原生稀疏加速"
     },
     {
       "key": "int4TOPS",
@@ -276,12 +339,20 @@
       "heatmap": true
     },
     {
-      "key": "fp4TOPS",
-      "label": "FP4 TOPS",
+      "key": "fp4TFLOPS",
+      "label": "FP4 稠密",
       "type": "number",
       "visible": false,
       "heatmap": true,
-      "description": "FP4/MXFP4 张量核心吞吐（Blackwell 及以上支持）"
+      "description": "FP4/MXFP4/NVFP4 矩阵稠密峰值 TFLOPS，不含结构化稀疏"
+    },
+    {
+      "key": "fp4SparseTFLOPS",
+      "label": "FP4 稀疏",
+      "type": "number",
+      "visible": false,
+      "heatmap": true,
+      "description": "FP4/MXFP4/NVFP4 矩阵结构化稀疏峰值 TFLOPS；× 表示无原生稀疏加速"
     },
     {
       "key": "fp16PerWatt",
@@ -555,15 +626,23 @@
     "softwareStack",
     "sparsitySupport",
     "fp64TFLOPS",
+    "fp64SparseTFLOPS",
     "fp64Ratio",
     "fp32TFLOPS",
+    "fp32SparseTFLOPS",
     "fp16TFLOPS",
+    "fp16SparseTFLOPS",
     "bf16TFLOPS",
+    "bf16SparseTFLOPS",
     "tf32TFLOPS",
+    "tf32SparseTFLOPS",
     "fp8TFLOPS",
+    "fp8SparseTFLOPS",
     "int8TOPS",
+    "int8SparseTOPS",
     "int4TOPS",
-    "fp4TOPS",
+    "fp4TFLOPS",
+    "fp4SparseTFLOPS",
     "fp16PerWatt",
     "fp32PerWatt",
     "fp16PerDollar",
@@ -608,9 +687,13 @@
     "bandwidthGBs",
     "fp32TFLOPS",
     "fp16TFLOPS",
+    "fp16SparseTFLOPS",
     "bf16TFLOPS",
+    "bf16SparseTFLOPS",
     "fp8TFLOPS",
+    "fp8SparseTFLOPS",
     "int8TOPS",
+    "int8SparseTOPS",
     "powerW",
     "priceUSD",
     "priceCNY",

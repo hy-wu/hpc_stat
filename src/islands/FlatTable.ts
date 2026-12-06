@@ -87,7 +87,7 @@ const state = {
   sortDirection: "desc" as SortDirection,
   globalSearch: "",
   rules: [] as FilterRule[],
-  compact: false,
+  compact: true,
   config: null as FlatPageConfig | null,
   vendorLinks: {} as Record<string, string>,
 };
@@ -176,7 +176,7 @@ function getPageConfig(pageId: string): FlatPageConfig {
 }
 
 // ---- GPU localStorage merging ----
-const GPU_SEED_VERSION = 3;
+const GPU_SEED_VERSION = 4;
 const GPU_STORAGE_KEY = "unified-gpu-table-data";
 const GPU_STORAGE_VERSION_KEY = "unified-gpu-table-seed-version";
 
@@ -316,9 +316,34 @@ function gpuConfig(): FlatPageConfig {
     enrichRows: (rows) =>
       rows.map((gpu) => {
         const g = { ...gpu };
-        if (g.priceUSD && g.vramGB) g.pricePerGb = Number((Number(g.priceUSD) / Number(g.vramGB)).toFixed(2));
-        if (g.priceCNY && g.vramGB) g.cnyPerGb = Number((Number(g.priceCNY) / Number(g.vramGB)).toFixed(1));
-        if (g.fp16TFLOPS && g.powerW) g.tflopsPerWatt = Number((Number(g.fp16TFLOPS) / Number(g.powerW)).toFixed(4));
+        delete g.tflopsPerWatt;
+        const ratios: [string, string, string, number][] = [
+          ["pricePerGb", "priceUSD", "vramGB", 2],
+          ["cnyPerGb", "priceCNY", "vramGB", 1],
+          ["fp16PerWatt", "fp16TFLOPS", "powerW", 6],
+          ["fp32PerWatt", "fp32TFLOPS", "powerW", 6],
+          ["fp16PerDollar", "fp16TFLOPS", "priceUSD", 6],
+          ["fp16PerCny", "fp16TFLOPS", "priceCNY", 6],
+          ["fp32PerCny", "fp32TFLOPS", "priceCNY", 6],
+          ["int8PerCny", "int8TOPS", "priceCNY", 6],
+          ["bwPerDollar", "bandwidthGBs", "priceUSD", 4],
+          ["bwPerCny", "bandwidthGBs", "priceCNY", 4],
+          ["fp32PerDollar", "fp32TFLOPS", "priceUSD", 6],
+          ["vramPerDollar", "vramGB", "priceUSD", 6],
+          ["bwPerWatt", "bandwidthGBs", "powerW", 4],
+          ["fp16PjPerFlop", "powerW", "fp16TFLOPS", 6],
+          ["fp32PjPerFlop", "powerW", "fp32TFLOPS", 6],
+          ["int8PjPerOp", "powerW", "int8TOPS", 6],
+        ];
+        for (const [key, numeratorKey, denominatorKey, digits] of ratios) {
+          const numerator = Number(g[numeratorKey]);
+          const denominator = Number(g[denominatorKey]);
+          const valid = g[numeratorKey] != null && g[numeratorKey] !== ""
+            && g[denominatorKey] != null && g[denominatorKey] !== ""
+            && Number.isFinite(numerator) && numerator > 0
+            && Number.isFinite(denominator) && denominator > 0;
+          g[key] = valid ? Number((numerator / denominator).toFixed(digits)) : null;
+        }
         return g;
       }),
     postInit: gpuPostInit,
@@ -1012,7 +1037,13 @@ function formatCell(
   }
 
   if (val === null || val === undefined || val === "") {
-    return `<span class="unverified-cell" title="未核验或暂无数据">-</span>`;
+    const unsupported = Array.isArray(row.unsupportedComputeFields)
+      && row.unsupportedComputeFields.includes(field.key);
+    if (unsupported) {
+      const title = `无原生硬件支持，不代表无法运行相应量化模型${sourceTitle ? `；${sourceTitle}` : ""}`;
+      return `<span class="unsupported-cell ${cls}" title="${escapeAttr(title)}">×</span>`;
+    }
+    return `<span class="unverified-cell" title="厂商未公布或尚未核验">—</span>`;
   }
 
   // Vendor with link
@@ -1081,14 +1112,22 @@ function formatCell(
       else if (field.derived) displayStr = heatmapNum < 1 ? heatmapNum.toFixed(4) : heatmapNum.toFixed(3);
       else if (field.displayPrefix) displayStr = `${field.displayPrefix}${formatNumber(heatmapNum)}`;
       else displayStr = formatNumber(heatmapNum);
-      return `<div class="heatmap-container mini ${cls}" title="${escapeAttr(displayStr)}"><div class="heatmap-bar" style="width:${lengthPercent.toFixed(1)}%;background:${color}"></div><span class="heatmap-value">${escapeHtml(displayStr)}</span></div>`;
+      const estimated = Array.isArray(row.derivedComputeFields) && row.derivedComputeFields.includes(field.key);
+      if (estimated) displayStr = `≈${displayStr}`;
+      const title = estimated
+        ? `按同架构或同源精度倍率推算，非厂商逐项公布${sourceTitle ? `；${sourceTitle}` : ""}`
+        : verified ? sourceTitle || "已核验" : "未核验";
+      return `<div class="heatmap-container mini ${cls}" title="${escapeAttr(title)}"><div class="heatmap-bar" style="width:${lengthPercent.toFixed(1)}%;background:${color}"></div><span class="heatmap-value">${escapeHtml(displayStr)}</span></div>`;
     }
   }
 
   // Number type
   if (field.type === "number") {
-    if (typeof val === "number") return `<span class="${cls}" title="${verified ? escapeAttr(sourceTitle) : "未核验"}">${formatNumber(val)}</span>`;
-    return `<span class="${cls}" title="${verified ? escapeAttr(sourceTitle) : "未核验"}">${escapeHtml(String(val))}</span>`;
+    const estimated = Array.isArray(row.derivedComputeFields) && row.derivedComputeFields.includes(field.key);
+    const prefix = estimated ? "≈" : "";
+    const title = estimated ? "按同架构或同源精度倍率推算，非厂商逐项公布" : verified ? sourceTitle : "未核验";
+    if (typeof val === "number") return `<span class="${cls}" title="${escapeAttr(title)}">${prefix}${formatNumber(val)}</span>`;
+    return `<span class="${cls}" title="${escapeAttr(title)}">${prefix}${escapeHtml(String(val))}</span>`;
   }
 
   // Default: text
