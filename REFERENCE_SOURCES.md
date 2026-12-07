@@ -135,8 +135,11 @@ This document contains official links to LLM benchmark suites, leaderboards, and
 
 | 来源 | 用途与口径 | 核验情况 |
 | :--- | :--- | :--- |
-| [GetDeploying GPU models](https://getdeploying.com/dataset/gpu-models)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)） | `scripts/sync-gpu-compute.mjs` 拉取其 [GPU CSV](https://getdeploying.com/dataset/gpu-models/gpu-models.csv)，以显式别名、显存和形态匹配；提供稠密/稀疏算力、支持精度和厂商数据表链接 | 2026-12-06 快照：295 条硬件中匹配 83 条；未匹配项不做相似型号猜测 |
-| 厂商规格页 / 数据表 | 脚本 `CURATED` 人工修正 H100 PCIe/NVL、H200 NVL、V100S、MI300A、Gaudi 2/3 和部分 Intel Arc 等 15 条记录；每条均保留 URL | 2026-12-06；覆盖第三方同名字段，并标记为已核验 |
+| [GetDeploying GPU models](https://getdeploying.com/dataset/gpu-models)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)） | `scripts/sync-gpu-compute.mjs` 拉取其 [GPU CSV](https://getdeploying.com/dataset/gpu-models/gpu-models.csv)，以显式别名、显存和形态匹配；提供稠密/稀疏算力、支持精度和厂商数据表链接 | 2026-12-07 快照：298 条硬件中匹配 83 条；未匹配项不做相似型号猜测 |
+| 厂商规格页 / 数据表 | 脚本 `CURATED` 人工修正 H100 PCIe/NVL、H200 NVL、V100S、MI300A、Gaudi 2/3、Quadro GP100 和部分 Intel Arc 等 16 条记录；每条均保留 URL | 2026-12-07；覆盖第三方同名字段，并标记为已核验 |
+| CMP 原型、限制与社区解锁资料 | 首批 CMP 30/40/50/90/170HX 与 100HX-210。来源含 [NVIDIA CMP](https://www.nvidia.com/en-us/cmp/)、[2021 年 30/40HX 原型报道](https://wccftech.com/nvidia-cmp-30hx-and-40hx-confirmed-to-be-turing-based-and-not-ampere/)、[90HX 同板报道](https://wccftech.com/nvidia-geforce-rtx-3080-ti-rtx-3070-ti-rtx-3050-ti-cmp-90hx-cmp-50hx-graphics-cards-submitted-eec-palit/)、[2021 年 170HX/A100 报道](https://thinkcomputers.org/nvidia-cmp-170hx-cryptomining-card-with-164-mh-s-hash-rate-spotted/)、[100HX-210/GV100 报道](https://videocardz.com/newz/nvidia-cmp-100hx-crypto-mining-card-spotted-features-volta-gv100-gpu) 与 [170HX 社区文档](https://it-still-boots.github.io/cmp-170hx-docs/)；逐行 `unlockSources` 标明性质 | 2026-12-07；原型仅表示架构/功能上限，不等于可完整解锁；社区结果不改写原厂算力 |
+| Quadro GP100 | [NVIDIA 官方数据表](https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/productspage/quadro/quadro-desktop/quadro-pascal-gp100-data-sheet-us-nv-704562-r1.pdf)、[丽台规格页](https://www.leadtek.com/eng/products/workstation_graphics(2)/NVIDIA_Quadro_GP100(10776)/detail) 与 [TechPowerUp 条目](https://www.techpowerup.com/gpu-specs/quadro-gp100.c2994) | 2026-12-07；官方 FP64/FP32/FP16 为 5.2/10.3/20.7 TFLOPS，FP16 是 CUDA 矢量吞吐而非 Tensor Core；双卡 NVLink 按 80 GB/s 双向口径 |
+| DRIVE PG199 / DRIVE A100 | [TechPowerUp 条目](https://www.techpowerup.com/gpu-specs/drive-pg199-prod.c3967) 与 [nvidia-smi 实机记录](https://forums.servethehome.com/index.php?threads/automotive-a100-sxm2-for-fsd-nvidia-drive-a100.43196/page-4) 交叉核验 6144 CUDA、96 SM、1260 MHz、32GB/4096-bit；[四卡实机记录](https://leikoe.github.io/posts/automotive-gpu-maxxxing) 补充 SXM2、散热、供电和 NVLink 限制；[社区硬件文档](https://github.com/GypsumLabs/cmp170hx-zh/blob/main/docs/hardware/board-and-variants.md) 记录一次失败解锁 | 2026-12-07；FP64/FP32 采用第三方理论值，Tensor 与稀疏值按 GA100 每 SM 吞吐推算并显示 `≈`；DRIVE AGX 的 INT8 900 TOPS 未注明稀疏口径，只写入备注 |
 | 同架构 / 同源精度倍率 | 脚本 `DERIVED`、`scale` 和 `sparsePair` 只补有明确依据的缺失值，前端以 `≈` 标识；推算值与已核验值互斥 | 不是厂商逐项公布值；无依据时保留 `—` |
 
 所有算力按稠密、不含结构化稀疏口径写入独立字段；FP16/BF16 采用 FP32 累加口径。`×` 表示无原生支持，`—` 表示未公布或未核验，两者都不是 0。FP64、FP32、TF32、FP16、BF16、FP8、FP4 使用 TFLOPS，INT8 使用 TOPS。更新命令为 `npm run gpu-compute`；离线复现使用 `node scripts/sync-gpu-compute.mjs --offline`，加 `--dry-run` 可不写回。
@@ -150,9 +153,9 @@ This document contains official links to LLM benchmark suites, leaderboards, and
 | `data/models.json` Arena Elo | 2026-08-01（arena.ai 文本榜全量快照，386 个模型） | arena.ai 已改为 SSR 表格，脚本 `extract_arena_elo_data` 可直接解析（优先读 `.cache/model-sources/arena_text_leaderboard.json` 浏览器快照）；xhigh/max/high 等模式变体经 `ARENA_ELO_ALIASES` 映射到 API 基础模型；仅 gpt-5.1-codex-mini 仍为 2026-05-21 旧值（已下榜，记录中带警示备注） |
 | `data/agent-tools.json` 工具数据 | 2026-08-06：新增 Google Antigravity、腾讯 WorkBuddy；移除通义灵码（2026-05-20 升级为 Qoder CN），Qoder 更新为国产多模型支持；其余核验于 2026-08-06 / 2026-05-19 | 套餐价格随计划变化，使用前请抽查官方页；Windsurf 已并入 Cognition/Devin 统一订阅体系 |
 | `data/subscriptions.json` 国内订阅 | 2026-11-13（90 档 / 4 类 / 28 厂商） | 新收录：C 端助手、编程订阅、API 平台、算力租赁；各行带 source/asOf/verified，详见上方「国内订阅与算力价格」 |
-| `data/gpus.json` 浮点/整数算力 | 2026-12-06（295 条；83 条匹配公开数据集，15 条厂商规格人工修正） | 稠密/稀疏分列，含来源、已核验字段、推算字段与不支持标记；详见上方「硬件算力与规格」 |
+| `data/gpus.json` 浮点/整数算力 | 2026-12-07（296 条；83 条匹配公开数据集，15 条厂商规格人工修正） | 稠密/稀疏分列，含来源、已核验字段、推算字段与不支持标记；详见上方「硬件算力与规格」 |
 | `data/gpus.json` / `data/prices.json` GPU 价格 | 2026-08-05 新增 5 条（RTX 5060/RX 9060 XT/M4 Ultra/B300/MI325X）；其余为 2026-04~2026-05 人工报价快照 | 新增 GPU 价格为 MSRP，二手/市场价需另行更新 |
 | GitHub Stars | 2026-08-06 | 见上方 Agent Coding Tools 备注 |
 
 ---
-*Last Updated: 2026-12-06*
+*Last Updated: 2026-12-07*

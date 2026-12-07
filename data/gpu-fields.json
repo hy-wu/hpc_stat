@@ -214,6 +214,40 @@
       "visible": false
     },
     {
+      "key": "hardwareLimits",
+      "label": "限制 / 屏蔽",
+      "type": "tag-list",
+      "visible": true,
+      "description": "原厂或板卡客观限制；— 表示尚未整理，不代表没有限制"
+    },
+    {
+      "key": "unlockPrototype",
+      "label": "屏蔽原型 / 上限",
+      "type": "text",
+      "visible": true,
+      "description": "同芯片或同板原型，用于说明架构与功能上限；不承诺可恢复原型全部规格"
+    },
+    {
+      "key": "unlockCeiling",
+      "label": "解锁上限说明",
+      "type": "text",
+      "visible": false,
+      "description": "原型参照与实际硬件边界的说明"
+    },
+    {
+      "key": "unlockNotes",
+      "label": "解锁观察",
+      "type": "text",
+      "visible": false,
+      "description": "社区或媒体报告的解锁观察，不写回原厂算力字段"
+    },
+    {
+      "key": "unlockCheckedAt",
+      "label": "原型核验日期",
+      "type": "date",
+      "visible": false
+    },
+    {
       "key": "fp64TFLOPS",
       "label": "FP64 稠密",
       "type": "number",
@@ -625,6 +659,11 @@
     "computeCapability",
     "softwareStack",
     "sparsitySupport",
+    "hardwareLimits",
+    "unlockPrototype",
+    "unlockCeiling",
+    "unlockNotes",
+    "unlockCheckedAt",
     "fp64TFLOPS",
     "fp64SparseTFLOPS",
     "fp64Ratio",
@@ -710,6 +749,8 @@
     "priceUpdated",
     "availability",
     "softwareStack",
+    "hardwareLimits",
+    "unlockPrototype",
     "notes"
   ]
 }

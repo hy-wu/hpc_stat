@@ -51,7 +51,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -330,7 +330,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -412,7 +412,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -496,7 +496,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -584,7 +584,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -731,7 +731,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -816,7 +816,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -898,7 +898,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -1083,7 +1083,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -1166,7 +1166,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -1516,7 +1516,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -1596,7 +1596,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -1677,7 +1677,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -1758,7 +1758,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -1841,7 +1841,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -1986,7 +1986,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -2131,7 +2131,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -2216,7 +2216,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -2301,7 +2301,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -2386,7 +2386,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -2471,7 +2471,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -2504,62 +2504,90 @@
     "model": "NVIDIA CMP 40HX",
     "vendor": "NVIDIA",
     "segment": "Mining",
-    "architecture": "Ampere",
+    "architecture": "Turing",
     "releaseDate": "2021-05-18",
     "processNode": "Samsung 8N",
-    "cudaCores": 3584,
-    "tensorCores": 112,
+    "cudaCores": 2176,
+    "tensorCores": 272,
     "rtCores": null,
-    "computeUnits": 28,
+    "computeUnits": 34,
     "vramGB": 8,
     "memoryType": "GDDR6",
-    "memoryBusBit": 192,
-    "bandwidthGBs": 336,
-    "fp32TFLOPS": 12.5,
-    "fp16TFLOPS": 25,
-    "bf16TFLOPS": 25,
+    "memoryBusBit": 256,
+    "bandwidthGBs": 448,
+    "fp32TFLOPS": 7.181,
+    "fp16TFLOPS": 28.724,
+    "bf16TFLOPS": null,
     "fp8TFLOPS": null,
-    "int8TOPS": 100,
+    "int8TOPS": 114.896,
     "powerW": 185,
-    "pcie": "PCIe 4.0 x16",
+    "pcie": "PCIe 1.0 x4",
     "nvlinkGBs": null,
     "msrpUSD": null,
     "priceUSD": 53,
     "priceUpdated": "2026-08-26",
     "merchant": "goofish",
     "source": "https://www.nvidia.com/en-us/cmp/",
-    "notes": "专用挖矿卡（GA106）；无显示输出；矿难后大量流入二手市场；Tensor Core 支持推理。 LLM分析¥380(样本20,置信high):20条均为华硕CMP40HX 8G挖矿/算力卡且功能正常(¥350-415)，取中位380，群极紧密",
+    "notes": "TU106 挖矿卡，无显示输出；规格按 TechPowerUp 条目校正。 LLM分析¥380(样本20,置信high):20条均为华硕CMP40HX 8G挖矿/算力卡且功能正常(¥350-415)，取中位380，群极紧密",
     "priceCNY": 380,
-    "fp64TFLOPS": 0.195313,
+    "fp64TFLOPS": 0.224406,
     "fp64SparseTFLOPS": null,
     "fp32SparseTFLOPS": null,
-    "tf32TFLOPS": 12.5,
-    "tf32SparseTFLOPS": 25,
-    "fp16SparseTFLOPS": 50,
-    "bf16SparseTFLOPS": 50,
+    "tf32TFLOPS": null,
+    "tf32SparseTFLOPS": null,
+    "fp16SparseTFLOPS": null,
+    "bf16SparseTFLOPS": null,
     "fp8SparseTFLOPS": null,
     "fp4TFLOPS": null,
     "fp4SparseTFLOPS": null,
-    "int8SparseTOPS": 200,
+    "int8SparseTOPS": null,
     "derivedComputeFields": [
+      "fp16TFLOPS",
+      "fp64TFLOPS",
+      "int8TOPS"
+    ],
+    "unsupportedComputeFields": [
       "bf16SparseTFLOPS",
       "bf16TFLOPS",
       "fp16SparseTFLOPS",
-      "fp16TFLOPS",
-      "fp64TFLOPS",
-      "int8SparseTOPS",
-      "int8TOPS",
-      "tf32SparseTFLOPS",
-      "tf32TFLOPS"
-    ],
-    "unsupportedComputeFields": [
       "fp32SparseTFLOPS",
       "fp4SparseTFLOPS",
       "fp4TFLOPS",
       "fp64SparseTFLOPS",
       "fp8SparseTFLOPS",
-      "fp8TFLOPS"
-    ]
+      "fp8TFLOPS",
+      "int8SparseTOPS",
+      "tf32SparseTFLOPS",
+      "tf32TFLOPS"
+    ],
+    "gpuDie": "TU106-100-A1",
+    "memoryClockGbps": 14,
+    "hardwareLimits": [
+      "无显示输出",
+      "无图形渲染路径",
+      "PCIe 1.0 x4",
+      "较低核心电压/频率"
+    ],
+    "unlockPrototype": "RTX 2060 Super（TU106）",
+    "unlockCeiling": "TU106 / RTX 2060 Super 为同芯片参照；2176 CUDA、8GB/256-bit 与 PCIe 限制仍按 CMP 实际硬件。",
+    "unlockSources": [
+      {
+        "label": "Wccftech：CMP 30HX/40HX 的 Turing 原型（2021-02-25）",
+        "url": "https://wccftech.com/nvidia-cmp-30hx-and-40hx-confirmed-to-be-turing-based-and-not-ampere/",
+        "kind": "同期媒体"
+      },
+      {
+        "label": "TechPowerUp CMP 40HX 规格",
+        "url": "https://www.techpowerup.com/gpu-specs/cmp-40hx.c3781",
+        "kind": "规格数据库"
+      },
+      {
+        "label": "NVIDIA CMP 官方产品说明",
+        "url": "https://www.nvidia.com/en-us/cmp/",
+        "kind": "厂商资料"
+      }
+    ],
+    "unlockCheckedAt": "2026-12-07"
   },
   {
     "id": "nvidia-p106-100",
@@ -2741,7 +2769,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16TFLOPS",
         "fp16TFLOPS",
@@ -2827,7 +2855,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16TFLOPS",
         "fp16TFLOPS",
@@ -2913,7 +2941,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16TFLOPS",
         "fp16TFLOPS",
@@ -3055,7 +3083,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -3206,7 +3234,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "int8TOPS"
       ],
@@ -3280,7 +3308,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "fp32TFLOPS",
         "int8TOPS"
@@ -3942,7 +3970,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -7930,7 +7958,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -8013,7 +8041,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -8153,7 +8181,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -8233,7 +8261,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -8593,7 +8621,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -8687,7 +8715,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -8780,7 +8808,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -8937,7 +8965,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -9026,7 +9054,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -9116,7 +9144,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -9206,7 +9234,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -9296,7 +9324,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -9386,7 +9414,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -9471,7 +9499,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -9688,7 +9716,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -9776,7 +9804,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -9868,7 +9896,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16TFLOPS",
         "fp16TFLOPS",
@@ -9950,7 +9978,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -10042,7 +10070,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -10132,7 +10160,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -10222,7 +10250,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -10306,7 +10334,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -10391,7 +10419,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -10478,7 +10506,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -10566,7 +10594,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -10654,7 +10682,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -10742,7 +10770,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -10830,7 +10858,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -10918,7 +10946,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -11008,7 +11036,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -11165,7 +11193,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -11255,7 +11283,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -11345,7 +11373,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -11435,7 +11463,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -11529,7 +11557,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -11690,7 +11718,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -11851,7 +11879,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -11945,7 +11973,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -12040,7 +12068,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -12136,7 +12164,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -12232,7 +12260,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -12328,7 +12356,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -12425,7 +12453,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -12521,7 +12549,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -12617,7 +12645,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -12713,7 +12741,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -12809,7 +12837,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -12905,7 +12933,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -14427,7 +14455,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16TFLOPS",
         "fp16TFLOPS",
@@ -14517,7 +14545,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16TFLOPS",
         "fp16TFLOPS",
@@ -14601,7 +14629,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -15212,7 +15240,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "int8TOPS"
       ],
@@ -15291,7 +15319,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "int8TOPS"
       ],
@@ -15370,7 +15398,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "int8TOPS"
       ],
@@ -15449,7 +15477,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "fp32TFLOPS",
         "int8TOPS"
@@ -15519,7 +15547,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16TFLOPS",
         "fp16TFLOPS",
@@ -15597,7 +15625,7 @@
     "unsupportedComputeFields": [],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16TFLOPS",
         "fp16TFLOPS",
@@ -15714,7 +15742,7 @@
   {
     "id": "biren-br104",
     "model": "Biren BR104",
-    "vendor": "Biren",
+    "vendor": "壁仞科技",
     "segment": "Data Center",
     "acceleratorType": "GPGPU",
     "architecture": "Biren BIRENSUPA",
@@ -15764,7 +15792,7 @@
   {
     "id": "iluvatar-corex-ti60",
     "model": "Iluvatar CoreX TI60",
-    "vendor": "Iluvatar CoreX",
+    "vendor": "天数智芯",
     "segment": "Data Center",
     "acceleratorType": "GPGPU",
     "architecture": "Tiangai TI60",
@@ -15814,7 +15842,7 @@
   {
     "id": "baidu-kunlun2-r200",
     "model": "Baidu Kunlun 2 R200",
-    "vendor": "Baidu",
+    "vendor": "百度",
     "segment": "Data Center",
     "acceleratorType": "NPU",
     "architecture": "Kunlun XPU 2",
@@ -15868,25 +15896,25 @@
     "segment": "Mining",
     "acceleratorType": null,
     "architecture": "Turing",
-    "gpuDie": null,
+    "gpuDie": "TU116-100-A1",
     "releaseDate": "2021-02-01",
     "processNode": "TSMC 12N",
     "cudaCores": 1408,
     "tensorCores": null,
     "rtCores": null,
-    "computeUnits": null,
+    "computeUnits": 22,
     "vramGB": 6,
     "memoryType": "GDDR6",
     "memoryBusBit": 192,
-    "memoryClockGbps": null,
-    "bandwidthGBs": 288,
-    "fp32TFLOPS": 2.6,
-    "fp16TFLOPS": 5.2,
+    "memoryClockGbps": 14,
+    "bandwidthGBs": 336,
+    "fp32TFLOPS": 5.027,
+    "fp16TFLOPS": 10.054,
     "bf16TFLOPS": null,
     "fp8TFLOPS": null,
     "int8TOPS": null,
     "powerW": 125,
-    "pcie": "PCIe 3.0 x16",
+    "pcie": "PCIe 1.0 x4",
     "nvlinkGBs": null,
     "msrpUSD": null,
     "priceUSD": 31,
@@ -15896,8 +15924,8 @@
     "softwareStack": null,
     "merchant": "goofish",
     "source": null,
-    "notes": "TU116-based mining card, no display output; fp32 est. LLM分析¥219(样本20,置信high):20条均为CMP 30HX矿卡现货，报价159-268，集中在180-268区间，中位数219元。",
-    "fp64TFLOPS": 0.08125,
+    "notes": "TU116 挖矿卡，无显示输出；规格按 TechPowerUp 条目校正。 LLM分析¥219(样本20,置信high):20条均为CMP 30HX矿卡现货，报价159-268，集中在180-268区间，中位数219元。",
+    "fp64TFLOPS": 0.157094,
     "fp64SparseTFLOPS": null,
     "fp32SparseTFLOPS": null,
     "tf32TFLOPS": null,
@@ -15925,7 +15953,33 @@
       "int8SparseTOPS",
       "tf32SparseTFLOPS",
       "tf32TFLOPS"
-    ]
+    ],
+    "hardwareLimits": [
+      "无显示输出",
+      "无图形渲染路径",
+      "PCIe 1.0 x4",
+      "较低核心电压/频率"
+    ],
+    "unlockPrototype": "GTX 1660 Super（TU116）",
+    "unlockCeiling": "TU116 / GTX 1660 Super 为同芯片参照；只说明架构与功能边界，不代表显示输出、PCIe 或频率可恢复。",
+    "unlockSources": [
+      {
+        "label": "Wccftech：CMP 30HX/40HX 的 Turing 原型（2021-02-25）",
+        "url": "https://wccftech.com/nvidia-cmp-30hx-and-40hx-confirmed-to-be-turing-based-and-not-ampere/",
+        "kind": "同期媒体"
+      },
+      {
+        "label": "TechPowerUp CMP 30HX 规格",
+        "url": "https://www.techpowerup.com/gpu-specs/cmp-30hx.c3780",
+        "kind": "规格数据库"
+      },
+      {
+        "label": "NVIDIA CMP 官方产品说明",
+        "url": "https://www.nvidia.com/en-us/cmp/",
+        "kind": "厂商资料"
+      }
+    ],
+    "unlockCheckedAt": "2026-12-07"
   },
   {
     "id": "nvidia-cmp-50hx",
@@ -15934,25 +15988,25 @@
     "segment": "Mining",
     "acceleratorType": null,
     "architecture": "Turing",
-    "gpuDie": null,
+    "gpuDie": "TU102-100-A1",
     "releaseDate": "2021-03-01",
     "processNode": "TSMC 12N",
     "cudaCores": 3584,
-    "tensorCores": null,
+    "tensorCores": 448,
     "rtCores": null,
-    "computeUnits": null,
+    "computeUnits": 56,
     "vramGB": 10,
     "memoryType": "GDDR6",
     "memoryBusBit": 320,
-    "memoryClockGbps": null,
-    "bandwidthGBs": 640,
-    "fp32TFLOPS": 11.6,
-    "fp16TFLOPS": 23.2,
+    "memoryClockGbps": 14,
+    "bandwidthGBs": 560,
+    "fp32TFLOPS": 11.07,
+    "fp16TFLOPS": 44.28,
     "bf16TFLOPS": null,
     "fp8TFLOPS": null,
-    "int8TOPS": null,
+    "int8TOPS": 177.12,
     "powerW": 250,
-    "pcie": "PCIe 3.0 x16",
+    "pcie": "PCIe 1.0 x4",
     "nvlinkGBs": null,
     "msrpUSD": null,
     "priceUSD": 70,
@@ -15962,8 +16016,8 @@
     "softwareStack": null,
     "merchant": "goofish",
     "source": null,
-    "notes": "TU102-based mining card, no display output; specs est. LLM分析¥500(样本11,置信high):11条真卡（剔除3条故障卡及多条整机/异型号），报价380/440/450/458/499.9x2/501/580/600/699/750，主簇380-600，中位数约500。",
-    "fp64TFLOPS": 0.3625,
+    "notes": "TU102 挖矿卡，无显示输出；规格按 TechPowerUp 条目校正。 LLM分析¥500(样本11,置信high):11条真卡（剔除3条故障卡及多条整机/异型号），报价380/440/450/458/499.9x2/501/580/600/699/750，主簇380-600，中位数约500。",
+    "fp64TFLOPS": 0.345938,
     "fp64SparseTFLOPS": null,
     "fp32SparseTFLOPS": null,
     "tf32TFLOPS": null,
@@ -15976,7 +16030,8 @@
     "int8SparseTOPS": null,
     "derivedComputeFields": [
       "fp16TFLOPS",
-      "fp64TFLOPS"
+      "fp64TFLOPS",
+      "int8TOPS"
     ],
     "unsupportedComputeFields": [
       "bf16SparseTFLOPS",
@@ -15991,7 +16046,34 @@
       "int8SparseTOPS",
       "tf32SparseTFLOPS",
       "tf32TFLOPS"
-    ]
+    ],
+    "hardwareLimits": [
+      "无显示输出",
+      "无图形渲染路径",
+      "PCIe 1.0 x4",
+      "3584 CUDA / 10GB"
+    ],
+    "unlockPrototype": "RTX 2080 Ti（TU102 上限）",
+    "unlockCeiling": "TU102 系列上限可参照 RTX 2080 Ti；CMP 50HX 仅启用 3584 CUDA，10GB/320-bit、PCIe 与图形功能不等同原型。",
+    "unlockNotes": "社区已有图形与驱动改造讨论，但本记录不把个案视为普遍可解锁。",
+    "unlockSources": [
+      {
+        "label": "The FPS Review：CMP 50HX 与 RTX 2080 Ti / TU102（2021-06-24）",
+        "url": "https://www.thefpsreview.com/2021/06/24/msi-lists-cmp-50hx-miner/",
+        "kind": "同期媒体"
+      },
+      {
+        "label": "TechPowerUp CMP 50HX 规格",
+        "url": "https://www.techpowerup.com/gpu-specs/cmp-50hx.c3782",
+        "kind": "规格数据库"
+      },
+      {
+        "label": "NVIDIA CMP 官方产品说明",
+        "url": "https://www.nvidia.com/en-us/cmp/",
+        "kind": "厂商资料"
+      }
+    ],
+    "unlockCheckedAt": "2026-12-07"
   },
   {
     "id": "nvidia-cmp-90hx",
@@ -16000,25 +16082,25 @@
     "segment": "Mining",
     "acceleratorType": null,
     "architecture": "Ampere",
-    "gpuDie": null,
+    "gpuDie": "GA102-100-A1",
     "releaseDate": "2021-06-01",
     "processNode": "Samsung 8N",
-    "cudaCores": 6656,
-    "tensorCores": null,
+    "cudaCores": 6400,
+    "tensorCores": 200,
     "rtCores": null,
-    "computeUnits": null,
+    "computeUnits": 50,
     "vramGB": 10,
-    "memoryType": "GDDR6",
+    "memoryType": "GDDR6X",
     "memoryBusBit": 320,
-    "memoryClockGbps": null,
-    "bandwidthGBs": 640,
-    "fp32TFLOPS": 26,
-    "fp16TFLOPS": 52,
-    "bf16TFLOPS": 52,
+    "memoryClockGbps": 19,
+    "bandwidthGBs": 760.3,
+    "fp32TFLOPS": 21.888,
+    "fp16TFLOPS": 43.776,
+    "bf16TFLOPS": 43.776,
     "fp8TFLOPS": null,
-    "int8TOPS": 208,
-    "powerW": 350,
-    "pcie": "PCIe 4.0 x16",
+    "int8TOPS": 175.104,
+    "powerW": 320,
+    "pcie": "PCIe 1.0 x4",
     "nvlinkGBs": null,
     "msrpUSD": null,
     "priceUSD": null,
@@ -16028,18 +16110,18 @@
     "softwareStack": null,
     "merchant": "",
     "source": null,
-    "notes": "GA102-based mining card, no display output; specs est. 无有效搜索结果 市场参考价¥3200(矿卡) 市场参考价¥3200(矿卡,goofish无有效listing) 核验:唯一listing为收购广告¥304,修正为市场参考价¥2000 LLM判定:无真实listing(原闲鱼价为配件/钓饵)",
-    "fp64TFLOPS": 0.40625,
+    "notes": "GA102/PG132 挖矿卡，无显示输出；规格按 TechPowerUp 条目校正。 无有效搜索结果 市场参考价¥3200(矿卡) 市场参考价¥3200(矿卡,goofish无有效listing) 核验:唯一listing为收购广告¥304,修正为市场参考价¥2000 LLM判定:无真实listing(原闲鱼价为配件/钓饵)",
+    "fp64TFLOPS": 0.342,
     "fp64SparseTFLOPS": null,
     "fp32SparseTFLOPS": null,
-    "tf32TFLOPS": 26,
-    "tf32SparseTFLOPS": 52,
-    "fp16SparseTFLOPS": 104,
-    "bf16SparseTFLOPS": 104,
+    "tf32TFLOPS": 21.888,
+    "tf32SparseTFLOPS": 43.776,
+    "fp16SparseTFLOPS": 87.552,
+    "bf16SparseTFLOPS": 87.552,
     "fp8SparseTFLOPS": null,
     "fp4TFLOPS": null,
     "fp4SparseTFLOPS": null,
-    "int8SparseTOPS": 416,
+    "int8SparseTOPS": 350.208,
     "derivedComputeFields": [
       "bf16SparseTFLOPS",
       "bf16TFLOPS",
@@ -16058,7 +16140,33 @@
       "fp64SparseTFLOPS",
       "fp8SparseTFLOPS",
       "fp8TFLOPS"
-    ]
+    ],
+    "hardwareLimits": [
+      "无显示输出",
+      "无图形渲染路径",
+      "PCIe 1.0 x4",
+      "6400 CUDA / 50 SM"
+    ],
+    "unlockPrototype": "RTX 3080（GA102 / PG132）",
+    "unlockCeiling": "同期资料指向 RTX 3080 同款 PG132 板与 GA102-100；上限用于识别架构，不表示 6400 CUDA、10GB 显存、PCIe 或图形输出可恢复为 RTX 3080。",
+    "unlockSources": [
+      {
+        "label": "Wccftech：CMP 90HX 使用 RTX 3080 同款 PG132 板（2021-05-13）",
+        "url": "https://wccftech.com/nvidia-geforce-rtx-3080-ti-rtx-3070-ti-rtx-3050-ti-cmp-90hx-cmp-50hx-graphics-cards-submitted-eec-palit/",
+        "kind": "同期媒体"
+      },
+      {
+        "label": "TechPowerUp CMP 90HX 规格",
+        "url": "https://www.techpowerup.com/gpu-specs/cmp-90hx.c3783",
+        "kind": "规格数据库"
+      },
+      {
+        "label": "NVIDIA CMP 官方产品说明",
+        "url": "https://www.nvidia.com/en-us/cmp/",
+        "kind": "厂商资料"
+      }
+    ],
+    "unlockCheckedAt": "2026-12-07"
   },
   {
     "id": "nvidia-cmp-170hx",
@@ -16067,25 +16175,25 @@
     "segment": "Mining",
     "acceleratorType": null,
     "architecture": "Ampere",
-    "gpuDie": null,
+    "gpuDie": "GA100-105F-A1",
     "releaseDate": "2021-08-01",
     "processNode": "TSMC 7N",
     "cudaCores": 4480,
-    "tensorCores": null,
+    "tensorCores": 280,
     "rtCores": null,
-    "computeUnits": null,
+    "computeUnits": 70,
     "vramGB": 8,
-    "memoryType": "HBM2",
-    "memoryBusBit": null,
-    "memoryClockGbps": null,
-    "bandwidthGBs": 448,
+    "memoryType": "HBM2e",
+    "memoryBusBit": 4096,
+    "memoryClockGbps": 2.916,
+    "bandwidthGBs": 1493,
     "fp32TFLOPS": 12.63,
     "fp16TFLOPS": 50.53,
     "bf16TFLOPS": 50.53,
     "fp8TFLOPS": null,
     "int8TOPS": 202.12,
     "powerW": 250,
-    "pcie": "PCIe 4.0 x4",
+    "pcie": "PCIe 1.0 x4",
     "nvlinkGBs": null,
     "msrpUSD": null,
     "priceUSD": 1196,
@@ -16095,7 +16203,7 @@
     "softwareStack": null,
     "merchant": "goofish",
     "source": null,
-    "notes": "GA100-die mining card with HBM2, no display output; coveted by homelab LLM users. Specs est.; verify before use. 核验修正¥8000(单卡¥7800-8999,批量¥2850另计) LLM分析¥8550(样本20,置信medium):20条真卡，其中18条报价7800-10000，另有2条2850为默认标价/钓鱼价已作离群剔除，主簇中位数约8550。价格日波动较大。",
+    "notes": "GA100/A100 原型挖矿卡，无显示输出；规格按同期资料与社区硬件文档校正。 核验修正¥8000(单卡¥7800-8999,批量¥2850另计) LLM分析¥8550(样本20,置信medium):20条真卡，其中18条报价7800-10000，另有2条2850为默认标价/钓鱼价已作离群剔除，主簇中位数约8550。价格日波动较大。",
     "fp64TFLOPS": 6.317,
     "fp64SparseTFLOPS": null,
     "fp32SparseTFLOPS": null,
@@ -16126,7 +16234,31 @@
       "fp64SparseTFLOPS",
       "fp8SparseTFLOPS",
       "fp8TFLOPS"
-    ]
+    ],
+    "hardwareLimits": [
+      "无显示/图形输出",
+      "70 SM / 4480 CUDA",
+      "原厂暴露 8GB HBM2e",
+      "PCIe 1.0 x4",
+      "NVLink 熔断",
+      "被动散热"
+    ],
+    "unlockPrototype": "A100 40GB PCIe（GA100 / P1001）",
+    "unlockCeiling": "A100 40GB PCIe 是同芯片与板级参照，不代表可恢复完整 A100。核心、HBM、NVLink、PCIe 和图形能力各有独立硬件或固件边界。",
+    "unlockNotes": "社区文档报告 8GB SKU 可解锁至 64GB、10GB SKU 至 40GB，并可解除部分计算与 PCIe 代际限制；结果依 SKU、驱动和改装而变，不纳入原厂算力字段。",
+    "unlockSources": [
+      {
+        "label": "ThinkComputers：170HX 为改造版 A100（2021-09-02）",
+        "url": "https://thinkcomputers.org/nvidia-cmp-170hx-cryptomining-card-with-164-mh-s-hash-rate-spotted/",
+        "kind": "同期媒体"
+      },
+      {
+        "label": "CMP 170HX 社区硬件与解锁文档",
+        "url": "https://it-still-boots.github.io/cmp-170hx-docs/",
+        "kind": "社区文档"
+      }
+    ],
+    "unlockCheckedAt": "2026-12-07"
   },
   {
     "id": "nvidia-p106-090",
@@ -16911,7 +17043,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -17732,7 +17864,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "fp32TFLOPS",
         "fp64TFLOPS"
@@ -17868,7 +18000,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -17947,7 +18079,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -18106,7 +18238,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -18398,7 +18530,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -18554,7 +18686,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -18709,7 +18841,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -18797,7 +18929,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -18885,7 +19017,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "bf16SparseTFLOPS",
         "bf16TFLOPS",
@@ -19368,7 +19500,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "int8TOPS"
       ],
@@ -19447,7 +19579,7 @@
     ],
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verifiedFields": [
         "int8TOPS"
       ],
@@ -19758,7 +19890,7 @@
   {
     "id": "iluvatar-corex-bi-v100",
     "model": "Iluvatar CoreX BI-V100",
-    "vendor": "Iluvatar CoreX",
+    "vendor": "天数智芯",
     "segment": "Data Center",
     "acceleratorType": "GPGPU",
     "architecture": "Tiangai BI-V100",
@@ -19808,7 +19940,7 @@
   {
     "id": "hygon-z100",
     "model": "Hygon DCU Z100",
-    "vendor": "Hygon",
+    "vendor": "海光",
     "segment": "Data Center",
     "acceleratorType": "DCU",
     "architecture": "Vega-based (Zen-derived)",
@@ -20287,5 +20419,306 @@
       "tf32SparseTFLOPS",
       "tf32TFLOPS"
     ]
+  },
+  {
+    "id": "nvidia-cmp-100hx-210",
+    "model": "NVIDIA CMP 100HX-210",
+    "vendor": "NVIDIA",
+    "segment": "Mining",
+    "acceleratorType": null,
+    "architecture": "Volta",
+    "gpuDie": "GV100",
+    "releaseDate": null,
+    "processNode": "TSMC 12N",
+    "cudaCores": 5120,
+    "tensorCores": 640,
+    "rtCores": null,
+    "computeUnits": 80,
+    "vramGB": 16,
+    "memoryType": "HBM2",
+    "memoryBusBit": 4096,
+    "memoryClockGbps": 1.62,
+    "bandwidthGBs": 829.4,
+    "fp64TFLOPS": 5.873,
+    "fp64SparseTFLOPS": null,
+    "fp32TFLOPS": 11.75,
+    "fp32SparseTFLOPS": null,
+    "tf32TFLOPS": null,
+    "tf32SparseTFLOPS": null,
+    "fp16TFLOPS": 93.96,
+    "fp16SparseTFLOPS": null,
+    "bf16TFLOPS": null,
+    "bf16SparseTFLOPS": null,
+    "fp8TFLOPS": null,
+    "fp8SparseTFLOPS": null,
+    "fp4TFLOPS": null,
+    "fp4SparseTFLOPS": null,
+    "int8TOPS": null,
+    "int8SparseTOPS": null,
+    "powerW": 250,
+    "pcie": "PCIe 1.0 x1",
+    "nvlinkGBs": null,
+    "msrpUSD": null,
+    "priceUSD": null,
+    "priceCNY": null,
+    "priceUpdated": null,
+    "availability": null,
+    "softwareStack": "CUDA（社区报告）",
+    "merchant": "",
+    "source": null,
+    "notes": "GV100 挖矿卡；计算原型参照 Tesla V100 PCIe 16GB，板型参照 Titan V；无显示输出、被动散热。具体发布日待核验。",
+    "hardwareLimits": [
+      "无显示输出",
+      "被动散热",
+      "PCIe 1.0 x1",
+      "555 / 1147 MHz 低频",
+      "16GB HBM2 / 829.4 GB/s"
+    ],
+    "unlockPrototype": "Tesla V100 PCIe 16GB（GV100；Titan V 板型）",
+    "unlockCeiling": "计算规模与 V100 PCIe 16GB 同为 5120 CUDA / 80 SM，板型报道指向 Titan V；不代表可恢复 V100 的 900 GB/s 带宽、PCIe 3.0 x16、NVLink 或 Titan V 的显示输出。",
+    "unlockNotes": "社区报告默认驱动可使用 CUDA，修改驱动可运行部分图形负载；Tensor Core 与 PCIe 的可恢复程度须按卡核验，不纳入已核验算力。",
+    "unlockSources": [
+      {
+        "label": "VideoCardz：CMP 100HX 的 GV100 与 Titan V 板型（2022-02-19）",
+        "url": "https://videocardz.com/newz/nvidia-cmp-100hx-crypto-mining-card-spotted-features-volta-gv100-gpu",
+        "kind": "同期媒体"
+      },
+      {
+        "label": "TechPowerUp CMP 100HX-210 规格",
+        "url": "https://www.techpowerup.com/gpu-specs/cmp-100hx-210.c4202",
+        "kind": "规格数据库"
+      },
+      {
+        "label": "Linus Tech Tips：CMP 100HX CUDA、驱动与 PCIe 讨论（2024）",
+        "url": "https://linustechtips.com/topic/1560570-nvidia-cmp-100hx-volta-mining-edition-tensor-cores-working/",
+        "kind": "社区讨论"
+      }
+    ],
+    "unlockCheckedAt": "2026-12-07",
+    "derivedComputeFields": [
+      "fp64TFLOPS"
+    ],
+    "unsupportedComputeFields": [
+      "bf16SparseTFLOPS",
+      "bf16TFLOPS",
+      "fp16SparseTFLOPS",
+      "fp32SparseTFLOPS",
+      "fp4SparseTFLOPS",
+      "fp4TFLOPS",
+      "fp64SparseTFLOPS",
+      "fp8SparseTFLOPS",
+      "fp8TFLOPS",
+      "int8SparseTOPS",
+      "tf32SparseTFLOPS",
+      "tf32TFLOPS"
+    ]
+  },
+  {
+    "id": "nvidia-drive-pg199-prod",
+    "model": "NVIDIA DRIVE PG199 PROD（A100 32GB）",
+    "vendor": "NVIDIA",
+    "segment": "Automotive",
+    "acceleratorType": "GPGPU",
+    "architecture": "Ampere",
+    "gpuDie": "GA100",
+    "releaseDate": "2020-05-14",
+    "processNode": "TSMC 7N",
+    "cudaCores": 6144,
+    "tensorCores": 384,
+    "rtCores": null,
+    "computeUnits": 96,
+    "vramGB": 32,
+    "memoryType": "HBM2e",
+    "memoryBusBit": 4096,
+    "memoryClockGbps": 2.8,
+    "bandwidthGBs": 1434,
+    "fp64TFLOPS": 7.74144,
+    "fp64SparseTFLOPS": null,
+    "fp32TFLOPS": 15.48288,
+    "fp32SparseTFLOPS": null,
+    "tf32TFLOPS": 123.86304,
+    "tf32SparseTFLOPS": 247.72608,
+    "fp16TFLOPS": 247.72608,
+    "fp16SparseTFLOPS": 495.45216,
+    "bf16TFLOPS": 247.72608,
+    "bf16SparseTFLOPS": 495.45216,
+    "fp8TFLOPS": null,
+    "fp8SparseTFLOPS": null,
+    "fp4TFLOPS": null,
+    "fp4SparseTFLOPS": null,
+    "int8TOPS": 495.45216,
+    "int8SparseTOPS": 990.90432,
+    "powerW": 400,
+    "pcie": "SXM2（PCIe 4.0 x16 能力）",
+    "nvlinkGBs": null,
+    "msrpUSD": null,
+    "priceUSD": null,
+    "priceCNY": null,
+    "priceUpdated": null,
+    "availability": "二手 / 退役车载模组",
+    "softwareStack": "CUDA / cuDNN / TensorRT / DRIVE OS",
+    "merchant": "",
+    "source": "https://www.techpowerup.com/gpu-specs/drive-pg199-prod.c3967",
+    "notes": "PG199 是 DRIVE A100 模组编号，不是 Pascal GP100，也不是 CMP 170HX。核心与显存规格按 TechPowerUp 及实机 nvidia-smi 交叉核验；400W 为第三方最大功耗值，不是厂商公开 TDP。Tensor 算力按 GA100 每 SM 吞吐与 96 SM / 1260 MHz 推算；DRIVE AGX 页面另列 INT8 900 TOPS，但未说明稠密/稀疏口径，未直接写入对应列。价格未采样。",
+    "hardwareLimits": [
+      "96 SM / 6144 CUDA",
+      "32GB HBM2e / 4096-bit",
+      "无显示输出",
+      "SXM2 特殊模组，需转接板或兼容底板",
+      "NVLink 不可用（社区实机）",
+      "不支持 nvidia-smi 功耗限制",
+      "散热孔位与常规 SXM2 不同"
+    ],
+    "unlockPrototype": "NVIDIA A100 40GB（GA100 架构上限，非同板原型）",
+    "unlockCeiling": "可参照 GA100 的 Tensor Core、BF16/TF32 与结构化稀疏能力；不等于可恢复标准 A100 的 108 SM、40GB/5120-bit、SXM4 或 NVLink。PG199 当前没有已验证的完整 A100 解锁路径。",
+    "unlockNotes": "Linux 经转接板或 AOM-SXMV 运行的社区案例较充分，Windows 需要驱动修改；NVLink 实机不可用，功耗限制接口不可用。2026-07-26 一次社区解锁尝试在 GSP 初始化阶段以 Booter failed 0x54 失败，不能视为成功解锁。",
+    "unlockSources": [
+      {
+        "label": "TechPowerUp DRIVE PG199 PROD 规格",
+        "url": "https://www.techpowerup.com/gpu-specs/drive-pg199-prod.c3967",
+        "kind": "规格数据库"
+      },
+      {
+        "label": "DRIVE AGX Pegasus DevKit / DRIVE A100 模组资料",
+        "url": "http://www.quanaichina.com/product/29",
+        "kind": "厂商资料转载"
+      },
+      {
+        "label": "四张 DRIVE A100 / PG199 实机折腾记录（2025-05-30）",
+        "url": "https://leikoe.github.io/posts/automotive-gpu-maxxxing",
+        "kind": "社区实机"
+      },
+      {
+        "label": "ServeTheHome：PG199 nvidia-smi、时钟与功耗实测",
+        "url": "https://forums.servethehome.com/index.php?threads/automotive-a100-sxm2-for-fsd-nvidia-drive-a100.43196/page-4",
+        "kind": "社区实机"
+      },
+      {
+        "label": "CMP 170HX 社区硬件文档：PG199 识别与失败解锁记录",
+        "url": "https://github.com/GypsumLabs/cmp170hx-zh/blob/main/docs/hardware/board-and-variants.md",
+        "kind": "社区硬件文档"
+      }
+    ],
+    "unlockCheckedAt": "2026-12-07",
+    "derivedComputeFields": [
+      "bf16SparseTFLOPS",
+      "bf16TFLOPS",
+      "fp16SparseTFLOPS",
+      "fp16TFLOPS",
+      "int8SparseTOPS",
+      "int8TOPS",
+      "tf32SparseTFLOPS",
+      "tf32TFLOPS"
+    ],
+    "unsupportedComputeFields": [
+      "fp32SparseTFLOPS",
+      "fp4SparseTFLOPS",
+      "fp4TFLOPS",
+      "fp64SparseTFLOPS",
+      "fp8SparseTFLOPS",
+      "fp8TFLOPS"
+    ],
+    "verification": {
+      "status": "partial",
+      "checkedAt": "2026-12-07",
+      "verifiedFields": [
+        "fp32TFLOPS",
+        "fp64TFLOPS"
+      ],
+      "sources": [
+        {
+          "label": "TechPowerUp DRIVE PG199 PROD 规格（第三方）",
+          "url": "https://www.techpowerup.com/gpu-specs/drive-pg199-prod.c3967"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nvidia-quadro-gp100",
+    "model": "NVIDIA Quadro GP100 16GB",
+    "vendor": "NVIDIA",
+    "segment": "Workstation",
+    "acceleratorType": "Workstation GPU",
+    "architecture": "Pascal",
+    "gpuDie": "GP100-897-A1",
+    "releaseDate": "2017-03-01",
+    "processNode": "TSMC 16N",
+    "cudaCores": 3584,
+    "tensorCores": null,
+    "rtCores": null,
+    "computeUnits": 56,
+    "vramGB": 16,
+    "memoryType": "HBM2 ECC",
+    "memoryBusBit": 4096,
+    "memoryClockGbps": 1.4,
+    "bandwidthGBs": 717,
+    "fp64TFLOPS": 5.2,
+    "fp64SparseTFLOPS": null,
+    "fp32TFLOPS": 10.3,
+    "fp32SparseTFLOPS": null,
+    "tf32TFLOPS": null,
+    "tf32SparseTFLOPS": null,
+    "fp16TFLOPS": 20.7,
+    "fp16SparseTFLOPS": null,
+    "bf16TFLOPS": null,
+    "bf16SparseTFLOPS": null,
+    "fp8TFLOPS": null,
+    "fp8SparseTFLOPS": null,
+    "fp4TFLOPS": null,
+    "fp4SparseTFLOPS": null,
+    "int8TOPS": null,
+    "int8SparseTOPS": null,
+    "powerW": 235,
+    "pcie": "PCIe 3.0 x16",
+    "nvlinkGBs": 80,
+    "msrpUSD": null,
+    "priceUSD": null,
+    "priceCNY": null,
+    "priceUpdated": null,
+    "availability": "二手 / 停产",
+    "softwareStack": "CUDA / Quadro 驱动",
+    "merchant": "",
+    "source": "https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/productspage/quadro/quadro-desktop/quadro-pascal-gp100-data-sheet-us-nv-704562-r1.pdf",
+    "notes": "GP100 既是 Pascal 核心名，也是这款 Quadro 整卡的正式名称；与 Tesla P100 同为 56 SM / 3584 CUDA，但提供主动散热、4×DP 1.4 + DVI-D 显示输出和 PCIe 卡间 NVLink。FP16 为 CUDA 矢量吞吐，不是 Tensor Core 矩阵算力；NVLink 80 GB/s 按官方双向口径。价格未采样。",
+    "hardwareLimits": [
+      "56 SM / 3584 CUDA",
+      "无 Tensor Core",
+      "NVLink 桥接器需另购"
+    ],
+    "unlockPrototype": null,
+    "unlockCeiling": null,
+    "unlockNotes": null,
+    "unlockSources": null,
+    "unlockCheckedAt": null,
+    "derivedComputeFields": [],
+    "unsupportedComputeFields": [
+      "bf16SparseTFLOPS",
+      "bf16TFLOPS",
+      "fp16SparseTFLOPS",
+      "fp32SparseTFLOPS",
+      "fp4SparseTFLOPS",
+      "fp4TFLOPS",
+      "fp64SparseTFLOPS",
+      "fp8SparseTFLOPS",
+      "fp8TFLOPS",
+      "int8SparseTOPS",
+      "tf32SparseTFLOPS",
+      "tf32TFLOPS"
+    ],
+    "verification": {
+      "status": "partial",
+      "checkedAt": "2026-12-07",
+      "verifiedFields": [
+        "fp16TFLOPS",
+        "fp32TFLOPS",
+        "fp64TFLOPS"
+      ],
+      "sources": [
+        {
+          "label": "厂商规格页 / 数据表",
+          "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/productspage/quadro/quadro-desktop/quadro-pascal-gp100-data-sheet-us-nv-704562-r1.pdf"
+        }
+      ]
+    }
   }
 ]

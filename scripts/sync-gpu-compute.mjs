@@ -87,6 +87,15 @@ const CURATED = {
     source: "https://images.nvidia.com/content/technologies/volta/pdf/volta-v100-datasheet-update-us-1165301-r5.pdf",
     values: { fp64TFLOPS: 8.2, fp32TFLOPS: 16.4, fp16TFLOPS: 130 },
   },
+  "nvidia-drive-pg199-prod": {
+    source: "https://www.techpowerup.com/gpu-specs/drive-pg199-prod.c3967",
+    label: "TechPowerUp DRIVE PG199 PROD 规格（第三方）",
+    values: { fp64TFLOPS: 7.74144, fp32TFLOPS: 15.48288 },
+  },
+  "nvidia-quadro-gp100": {
+    source: "https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/productspage/quadro/quadro-desktop/quadro-pascal-gp100-data-sheet-us-nv-704562-r1.pdf",
+    values: { fp64TFLOPS: 5.2, fp32TFLOPS: 10.3, fp16TFLOPS: 20.7 },
+  },
   "amd-instinct-mi300a": {
     source: "https://www.amd.com/en/products/accelerators/instinct/mi300/mi300a.html",
     values: { fp64TFLOPS: 61.3, fp32TFLOPS: 122.6, tf32TFLOPS: 490.3, tf32SparseTFLOPS: 980.6, fp16TFLOPS: 980.6, fp16SparseTFLOPS: 1961.2, bf16TFLOPS: 980.6, bf16SparseTFLOPS: 1961.2, fp8TFLOPS: 1961.2, fp8SparseTFLOPS: 3922.3, int8TOPS: 1961.2, int8SparseTOPS: 3922.3 },
@@ -113,6 +122,7 @@ const DERIVED = {
   "nvidia-h800-sxm-80gb": { fp64TFLOPS: 34, tf32TFLOPS: 494.75, tf32SparseTFLOPS: 989.5, fp16TFLOPS: 989.5, fp16SparseTFLOPS: 1979, bf16TFLOPS: 989.5, bf16SparseTFLOPS: 1979, fp8TFLOPS: 1979, fp8SparseTFLOPS: 3958, int8TOPS: 1979, int8SparseTOPS: 3958 },
   "nvidia-h20-96gb": { fp64TFLOPS: 1, tf32TFLOPS: 74, tf32SparseTFLOPS: 148, fp16TFLOPS: 148, fp16SparseTFLOPS: 296, bf16TFLOPS: 148, bf16SparseTFLOPS: 296, fp8TFLOPS: 296, fp8SparseTFLOPS: 592, int8TOPS: 296, int8SparseTOPS: 592 },
   "nvidia-gh200-141gb": { fp64TFLOPS: 34, fp32TFLOPS: 67, tf32TFLOPS: 494.75, tf32SparseTFLOPS: 989.5, fp16TFLOPS: 989.5, fp16SparseTFLOPS: 1979, bf16TFLOPS: 989.5, bf16SparseTFLOPS: 1979, fp8TFLOPS: 1979, fp8SparseTFLOPS: 3958, int8TOPS: 1979, int8SparseTOPS: 3958 },
+  "nvidia-cmp-100hx-210": { fp64TFLOPS: 5.873 },
   "nvidia-cmp-170hx": { fp32TFLOPS: 12.63, fp64TFLOPS: 6.317, fp16TFLOPS: 50.53, bf16TFLOPS: 50.53, tf32TFLOPS: 25.265, fp16SparseTFLOPS: 101.06, bf16SparseTFLOPS: 101.06, tf32SparseTFLOPS: 50.53 },
   "nvidia-tesla-k40": { fp64TFLOPS: 1.43 }, "nvidia-tesla-k80": { fp64TFLOPS: 2.91 },
   "apple-m3-pro-18gpu": { fp32TFLOPS: 6.5 }, "apple-m4-pro-20gpu": { fp32TFLOPS: 8.1 },
@@ -257,7 +267,7 @@ function applyNvidia(g, original) {
     return;
   }
   if (/Ampere/.test(arch)) {
-    const ga100 = /a100|a800|cmp-170hx/.test(g.id);
+    const ga100 = /a100|a800|cmp-170hx|drive-pg199/.test(g.id);
     const multiplier = ga100 ? 16 : g.segment === "Desktop" || g.segment === "Mining" ? 2 : 4;
     scale(g, "fp16TFLOPS", "fp32TFLOPS", multiplier);
     scale(g, "bf16TFLOPS", "fp16TFLOPS", 1);
@@ -391,7 +401,7 @@ for (const g of gpus) {
   const curated = CURATED[g.id];
   if (curated) {
     for (const [field, n] of Object.entries(curated.values)) value(g, field, n, "verified");
-    addSource(g, "厂商规格页 / 数据表", curated.source);
+    addSource(g, curated.label ?? "厂商规格页 / 数据表", curated.source);
     curatedCount();
   }
   for (const [field, n] of Object.entries(DERIVED[g.id] ?? {})) value(g, field, n);

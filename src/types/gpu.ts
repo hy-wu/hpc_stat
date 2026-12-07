@@ -34,6 +34,12 @@ export interface Gpu {
   int8SparseTOPS?: number | null;
   derivedComputeFields?: string[];
   unsupportedComputeFields?: string[];
+  hardwareLimits?: string[] | null;
+  unlockPrototype?: string | null;
+  unlockCeiling?: string | null;
+  unlockNotes?: string | null;
+  unlockSources?: { label: string; url: string; kind: string }[];
+  unlockCheckedAt?: string | null;
   powerW?: number | null;
   msrpUSD?: number | null;
   priceUSD?: number | null;

@@ -15,6 +15,7 @@ import { buildCsv, downloadBlob } from "../lib/csv";
 import { escapeHtml, escapeAttr } from "../lib/escape";
 import { getToneClass } from "../matrix/cells";
 import { dataUrl } from "../lib/data-url";
+import { canonicalHardwareVendor, getHardwareVendor, hardwareVendorIcon } from "../lib/hardware-vendors";
 import { SUBSCRIPTION_FAMILIES } from "../lib/subscriptions";
 import type { FieldDef } from "../types/fields";
 import type { FilterRule, SortDirection } from "../types/common";
@@ -176,7 +177,7 @@ function getPageConfig(pageId: string): FlatPageConfig {
 }
 
 // ---- GPU localStorage merging ----
-const GPU_SEED_VERSION = 4;
+const GPU_SEED_VERSION = 5;
 const GPU_STORAGE_KEY = "unified-gpu-table-data";
 const GPU_STORAGE_VERSION_KEY = "unified-gpu-table-seed-version";
 
@@ -315,7 +316,7 @@ function gpuConfig(): FlatPageConfig {
     ],
     enrichRows: (rows) =>
       rows.map((gpu) => {
-        const g = { ...gpu };
+        const g: Record<string, unknown> = { ...gpu, vendor: canonicalHardwareVendor(gpu.vendor) };
         delete g.tflopsPerWatt;
         const ratios: [string, string, string, number][] = [
           ["pricePerGb", "priceUSD", "vramGB", 2],
@@ -346,8 +347,50 @@ function gpuConfig(): FlatPageConfig {
         }
         return g;
       }),
+    formatCellOverride: gpuFormatCellOverride,
     postInit: gpuPostInit,
   };
+}
+
+function gpuUnlockSources(row: Record<string, unknown>): Record<string, unknown>[] {
+  return Array.isArray(row.unlockSources)
+    ? row.unlockSources.filter((source): source is Record<string, unknown> => typeof source === "object" && source !== null)
+    : [];
+}
+
+function gpuUnlockTitle(row: Record<string, unknown>): string {
+  const parts = [row.unlockCeiling, row.unlockNotes]
+    .filter((value): value is string => typeof value === "string" && value.trim().length > 0);
+  const sources = gpuUnlockSources(row).map((source) => {
+    const kind = source.kind ? `[${String(source.kind)}] ` : "";
+    return `${kind}${String(source.label ?? "来源")}${source.url ? `\n${String(source.url)}` : ""}`;
+  });
+  if (sources.length) parts.push(sources.join("\n"));
+  if (row.unlockCheckedAt) parts.push(`核验日期：${String(row.unlockCheckedAt)}`);
+  return parts.join("\n\n") || "公开资料不足，尚未核验";
+}
+
+function gpuFormatCellOverride(
+  row: Record<string, unknown>,
+  field: FieldDef,
+): string | null {
+  const title = gpuUnlockTitle(row);
+  if (field.key === "hardwareLimits" && Array.isArray(row.hardwareLimits)) {
+    const limits = row.hardwareLimits.map(String).filter(Boolean);
+    if (limits.length) {
+      return `<span class="hardware-limits" title="${escapeAttr(title)}">${escapeHtml(limits.join("；"))}</span>`;
+    }
+  }
+  if (field.key === "unlockPrototype" && row.unlockPrototype) {
+    const primary = gpuUnlockSources(row)
+      .map((source) => sanitizeUrl(source.url))
+      .find((url): url is string => Boolean(url));
+    const link = primary
+      ? `<a href="${escapeAttr(primary)}" target="_blank" rel="noreferrer" class="source-icon" aria-label="查看屏蔽原型来源" title="${escapeAttr(title)}">↗</a>`
+      : "";
+    return `<span class="prototype-cell"><span title="${escapeAttr(title)}">${escapeHtml(String(row.unlockPrototype))}</span>${link}</span>`;
+  }
+  return null;
 }
 
 function modelsConfig(): FlatPageConfig {
@@ -804,13 +847,19 @@ function getFaviconUrl(url: unknown): string {
 function getCompanyLogoUrl(name: string, explicitUrl?: unknown, officialUrl?: unknown): string {
   const explicit = sanitizeUrl(explicitUrl);
   if (explicit) return explicit;
+  const hardwareIcon = hardwareVendorIcon(name);
+  if (hardwareIcon) return hardwareIcon;
   const known = KNOWN_VENDOR_LOGOS[companySlug(name)];
   if (known) return known;
   return getFaviconUrl(officialUrl);
 }
 
-function renderCompanyMark(imageUrl: string): string {
-  if (!imageUrl) return "";
+function renderCompanyMark(imageUrl: string, fallback = ""): string {
+  if (!imageUrl) {
+    return fallback
+      ? `<span class="company-mark company-mark-fallback" aria-hidden="true">${escapeHtml(fallback)}</span>`
+      : "";
+  }
   return `<span class="company-mark" aria-hidden="true"><img class="tool-logo" src="${escapeAttr(imageUrl)}" alt="" loading="lazy" onerror="this.closest('.company-mark')?.remove()"></span>`;
 }
 
@@ -1048,8 +1097,8 @@ function formatCell(
 
   // Vendor with link
   if (field.key === "vendor") {
-    const link = ctx.vendorLinks[String(val)];
-    const mark = renderCompanyMark(getCompanyLogoUrl(String(val), "", link));
+    const link = ctx.vendorLinks[String(val)] ?? getHardwareVendor(val)?.url;
+    const mark = renderCompanyMark(getCompanyLogoUrl(String(val), "", link), String(val).slice(0, 1));
     return link
       ? `<a href="${escapeAttr(link)}" target="_blank" class="vendor-link company-cell ${cls}" title="${escapeAttr(sourceTitle || "前往官网")}">${mark}${escapeHtml(String(val))}</a>`
       : `<span class="company-cell ${cls}" title="${escapeAttr(sourceTitle)}">${mark}${escapeHtml(String(val))}</span>`;

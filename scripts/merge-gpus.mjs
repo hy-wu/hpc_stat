@@ -15,6 +15,7 @@ const SCHEMA_KEYS = [
   "fp4TFLOPS", "fp4SparseTFLOPS", "int8TOPS", "int8SparseTOPS",
   "powerW", "pcie", "nvlinkGBs", "msrpUSD", "priceUSD", "priceCNY", "priceUpdated",
   "availability", "softwareStack", "merchant", "source", "notes",
+  "hardwareLimits", "unlockPrototype", "unlockCeiling", "unlockNotes", "unlockSources", "unlockCheckedAt",
 ];
 
 let added = 0, skipped = 0;
