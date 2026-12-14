@@ -116,6 +116,23 @@ const CURATED = {
   "intel-arc-b580": { source: "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html", values: { fp32TFLOPS: 13.67, int8TOPS: 233 } },
   "intel-arc-b570": { source: "https://www.intel.com/content/www/us/en/products/sku/241676/intel-arc-b570-graphics/specifications.html", values: { int8TOPS: 203 } },
   "intel-arc-pro-b60": { source: "https://www.intel.com/content/www/us/en/products/sku/243916/intel-arc-pro-b60-graphics/specifications.html", values: { fp32TFLOPS: 12.28, int8TOPS: 197 } },
+  "huawei-atlas-300i-3000": {
+    source: "https://www.eaiib.agh.edu.pl/wp-content/uploads/2021/02/Atlas-AI-Computing-Solution-Data-.pdf",
+    label: "华为 Atlas AI Computing Solution 数据表（大学镜像）",
+    values: { fp16TFLOPS: 44, int8TOPS: 88 },
+  },
+  "huawei-atlas-300i-pro": {
+    source: "https://e.huawei.com/cn/products/computing/ascend/atlas-300-ai",
+    values: { fp16TFLOPS: 70, int8TOPS: 140 },
+  },
+  "huawei-atlas-300v": {
+    source: "https://e.huawei.com/cn/products/computing/ascend/atlas-300v",
+    values: { fp16TFLOPS: 50, int8TOPS: 100 },
+  },
+  "huawei-atlas-300v-pro-48gb": {
+    source: "https://e.huawei.com/cn/products/computing/ascend/atlas-300v-pro",
+    values: { fp16TFLOPS: 70, int8TOPS: 140 },
+  },
 };
 
 const DERIVED = {
@@ -127,6 +144,7 @@ const DERIVED = {
   "nvidia-tesla-k40": { fp64TFLOPS: 1.43 }, "nvidia-tesla-k80": { fp64TFLOPS: 2.91 },
   "apple-m3-pro-18gpu": { fp32TFLOPS: 6.5 }, "apple-m4-pro-20gpu": { fp32TFLOPS: 8.1 },
   "apple-m4-10gpu": { fp32TFLOPS: 4.3 },
+  "huawei-atlas-300v-pro": { fp16TFLOPS: 70, int8TOPS: 140 },
 };
 
 function parseCsv(text) {

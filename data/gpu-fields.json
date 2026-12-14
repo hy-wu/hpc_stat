@@ -575,6 +575,15 @@
       "description": "闲鱼二手聚簇价（人民币，2026-08-22 前列命中样本聚合，详见 notes，仅供参考）"
     },
     {
+      "key": "historicalLowCNY",
+      "label": "史低价 ¥",
+      "type": "number",
+      "visible": true,
+      "heatmap": true,
+      "inverseHeatmap": true,
+      "description": "已见公开记录的最低单卡/单颗买断价，附时间、条件和来源；排除租赁、回收、配件及坏卡，不使用闲鱼最低标价。≈ 为约数，< 为公开上限，— 表示尚无可靠记录"
+    },
+    {
       "key": "pricePerGb",
       "label": "$/GB",
       "type": "number",
@@ -704,6 +713,7 @@
     "msrpUSD",
     "priceUSD",
     "priceCNY",
+    "historicalLowCNY",
     "pricePerGb",
     "cnyPerGb",
     "priceUpdated",
@@ -736,6 +746,7 @@
     "powerW",
     "priceUSD",
     "priceCNY",
+    "historicalLowCNY",
     "pricePerGb",
     "cnyPerGb",
     "fp16PerWatt",

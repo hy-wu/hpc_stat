@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-08",
+  "updated": "2026-12-15",
   "benchmarks": {
     "fcs2": {
       "name": "FrontierCS 2",
@@ -1161,6 +1161,58 @@
           "metric": "score",
           "label": "Dynamic-SUPERB 分",
           "direction": "higher-better"
+        }
+      ]
+    },
+    "openphysics": {
+      "name": "OpenPhysics-Bench",
+      "url": "https://arxiv.org/abs/2612.18501",
+      "updated": "2026-12-11",
+      "note": "50 个物理研究任务（41 开放问题 + 9 复现），每任务 6 小时；0-100 分（L0-L4 里程碑），20 个模型×harness 配置、1,200 次运行；成本仅 3 个配置在正文披露",
+      "axes": [
+        {
+          "metric": "score",
+          "label": "OPB Full 分数",
+          "unit": "/100",
+          "direction": "higher-better"
+        },
+        {
+          "metric": "lite",
+          "label": "OPB Lite 分数",
+          "unit": "/100",
+          "direction": "higher-better"
+        },
+        {
+          "metric": "openL2",
+          "label": "OPB 开放题 L2+",
+          "direction": "higher-better"
+        },
+        {
+          "metric": "openL3",
+          "label": "OPB 开放题 L3+",
+          "direction": "higher-better"
+        },
+        {
+          "metric": "openL4",
+          "label": "OPB 开放题 L4",
+          "direction": "higher-better"
+        },
+        {
+          "metric": "reproL3",
+          "label": "OPB 复现题 L3+",
+          "direction": "higher-better"
+        },
+        {
+          "metric": "reproL4",
+          "label": "OPB 复现题 L4",
+          "direction": "higher-better"
+        },
+        {
+          "metric": "costUSD",
+          "label": "OPB 单任务成本",
+          "unit": "USD",
+          "scale": "logarithmic",
+          "direction": "lower-better"
         }
       ]
     }
@@ -56550,6 +56602,429 @@
       },
       "source": "temperature2/AA",
       "effort": "high"
+    },
+    {
+      "bench": "openphysics",
+      "model": "GPT-6.2 Astra",
+      "vendor": "OpenAI",
+      "tool": "openai-codex",
+      "effort": "max",
+      "metrics": {
+        "score": 50.9,
+        "ciLow": 43.6,
+        "ciHigh": 58.5,
+        "lite": 63.2,
+        "runs": 50,
+        "openL2": 38,
+        "openL3": 30,
+        "openL4": 10,
+        "reproL3": 9,
+        "reproL4": 8,
+        "source": "official"
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "GPT-6.2 Sol",
+      "vendor": "OpenAI",
+      "tool": "openai-codex",
+      "effort": "max",
+      "metrics": {
+        "score": 46.8,
+        "ciLow": 39.3,
+        "ciHigh": 54.6,
+        "lite": 59.7,
+        "runs": 50,
+        "openL2": 37,
+        "openL3": 25,
+        "openL4": 10,
+        "reproL3": 9,
+        "reproL4": 6,
+        "source": "official",
+        "costUSD": 28.72
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "Claude Fable 5.2",
+      "vendor": "Anthropic",
+      "tool": "claude-code",
+      "effort": "max",
+      "metrics": {
+        "score": 45.9,
+        "ciLow": 38.9,
+        "ciHigh": 53.2,
+        "lite": 57.5,
+        "runs": 50,
+        "openL2": 38,
+        "openL3": 27,
+        "openL4": 10,
+        "reproL3": 9,
+        "reproL4": 7,
+        "source": "official"
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "Claude Opus 5.5",
+      "vendor": "Anthropic",
+      "tool": "claude-code",
+      "effort": "max",
+      "metrics": {
+        "score": 42.0,
+        "ciLow": 34.8,
+        "ciHigh": 49.7,
+        "lite": 53.3,
+        "runs": 50,
+        "openL2": 36,
+        "openL3": 25,
+        "openL4": 10,
+        "reproL3": 9,
+        "reproL4": 5,
+        "source": "official"
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "GPT-6.1 Sol",
+      "vendor": "OpenAI",
+      "tool": "openai-codex",
+      "effort": "max",
+      "metrics": {
+        "score": 41.8,
+        "ciLow": 35.7,
+        "ciHigh": 48.2,
+        "lite": 52.8,
+        "runs": 150,
+        "openL2": 36.7,
+        "openL3": 25.3,
+        "openL4": 7.7,
+        "reproL3": 9,
+        "reproL4": 5.3,
+        "source": "official"
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "Gemini 4 Neon",
+      "vendor": "Google",
+      "tool": "antigravity",
+      "effort": "xhigh",
+      "metrics": {
+        "score": 41.4,
+        "ciLow": 33.9,
+        "ciHigh": 49.1,
+        "lite": 58.4,
+        "runs": 50,
+        "openL2": 35,
+        "openL3": 23,
+        "openL4": 8,
+        "reproL3": 7,
+        "reproL4": 6,
+        "source": "official"
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "GPT-6.1 Terra",
+      "vendor": "OpenAI",
+      "tool": "openai-codex",
+      "effort": "max",
+      "metrics": {
+        "score": 38.6,
+        "ciLow": 32.5,
+        "ciHigh": 45.2,
+        "lite": 49.5,
+        "runs": 50,
+        "openL2": 35,
+        "openL3": 22,
+        "openL4": 7,
+        "reproL3": 8,
+        "reproL4": 4,
+        "source": "official"
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "Claude Sonnet 5.5",
+      "vendor": "Anthropic",
+      "tool": "claude-code",
+      "effort": "max",
+      "metrics": {
+        "score": 37.0,
+        "ciLow": 31.2,
+        "ciHigh": 43.2,
+        "lite": 45.3,
+        "runs": 50,
+        "openL2": 35,
+        "openL3": 25,
+        "openL4": 6,
+        "reproL3": 9,
+        "reproL4": 4,
+        "source": "official"
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "Gemini 4 Carbon",
+      "vendor": "Google",
+      "tool": "antigravity",
+      "effort": "high",
+      "metrics": {
+        "score": 35.2,
+        "ciLow": 29.2,
+        "ciHigh": 41.6,
+        "lite": 49.6,
+        "runs": 50,
+        "openL2": 33,
+        "openL3": 22,
+        "openL4": 6,
+        "reproL3": 6,
+        "reproL4": 5,
+        "source": "official",
+        "costUSD": 13.67
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "Gemini 4 Hydrogen",
+      "vendor": "Google",
+      "tool": "antigravity",
+      "effort": "xhigh",
+      "metrics": {
+        "score": 31.8,
+        "ciLow": 26.1,
+        "ciHigh": 38.0,
+        "lite": 41.5,
+        "runs": 50,
+        "openL2": 32,
+        "openL3": 22,
+        "openL4": 5,
+        "reproL3": 7,
+        "reproL4": 3,
+        "source": "official"
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "Kimi K3.1 Pro",
+      "vendor": "Moonshot AI",
+      "tool": "claude-code",
+      "effort": "max",
+      "metrics": {
+        "score": 27.1,
+        "ciLow": 21.0,
+        "ciHigh": 33.8,
+        "lite": 33.9,
+        "runs": 50,
+        "openL2": 28,
+        "openL3": 14,
+        "openL4": 5,
+        "reproL3": 5,
+        "reproL4": 1,
+        "source": "official"
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "MiniMax M4",
+      "vendor": "MiniMax",
+      "tool": "claude-code",
+      "effort": "max",
+      "metrics": {
+        "score": 26.6,
+        "ciLow": 20.8,
+        "ciHigh": 33.0,
+        "lite": 33.3,
+        "runs": 50,
+        "openL2": 30,
+        "openL3": 18,
+        "openL4": 6,
+        "reproL3": 6,
+        "reproL4": 0,
+        "source": "official"
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "Grok 4.7",
+      "vendor": "xAI",
+      "tool": "grok-build",
+      "effort": "xhigh",
+      "metrics": {
+        "score": 24.7,
+        "ciLow": 19.3,
+        "ciHigh": 30.9,
+        "lite": 31.1,
+        "runs": 50,
+        "openL2": 30,
+        "openL3": 15,
+        "openL4": 5,
+        "reproL3": 5,
+        "reproL4": 0,
+        "source": "official"
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "Claude Haiku 5.5",
+      "vendor": "Anthropic",
+      "tool": "claude-code",
+      "effort": "max",
+      "metrics": {
+        "score": 22.8,
+        "ciLow": 18.4,
+        "ciHigh": 27.8,
+        "lite": 29.3,
+        "runs": 50,
+        "openL2": 27,
+        "openL3": 14,
+        "openL4": 3,
+        "reproL3": 6,
+        "reproL4": 0,
+        "source": "official"
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "Hy4",
+      "vendor": "Tencent",
+      "tool": "claude-code",
+      "effort": "high",
+      "metrics": {
+        "score": 21.3,
+        "ciLow": 16.7,
+        "ciHigh": 26.5,
+        "lite": 26.3,
+        "runs": 150,
+        "openL2": 27.3,
+        "openL3": 12.3,
+        "openL4": 2.7,
+        "reproL3": 4.3,
+        "reproL4": 0.3,
+        "source": "official"
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "GPT-6 Luna",
+      "vendor": "OpenAI",
+      "tool": "openai-codex",
+      "effort": "max",
+      "metrics": {
+        "score": 20.7,
+        "ciLow": 16.0,
+        "ciHigh": 26.2,
+        "lite": 24.9,
+        "runs": 50,
+        "openL2": 24,
+        "openL3": 11,
+        "openL4": 3,
+        "reproL3": 5,
+        "reproL4": 0,
+        "source": "official"
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "DeepSeek V4.1 Flash",
+      "vendor": "DeepSeek",
+      "tool": "openai-codex",
+      "effort": "max",
+      "metrics": {
+        "score": 20.7,
+        "ciLow": 16.2,
+        "ciHigh": 26.0,
+        "lite": 23.1,
+        "runs": 50,
+        "openL2": 24,
+        "openL3": 11,
+        "openL4": 4,
+        "reproL3": 5,
+        "reproL4": 0,
+        "source": "official",
+        "costUSD": 1.84
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "GLM 5.3",
+      "vendor": "Zhipu AI",
+      "tool": "claude-code",
+      "effort": "max",
+      "metrics": {
+        "score": 19.1,
+        "ciLow": 15.0,
+        "ciHigh": 24.0,
+        "lite": 21.4,
+        "runs": 50,
+        "openL2": 26,
+        "openL3": 11,
+        "openL4": 1,
+        "reproL3": 5,
+        "reproL4": 0,
+        "source": "official"
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "MiniMax M3.1 Flash",
+      "vendor": "MiniMax",
+      "tool": "claude-code",
+      "effort": "max",
+      "metrics": {
+        "score": 17.8,
+        "ciLow": 12.7,
+        "ciHigh": 23.8,
+        "lite": 24.0,
+        "runs": 50,
+        "openL2": 19,
+        "openL3": 8,
+        "openL4": 3,
+        "reproL3": 5,
+        "reproL4": 0,
+        "source": "official"
+      },
+      "source": "official"
+    },
+    {
+      "bench": "openphysics",
+      "model": "Nemotron 3 Ultra",
+      "vendor": "NVIDIA",
+      "tool": "claude-code",
+      "effort": "full thinking",
+      "metrics": {
+        "score": 6.1,
+        "ciLow": 3.3,
+        "ciHigh": 10.2,
+        "lite": 7.8,
+        "runs": 50,
+        "openL2": 2,
+        "openL3": 1,
+        "openL4": 1,
+        "reproL3": 0,
+        "reproL4": 0,
+        "source": "official"
+      },
+      "source": "official"
     }
   ],
   "presets": [
@@ -56780,6 +57255,18 @@
       "x": "bench.aaeffort.waitX",
       "y": "bench.aaeffort.index",
       "group": "AA effort ladder"
+    },
+    {
+      "label": "OPB · Full vs Lite",
+      "x": "bench.openphysics.score",
+      "y": "bench.openphysics.lite",
+      "group": "OpenPhysics-Bench (arXiv 2612.18501)"
+    },
+    {
+      "label": "OPB · 成本 vs Full",
+      "x": "bench.openphysics.costUSD",
+      "y": "bench.openphysics.score",
+      "group": "OpenPhysics-Bench (arXiv 2612.18501)"
     }
   ]
 }

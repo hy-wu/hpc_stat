@@ -14,7 +14,7 @@ const SCHEMA_KEYS = [
   "bf16TFLOPS", "bf16SparseTFLOPS", "fp8TFLOPS", "fp8SparseTFLOPS",
   "fp4TFLOPS", "fp4SparseTFLOPS", "int8TOPS", "int8SparseTOPS",
   "powerW", "pcie", "nvlinkGBs", "msrpUSD", "priceUSD", "priceCNY", "priceUpdated",
-  "availability", "softwareStack", "merchant", "source", "notes",
+  "availability", "softwareStack", "merchant", "priceSource", "source", "notes",
   "hardwareLimits", "unlockPrototype", "unlockCeiling", "unlockNotes", "unlockSources", "unlockCheckedAt",
 ];
 

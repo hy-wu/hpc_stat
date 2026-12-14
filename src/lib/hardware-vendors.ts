@@ -10,6 +10,7 @@ const HARDWARE_VENDORS: HardwareVendor[] = [
   { name: "NVIDIA", slug: "nvidia", url: "https://www.nvidia.com/", aliases: ["Nvidia"] },
   { name: "AMD", slug: "amd", url: "https://www.amd.com/", aliases: ["Advanced Micro Devices"] },
   { name: "Intel", slug: "intel", url: "https://www.intel.com/", aliases: [] },
+  { name: "IBM", slug: "ibm", url: "https://www.ibm.com/", aliases: ["International Business Machines"], icon: false },
   { name: "Apple", slug: "apple", url: "https://www.apple.com/", aliases: [] },
   { name: "Google", slug: "google", url: "https://www.google.com/", aliases: [] },
   { name: "Huawei", slug: "huawei", url: "https://www.huawei.com/", aliases: ["华为"] },

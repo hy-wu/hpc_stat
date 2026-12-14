@@ -45,6 +45,19 @@ export interface Gpu {
   priceUSD?: number | null;
   priceUpdated?: string | null;
   priceCNY?: number | null;
+  historicalLowCNY?: number | null;
+  historicalLowQualifier?: "exact" | "approx" | "range-low" | "upper-bound";
+  historicalLowDate?: string | null;
+  historicalLowPeriod?: string | null;
+  historicalLowNote?: string | null;
+  historicalLowSources?: {
+    label: string;
+    url: string;
+    kind: string;
+    publishedAt?: string | null;
+    quotedPrice?: string;
+  }[];
+  historicalLowCheckedAt?: string | null;
   merchant?: string;
   priceSource?: string;
   source?: string;

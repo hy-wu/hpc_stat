@@ -7,8 +7,9 @@ import {
   sortCollator, getNestedValue, getValueAsText, uniqueValues,
   formatNumber, isUsableNumber, sanitizeUrl,
 } from "../lib/format";
-import { matchesRules, matchesGlobalSearch, matchesArrayFilter, type RuleEngineOptions } from "../lib/filter";
-import { renderRules } from "../lib/rules-ui";
+import { matchesRules, matchesRuleGroups, matchesGlobalSearch, matchesArrayFilter, type RuleEngineOptions } from "../lib/filter";
+import { renderRules, renderRuleGroups } from "../lib/rules-ui";
+import { parseRuleText, serializeRuleGroups } from "../lib/rule-text";
 import { renderColumnPicker, syncColumnPickerState, type ColumnPickerItem } from "../lib/column-picker";
 import { getHeatmapColor, getHeatmapPercent, getHeatmapLengthPercent, shouldHeatmapField, computeColumnStats, type HeatStat } from "../lib/heatmap";
 import { buildCsv, downloadBlob } from "../lib/csv";
@@ -18,7 +19,7 @@ import { dataUrl } from "../lib/data-url";
 import { canonicalHardwareVendor, getHardwareVendor, hardwareVendorIcon } from "../lib/hardware-vendors";
 import { SUBSCRIPTION_FAMILIES } from "../lib/subscriptions";
 import type { FieldDef } from "../types/fields";
-import type { FilterRule, SortDirection } from "../types/common";
+import type { FilterRule, FilterRuleGroup, SortDirection } from "../types/common";
 
 // ---- Page config types ----
 interface FilterDef {
@@ -41,6 +42,7 @@ interface FlatPageConfig {
   dataUrl: string;
   fieldsUrl: string;
   ruleEngineOptions: RuleEngineOptions;
+  enableRuleGroups?: boolean;
   defaultSortField: string;
   defaultSortDirection: SortDirection;
   filters: FilterDef[];
@@ -88,6 +90,9 @@ const state = {
   sortDirection: "desc" as SortDirection,
   globalSearch: "",
   rules: [] as FilterRule[],
+  ruleGroups: [] as FilterRuleGroup[],
+  ruleText: "",
+  ruleTextError: "",
   compact: true,
   config: null as FlatPageConfig | null,
   vendorLinks: {} as Record<string, string>,
@@ -104,15 +109,20 @@ async function init() {
   const pageId = root.dataset.flatPage!;
   state.config = getPageConfig(pageId);
   if (!state.config) return;
+  if (state.config.enableRuleGroups) {
+    const addButton = q("addRuleButton");
+    if (addButton) addButton.textContent = "添加比较组";
+  }
 
   state.sortField = state.config.defaultSortField;
   state.sortDirection = state.config.defaultSortDirection;
 
   try {
-    const [dataRes, fieldsRes, handDataRes] = await Promise.all([
+    const [dataRes, fieldsRes, handDataRes, historicalLowRes] = await Promise.all([
       fetch(state.config.dataUrl),
       fetch(state.config.fieldsUrl),
       pageId === "models" ? fetch(dataUrl("hand/paratera20260809.json")) : Promise.resolve(null),
+      pageId === "gpu" ? fetch(dataUrl("gpu-historical-lows.json")) : Promise.resolve(null),
     ]);
     const rawData = await dataRes.json();
     const fieldConfig = await fieldsRes.json();
@@ -124,6 +134,10 @@ async function init() {
     if (handDataRes) {
       const handData = await handDataRes.json() as Record<string, unknown>[];
       rows = mergeHandModelRows(rows, handData);
+    }
+    if (historicalLowRes) {
+      const historicalData = await historicalLowRes.json() as { checkedAt?: string; records?: Record<string, unknown>[] };
+      rows = mergeHistoricalLowRecords(rows, historicalData.records ?? [], historicalData.checkedAt);
     }
     if (state.config.enrichRows) {
       rows = state.config.enrichRows(rows);
@@ -176,8 +190,23 @@ function getPageConfig(pageId: string): FlatPageConfig {
   }
 }
 
+function mergeHistoricalLowRecords(
+  rows: Record<string, unknown>[],
+  records: Record<string, unknown>[],
+  checkedAt?: string,
+): Record<string, unknown>[] {
+  const byId = new Map(records.map((record) => [String(record.id), record]));
+  return rows.map((row) => {
+    const record = byId.get(String(row.id));
+    if (!record) return row;
+    const fields = { ...record };
+    delete fields.id;
+    return { ...row, ...fields, historicalLowCheckedAt: checkedAt ?? null };
+  });
+}
+
 // ---- GPU localStorage merging ----
-const GPU_SEED_VERSION = 5;
+const GPU_SEED_VERSION = 9;
 const GPU_STORAGE_KEY = "unified-gpu-table-data";
 const GPU_STORAGE_VERSION_KEY = "unified-gpu-table-seed-version";
 
@@ -276,6 +305,52 @@ function gpuPostInit(ctx: PostInitContext) {
   });
 }
 
+function applyHistoricalLowPrice(gpu: Record<string, unknown>): void {
+  const communityLow = gpu.communityHistoricalLowCNY ?? gpu.historicalLowCNY;
+  if (!isUsableNumber(communityLow) || Number(communityLow) <= 0) return;
+
+  gpu.communityHistoricalLowCNY = Number(communityLow);
+  for (const key of ["historicalLowQualifier", "historicalLowDate", "historicalLowPeriod", "historicalLowNote", "historicalLowSources"]) {
+    const communityKey = `community${key[0].toUpperCase()}${key.slice(1)}`;
+    if (gpu[communityKey] === undefined) gpu[communityKey] = gpu[key];
+  }
+
+  const currentPrice = gpu.priceCNY;
+  const currentIsLower = isUsableNumber(currentPrice) && Number(currentPrice) > 0
+    && Number(currentPrice) < Number(communityLow);
+  if (!currentIsLower) {
+    gpu.historicalLowCNY = Number(communityLow);
+    gpu.historicalLowQualifier = gpu.communityHistoricalLowQualifier;
+    gpu.historicalLowDate = gpu.communityHistoricalLowDate;
+    gpu.historicalLowPeriod = gpu.communityHistoricalLowPeriod;
+    gpu.historicalLowNote = gpu.communityHistoricalLowNote;
+    gpu.historicalLowSources = gpu.communityHistoricalLowSources;
+    return;
+  }
+
+  const price = Number(currentPrice);
+  const updated = typeof gpu.priceUpdated === "string" ? gpu.priceUpdated : "日期未记录";
+  const merchant = typeof gpu.merchant === "string" && gpu.merchant ? gpu.merchant : "existing";
+  const communitySources = Array.isArray(gpu.communityHistoricalLowSources)
+    ? gpu.communityHistoricalLowSources as Record<string, unknown>[]
+    : [];
+  gpu.historicalLowCNY = price;
+  gpu.historicalLowQualifier = "exact";
+  gpu.historicalLowDate = gpu.priceUpdated ?? null;
+  gpu.historicalLowPeriod = `${updated} 项目现有价格快照`;
+  gpu.historicalLowNote = `现有价格快照 ¥${formatNumber(price)} 低于社区历史记录 ¥${formatNumber(Number(communityLow))}，取较低值；该快照不是闲鱼最低标价。原记录：${String(gpu.communityHistoricalLowNote ?? "")}`;
+  gpu.historicalLowSources = [
+    {
+      label: `项目现有价格快照（${merchant}，非最低标价）`,
+      url: "",
+      kind: "项目价格快照",
+      publishedAt: gpu.priceUpdated ?? null,
+      quotedPrice: `¥${formatNumber(price)}`,
+    },
+    ...communitySources,
+  ];
+}
+
 // ---- GPU config ----
 function gpuConfig(): FlatPageConfig {
   return {
@@ -283,6 +358,7 @@ function gpuConfig(): FlatPageConfig {
     dataUrl: dataUrl("gpus.json"),
     fieldsUrl: dataUrl("gpu-fields.json"),
     ruleEngineOptions: { invalidNumberBehavior: "reject" },
+    enableRuleGroups: true,
     defaultSortField: "vramGB",
     defaultSortDirection: "desc",
     filters: [
@@ -318,6 +394,7 @@ function gpuConfig(): FlatPageConfig {
       rows.map((gpu) => {
         const g: Record<string, unknown> = { ...gpu, vendor: canonicalHardwareVendor(gpu.vendor) };
         delete g.tflopsPerWatt;
+        applyHistoricalLowPrice(g);
         const ratios: [string, string, string, number][] = [
           ["pricePerGb", "priceUSD", "vramGB", 2],
           ["cnyPerGb", "priceCNY", "vramGB", 1],
@@ -352,6 +429,37 @@ function gpuConfig(): FlatPageConfig {
   };
 }
 
+function gpuHistoricalLowSources(row: Record<string, unknown>): Record<string, unknown>[] {
+  return Array.isArray(row.historicalLowSources)
+    ? row.historicalLowSources.filter((source): source is Record<string, unknown> => typeof source === "object" && source !== null)
+    : [];
+}
+
+function gpuHistoricalLowTitle(row: Record<string, unknown>): string {
+  const qualifierLabels: Record<string, string> = {
+    exact: "明确点价（仍可能是挂牌而非成交）",
+    approx: "约数",
+    "range-low": "公开区间下限",
+    "upper-bound": "公开上限；实际价格低于显示值",
+  };
+  const qualifier = String(row.historicalLowQualifier ?? "exact");
+  const parts = [
+    "已见公开记录的最低单卡/单颗买断价；不是当前可成交承诺，也不是闲鱼最低标价。",
+    `数值口径：${qualifierLabels[qualifier] ?? qualifier}`,
+    `价格时间：${String(row.historicalLowPeriod ?? row.historicalLowDate ?? "未注明")}`,
+  ];
+  if (row.historicalLowNote) parts.push(String(row.historicalLowNote));
+  const sources = gpuHistoricalLowSources(row).map((source) => {
+    const kind = source.kind ? `[${String(source.kind)}] ` : "";
+    const published = source.publishedAt ? `；发布于 ${String(source.publishedAt)}` : "";
+    const quoted = source.quotedPrice ? `；原文价格：${String(source.quotedPrice)}` : "";
+    return `${kind}${String(source.label ?? "来源")}${published}${quoted}${source.url ? `\n${String(source.url)}` : ""}`;
+  });
+  if (sources.length) parts.push(sources.join("\n"));
+  if (row.historicalLowCheckedAt) parts.push(`核验日期：${String(row.historicalLowCheckedAt)}`);
+  return parts.join("\n\n");
+}
+
 function gpuUnlockSources(row: Record<string, unknown>): Record<string, unknown>[] {
   return Array.isArray(row.unlockSources)
     ? row.unlockSources.filter((source): source is Record<string, unknown> => typeof source === "object" && source !== null)
@@ -373,7 +481,26 @@ function gpuUnlockTitle(row: Record<string, unknown>): string {
 function gpuFormatCellOverride(
   row: Record<string, unknown>,
   field: FieldDef,
+  stat: HeatStat | null,
 ): string | null {
+  if (field.key === "historicalLowCNY" && isUsableNumber(row.historicalLowCNY)) {
+    const price = Number(row.historicalLowCNY);
+    const title = gpuHistoricalLowTitle(row);
+    const primary = gpuHistoricalLowSources(row)
+      .map((source) => sanitizeUrl(source.url))
+      .find((url): url is string => Boolean(url));
+    const link = primary
+      ? `<a href="${escapeAttr(primary)}" target="_blank" rel="noreferrer" class="source-icon" aria-label="查看史低价来源" title="${escapeAttr(title)}">↗</a>`
+      : "";
+    const qualifier = row.historicalLowQualifier === "upper-bound" ? "<"
+      : row.historicalLowQualifier === "approx" ? "≈" : "";
+    const display = `${qualifier}¥${formatNumber(price)}`;
+    const value = field.heatmap && stat
+      ? `<div class="heatmap-container mini" title="${escapeAttr(title)}"><div class="heatmap-bar" style="width:${getHeatmapLengthPercent(price, stat).toFixed(1)}%;background:${getHeatmapColor(getHeatmapPercent(price, stat, field.inverseHeatmap))}"></div><span class="heatmap-value">${escapeHtml(display)}</span></div>`
+      : `<span class="price-value" title="${escapeAttr(title)}">${escapeHtml(display)}</span>`;
+    return `<div class="historical-low-cell">${value}${link}</div>`;
+  }
+
   const title = gpuUnlockTitle(row);
   if (field.key === "hardwareLimits" && Array.isArray(row.hardwareLimits)) {
     const limits = row.hardwareLimits.map(String).filter(Boolean);
@@ -890,7 +1017,7 @@ function getCellContext(): CellContext {
 }
 
 // ---- Filtering ----
-function getFilteredRows(): Record<string, unknown>[] {
+function getFilteredRows(ruleGroups = state.ruleGroups): Record<string, unknown>[] {
   const cfg = state.config!;
   const fields = state.fieldDefs;
   const searchFields: FieldDef[] = [
@@ -899,7 +1026,9 @@ function getFilteredRows(): Record<string, unknown>[] {
   ];
 
   let rows = state.allRows.filter((r) => matchesGlobalSearch(r, state.globalSearch, searchFields, getNestedValue));
-  rows = rows.filter((r) => matchesRules(r, state.rules, fields, cfg.ruleEngineOptions));
+  rows = rows.filter((r) => cfg.enableRuleGroups
+    ? matchesRuleGroups(r, ruleGroups, fields, cfg.ruleEngineOptions)
+    : matchesRules(r, state.rules, fields, cfg.ruleEngineOptions));
 
   // Apply dropdown filters
   for (const filter of cfg.filters) {
@@ -1002,12 +1131,25 @@ function render() {
   const activeFields = state.fieldDefs.filter((f) => state.visibleColumns.has(f.key));
 
   renderSummary(filtered);
+  updateRuleGroupCounts();
   renderTable(sorted, activeFields);
   if (state.config?.pageId === "subscriptions") {
     document.dispatchEvent(new CustomEvent("subscriptions:selection", {
       detail: { rows: filtered, allRows: state.allRows },
     }));
   }
+}
+
+function updateRuleGroupCounts() {
+  if (!state.config?.enableRuleGroups) return;
+  document.querySelectorAll<HTMLElement>("[data-rule-group-count]").forEach((element) => {
+    const group = state.ruleGroups[Number(element.dataset.ruleGroupCount)];
+    if (!group?.some((rule) => rule.value.trim())) {
+      element.textContent = "";
+      return;
+    }
+    element.textContent = `命中 ${getFilteredRows([group]).length}`;
+  });
 }
 
 function renderSummary(rows: Record<string, unknown>[]) {
@@ -1269,6 +1411,41 @@ function syncPickerState() {
 function renderRulesUI() {
   const container = q("filterRules");
   if (!container) return;
+  if (state.config?.enableRuleGroups) {
+    renderRuleGroups(container, state.ruleGroups, state.fieldDefs, {
+      text: state.ruleText,
+      error: state.ruleTextError,
+    }, {
+      onRulesChanged: (groups, redraw) => {
+        state.ruleGroups = groups;
+        state.ruleText = serializeRuleGroups(groups);
+        const textInput = q<HTMLTextAreaElement>("ruleTextInput");
+        if (textInput && document.activeElement !== textInput) textInput.value = state.ruleText;
+        state.ruleTextError = "";
+        const errorElement = document.querySelector<HTMLElement>("[data-rule-text-error]");
+        if (errorElement) {
+          errorElement.hidden = true;
+          errorElement.textContent = "";
+        }
+        if (redraw) renderRulesUI();
+        render();
+      },
+      onApplyText: (text) => {
+        try {
+          const groups = parseRuleText(text, state.fieldDefs);
+          state.ruleGroups = groups;
+          state.ruleText = serializeRuleGroups(groups);
+          state.ruleTextError = "";
+        } catch (error) {
+          state.ruleText = text;
+          state.ruleTextError = error instanceof Error ? error.message : String(error);
+        }
+        renderRulesUI();
+        render();
+      },
+    });
+    return;
+  }
   renderRules(container, state.rules, state.fieldDefs, {
     onRulesChanged: () => render(),
   });
@@ -1302,6 +1479,9 @@ function bindEvents() {
   q("resetFiltersButton")?.addEventListener("click", () => {
     state.globalSearch = "";
     state.rules = [];
+    state.ruleGroups = [];
+    state.ruleText = "";
+    state.ruleTextError = "";
     const search = q<HTMLInputElement>("globalSearch");
     if (search) search.value = "";
     for (const filter of cfg.filters) {
@@ -1315,6 +1495,14 @@ function bindEvents() {
   q("addRuleButton")?.addEventListener("click", () => {
     const defaultField = state.fieldDefs.find((f) => f.type === "number")?.key
       ?? state.fieldDefs[0]?.key ?? "name";
+    if (cfg.enableRuleGroups) {
+      state.ruleGroups.push([{ field: defaultField, op: ">=", value: "" }]);
+      state.ruleText = serializeRuleGroups(state.ruleGroups);
+      state.ruleTextError = "";
+      renderRulesUI();
+      render();
+      return;
+    }
     state.rules.push({ field: defaultField, op: ">=", value: "" });
     renderRulesUI();
     render();

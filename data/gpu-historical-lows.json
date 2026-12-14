@@ -1,0 +1,3446 @@
+{
+  "checkedAt": "2026-12-09",
+  "method": "收录公开社区、论坛、视频、历史促销、厂商披露或媒体回溯中明确对应型号的单卡/单颗买断价；排除租赁、回收、配件、维修/坏卡、整机分摊和异型号。区间下限、约数与上限均标 qualifier，不等于已证实成交。",
+  "records": [
+    {
+      "id": "nvidia-cmp-30hx",
+      "historicalLowCNY": 120,
+      "historicalLowDate": "2026-07",
+      "historicalLowPeriod": "2026年7月底（2026年9月回溯）",
+      "historicalLowNote": "单卡正常买断到手价；媒体回溯B站到手体验称120元购入，未展示独立支付凭证，成色未量化。",
+      "historicalLowSources": [
+        {
+          "label": "30HX从120涨到200+：显卡封仓的9月",
+          "url": "https://post.smzdm.com/p/a95g70n7/",
+          "kind": "媒体回溯",
+          "publishedAt": "2026-09-02",
+          "quotedPrice": "7月底B站到手体验晒出120元购入"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-cmp-40hx",
+      "historicalLowCNY": 250,
+      "historicalLowDate": null,
+      "historicalLowPeriod": "矿潮退去后一度250–300元（2026年回溯，未给具体年月）",
+      "historicalLowNote": "取250–300元区间下限，只有回溯区间，无逐条成交凭证，也未统一说明补电容情况及成色；2024年300元报价仅作时间旁证。",
+      "historicalLowSources": [
+        {
+          "label": "矿卡解锁潮满月：40HX从369涨到423",
+          "url": "https://post.m.smzdm.com/p/a260g942/",
+          "kind": "媒体回溯",
+          "publishedAt": "2026-09-27",
+          "quotedPrice": "40HX一度只卖250–300元"
+        },
+        {
+          "label": "高性价比显卡推荐之300档最强显卡40HX",
+          "url": "https://www.congwuku.com/2024/05/1457.html",
+          "kind": "社区行情",
+          "publishedAt": "2024-05-03",
+          "quotedPrice": "售价仅300元"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-cmp-50hx",
+      "historicalLowCNY": 550,
+      "historicalLowDate": "2022-11-05",
+      "historicalLowPeriod": "2022年11月5日",
+      "historicalLowNote": "550元包邮是当时影驰、微星整卡的基本行情；作者本人实际花700元购买，因此550元不是其实付价，且无逐条成交凭证。",
+      "historicalLowSources": [
+        {
+          "label": "八块腹肌显卡再就业故事",
+          "url": "https://ydjsir.com.cn/2022/11/05/CMPGPU/index.html",
+          "kind": "社区行情",
+          "publishedAt": "2022-11-05",
+          "quotedPrice": "50HX价格基本在550包邮左右"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-cmp-90hx",
+      "historicalLowCNY": 399,
+      "historicalLowDate": "2026-05",
+      "historicalLowPeriod": "2026年5月（2026年9月回溯）",
+      "historicalLowNote": "399元说法正文可见，但原文明确是399–610元挂牌区间的下限，不是已证实成交价；没有逐条订单及成色凭证。",
+      "historicalLowSources": [
+        {
+          "label": "矿卡解锁潮满月：40HX从369涨到423、90HX翻倍",
+          "url": "https://post.m.smzdm.com/p/a260g942/",
+          "kind": "媒体回溯",
+          "publishedAt": "2026-09-27",
+          "quotedPrice": "2026年5月90HX清一色399–610元挂牌"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-cmp-170hx",
+      "historicalLowCNY": 300,
+      "historicalLowDate": null,
+      "historicalLowPeriod": "2022–2023年矿难后；快科技仅称“此前”",
+      "historicalLowNote": "300–500元说法在快科技正文可见，另一回溯文进一步给出2022–2023年口径；300元为长期挂牌区间下限，无逐条成交及成色凭证。",
+      "historicalLowSources": [
+        {
+          "label": "5年前老卡一夜涨价1.2万！英伟达CMP 170HX一键破解工具开源",
+          "url": "https://news.mydrivers.com/1/1142/1142215.htm",
+          "kind": "媒体回溯",
+          "publishedAt": "2026-08-07",
+          "quotedPrice": "此前闲鱼等二手平台300–500元"
+        },
+        {
+          "label": "CMP 170HX：300块的矿卡，如何被重估到过万",
+          "url": "https://blog.csdn.net/2601_97476494/article/details/171612784",
+          "kind": "媒体回溯",
+          "publishedAt": "2026-11-30",
+          "quotedPrice": "2022–2023矿难后300–500元"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-p106-100",
+      "historicalLowCNY": 50,
+      "historicalLowDate": "2023-07",
+      "historicalLowPeriod": "2023年7月“最近”二手平台行情",
+      "historicalLowNote": "50元为50–70元可购区间下限，并非单条50元成交；另有62元实购且多款游戏实测可用的正常整卡晒单作旁证，无风扇配件价未采用。",
+      "historicalLowSources": [
+        {
+          "label": "Nvidia P102-100矿卡拆解及驱动安装体验",
+          "url": "http://blog.yazawaniko.com/index.php/archives/258",
+          "kind": "社区行情",
+          "publishedAt": "2023-07-08",
+          "quotedPrice": "P106-100只需要50–70元即可买到"
+        },
+        {
+          "label": "e3-1226v3+p106-100也能轻松上手",
+          "url": "https://post.m.smzdm.com/p/avxovmrn/",
+          "kind": "社区晒单",
+          "publishedAt": "2023-10-01",
+          "quotedPrice": "P106-100 6G矿卡62元"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-p106-090",
+      "historicalLowCNY": 50,
+      "historicalLowDate": "2022-10-14",
+      "historicalLowPeriod": "2022年10月14日当面交易",
+      "historicalLowNote": "正常整卡实购：卖家原按6G报70元，买家认出3G后以50元成交；能识别，驱动、跑分、温度及游戏测试正常，成色很新，但无平台订单截图。",
+      "historicalLowSources": [
+        {
+          "label": "50元的p106-90算是捡漏吧",
+          "url": "https://tieba.baidu.com/p/8089165430",
+          "kind": "社区成交",
+          "publishedAt": "2022-10-14",
+          "quotedPrice": "本来卖70元，认出3G后50元成交"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-p104-100",
+      "historicalLowCNY": 79,
+      "historicalLowDate": "2025-08",
+      "historicalLowPeriod": "2025年8月晒单时",
+      "historicalLowNote": "批量购买4张，79元/张包邮；渲染及Ollama实测可用，但积灰严重、硅脂和导热垫老化，作者进行了清灰整备；无订单截图。",
+      "historicalLowSources": [
+        {
+          "label": "P104-100矿渣再就业指南",
+          "url": "https://www.nekopara.uk/archives/p104-100-reborn.html",
+          "kind": "社区晒单",
+          "publishedAt": "2025-08-25",
+          "quotedPrice": "79元包邮，一口气买了四张"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-p102-100",
+      "historicalLowCNY": 180,
+      "historicalLowDate": null,
+      "historicalLowPeriod": "2026年（原2025年文章的后续更新）",
+      "historicalLowNote": "180元来自正文2026年更新，不是2025年首发时价格；属于二手整卡行情，无逐条成交及成色凭证，另有2022年200元开箱作旁证。",
+      "historicalLowSources": [
+        {
+          "label": "在Incus容器中使用NVIDIA显卡",
+          "url": "https://www.dhao2001.com/2025/01/15/incus-nvidia-gpu/",
+          "kind": "社区行情",
+          "publishedAt": "2025-01-15",
+          "quotedPrice": "2026年更新：P102只需要180元"
+        },
+        {
+          "label": "200币的1080ti开箱！P102-100 10G",
+          "url": "https://www.bilibili.com/video/BV1Y24y127PF/",
+          "kind": "社区晒单",
+          "publishedAt": "2022-11-10",
+          "quotedPrice": "200币的P102-100 10G开箱"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-tesla-p4",
+      "historicalLowCNY": 280,
+      "historicalLowDate": null,
+      "historicalLowPeriod": "2024-03-28前的已购记录",
+      "historicalLowNote": "Chiphell用户自述“280 pdd买了一个”，属买断而非租赁；未附订单、成色及具体购买日，二手属性主要来自同帖二手涨价语境。",
+      "historicalLowSources": [
+        {
+          "label": "Chiphell：Tesla p4现在值得入手吗（wun_008回复）",
+          "url": "https://www.chiphell.com/forum.php?mod=viewthread&action=printable&tid=2594205",
+          "kind": "社区回帖",
+          "publishedAt": "2024-03-28",
+          "quotedPrice": "280元"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-tesla-p40",
+      "historicalLowCNY": 500,
+      "historicalLowDate": null,
+      "historicalLowPeriod": "2023-06-28视频所述涨价前低价",
+      "historicalLowNote": "视频标题明确写“从500涨到1600”，型号为Tesla P40；500元是涨价起点而非订单成交价，未给低价出现的具体月份及成色。",
+      "historicalLowSources": [
+        {
+          "label": "哔哩哔哩：从500涨到1600？Tesla P40散热+驱动魔改",
+          "url": "https://www.bilibili.com/video/BV1Wj411S7vK/",
+          "kind": "社区视频",
+          "publishedAt": "2023-06-28",
+          "quotedPrice": "500元（涨价前）"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-p100-pcie-16gb",
+      "historicalLowCNY": 299,
+      "historicalLowDate": "2025-12-13",
+      "historicalLowPeriod": "2025年12月；帖称299–350元已持续很久",
+      "historicalLowNote": "替代现有398元。标题给出P100 16GB为299–350元，后续回复明确区分SXM2与PCIe并指PCIe版在2025年降价；取区间下限，属于社区行情而非成交凭证。",
+      "historicalLowSources": [
+        {
+          "label": "Chiphell：P100 16GB跌到299～350元",
+          "url": "https://www.chiphell.com/forum.php?mod=viewthread&action=printable&tid=2764991",
+          "kind": "社区行情",
+          "publishedAt": "2025-12-13",
+          "quotedPrice": "P100 16GB 299–350元；回帖明确PCIe版今年跳水"
+        },
+        {
+          "label": "398元16G显存计算卡Tesla P100测评",
+          "url": "https://post.smzdm.com/zz/p/aeokq9lz/",
+          "kind": "媒体转载",
+          "publishedAt": "2025-10-20",
+          "quotedPrice": "398元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-tesla-p100-sxm2-16gb",
+      "historicalLowCNY": 260,
+      "historicalLowDate": "2024-12",
+      "historicalLowPeriod": "2024年12月（2025-01-31回顾）",
+      "historicalLowNote": "NGA帖明确为P100 SXM2 16G，回顾“上个月大概260元到270元”，取区间下限；这是8卡方案中的单卡行情估算，并非晒单成交。",
+      "historicalLowSources": [
+        {
+          "label": "NGA：1万元128G显存DeepSeek平台，8卡P100 SXM2",
+          "url": "https://ngabbs.com/read.php?tid=43169069",
+          "kind": "社区行情",
+          "publishedAt": "2025-01-31",
+          "quotedPrice": "260–270元/张（2024年12月）"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-v100-pcie-16gb",
+      "historicalLowCNY": 3000,
+      "historicalLowDate": "2025-12-13",
+      "historicalLowPeriod": "2025年12月社区二手行情",
+      "historicalLowNote": "替代现有3200元。正文明确“PCI-E版本的现价接近3000元”，仅作约数行情；与同帖SXM2 16GB不到400元严格分开。",
+      "historicalLowSources": [
+        {
+          "label": "Chiphell：P100与V100 16GB价格讨论",
+          "url": "https://www.chiphell.com/forum.php?mod=viewthread&action=printable&tid=2764991",
+          "kind": "社区行情",
+          "publishedAt": "2025-12-13",
+          "quotedPrice": "V100 PCIe 16GB现价接近3000元"
+        },
+        {
+          "label": "599元IBM拆机V100 SXM2 16G（文内PCIe对照价）",
+          "url": "https://post.smzdm.com/p/az7orlx5/",
+          "kind": "媒体行情",
+          "publishedAt": "2025-04-28",
+          "quotedPrice": "3200元（V100 PCIe 16G）"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "nvidia-t4",
+      "historicalLowCNY": 2800,
+      "historicalLowDate": "2026-05",
+      "historicalLowPeriod": "2026年5月上海赛格二手报价",
+      "historicalLowNote": "媒体称T4 16G二手报价约2800–3200元，取区间下限；属于档口报价而非已核验成交，同文表格另列2026年5月均价2950元。",
+      "historicalLowSources": [
+        {
+          "label": "道通存储：2026年回收服务器显卡行情",
+          "url": "https://www.dt-stor.com/yingpanbaike/22321.html",
+          "kind": "媒体行情",
+          "publishedAt": "2026-05-21",
+          "quotedPrice": "2800–3200元"
+        }
+      ]
+    },
+    {
+      "id": "amd-instinct-mi50",
+      "historicalLowCNY": 600,
+      "historicalLowDate": "2025-08-06",
+      "historicalLowPeriod": "2025年8月视频晒单时",
+      "historicalLowNote": "替代现有1028元。作者自费购买两张MI50 32GB，明确当时600元/张并确认两张均为真实32GB；未展示订单，散热改装成本另计。",
+      "historicalLowSources": [
+        {
+          "label": "600元32G显存显卡？双卡Windows跑本地大模型，Mi50-32G",
+          "url": "https://www.bilibili.com/video/BV111twzqEjW/",
+          "kind": "社区购买晒单",
+          "publishedAt": "2025-08-06",
+          "quotedPrice": "MI50 32GB 600元/张；自费购买测试"
+        },
+        {
+          "label": "上述视频文字稿",
+          "url": "https://lilys.ai/notes/zh/bitcoin-bear-market-20251214/budget-32g-gpu-mi50-llm-windows",
+          "kind": "视频文字稿",
+          "publishedAt": null,
+          "quotedPrice": "一次性购买两张，目前价格600元/张，确认真实32GB"
+        },
+        {
+          "label": "Cloud Atlas：AMD Radeon Instinct MI50购买与使用记录",
+          "url": "https://cloud-atlas.readthedocs.io/zh-cn/latest/machine_learning/hardware/amd_gpu/amd_mi50.html",
+          "kind": "个人文档",
+          "publishedAt": null,
+          "quotedPrice": "1028元/张（32GB；共购2张）"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-instinct-mi100",
+      "historicalLowCNY": 900,
+      "historicalLowDate": "2025-04-16",
+      "historicalLowPeriod": "2025年4月社区二手行情",
+      "historicalLowNote": "Chiphell帖明确写MI100 32G在“黄鱼”约900元、无风扇；是社区行情而非成交订单，不能当作有质保的批量成交价。",
+      "historicalLowSources": [
+        {
+          "label": "Chiphell：AMD MI50/MI100大船",
+          "url": "https://www.chiphell.com/thread-2688766-1-1.html",
+          "kind": "社区行情",
+          "publishedAt": "2025-04-16",
+          "quotedPrice": "约900元（MI100 32G）"
+        }
+      ]
+    },
+    {
+      "id": "amd-instinct-mi25",
+      "historicalLowCNY": 300,
+      "historicalLowDate": "2026-03-05",
+      "historicalLowPeriod": "2026年3月二手改装卡行情",
+      "historicalLowNote": "聚合页正文给出MI25约300–400元，取区间下限；并非精确成交价，页面标明内容由AI生成，实测卡经过散热改装并刷WX9100 VBIOS，证据强度较弱。",
+      "historicalLowSources": [
+        {
+          "label": "300多元MI25改装实测",
+          "url": "https://post.smzdm.com/p/a70q26p5",
+          "kind": "媒体AI摘要",
+          "publishedAt": "2026-03-05",
+          "quotedPrice": "300–400元"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-4090",
+      "historicalLowCNY": 14599,
+      "historicalLowDate": "2024-02-29",
+      "historicalLowPeriod": "2024年初二手买断",
+      "historicalLowNote": "Chiphell用户称在海鲜市场以14599元买入TUF 4090 OC，属明确单卡购买记录。同帖另有人回忆2024年1月曾到“13000+”，但非精确报价且有争议，故未采用。",
+      "historicalLowSources": [
+        {
+          "label": "4090价格又上去了？",
+          "url": "https://www.chiphell.com/forum.php?mod=viewthread&tid=2587241&extra=page%3D135&ordertype=1&page=1&mobile=2",
+          "kind": "社区购买记录",
+          "publishedAt": "2024-02-29",
+          "quotedPrice": "TUF 4090 OC，14599元买入"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3090",
+      "historicalLowCNY": 4500,
+      "historicalLowDate": "2026-03-26",
+      "historicalLowPeriod": "2026年3月二手行情",
+      "historicalLowNote": "低于已有5500元记录；3090 24GB二手4500–5000元，取下限，无逐条订单。",
+      "historicalLowSources": [
+        {
+          "label": "2026年个人AI爱好者显卡选购指南",
+          "url": "https://blog.51cto.com/u_16213690/14601515",
+          "kind": "二手行情",
+          "publishedAt": "2026-05-15",
+          "quotedPrice": "RTX 3090 24G二手4500–5000元"
+        },
+        {
+          "label": "咨询一个人工智能双3090显卡的装机配置",
+          "url": "https://ngabbs.com/read.php?tid=38901114",
+          "kind": "社区行情",
+          "publishedAt": "2024-01-05",
+          "quotedPrice": "二手带保3090实价5500左右一张"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-3080-10gb",
+      "historicalLowCNY": 1700,
+      "historicalLowDate": "2026",
+      "historicalLowPeriod": "2026年二手行情",
+      "historicalLowNote": "低于已有2000元记录；3080 10GB二手1700–2000元，取下限，无逐条订单。",
+      "historicalLowSources": [
+        {
+          "label": "新卡断供二手涨价选购指南",
+          "url": "https://post.m.smzdm.com/p/ad7vn8qp/",
+          "kind": "二手行情",
+          "publishedAt": null,
+          "quotedPrice": "RTX 3080 10GB在1700–2000元"
+        },
+        {
+          "label": "现阶段2000元左右的显卡哪款性价比高？",
+          "url": "https://www.chiphell.com/forum.php?mod=viewthread&tid=2630603&extra=page%3D1&ordertype=1&mobile=2",
+          "kind": "社区行情",
+          "publishedAt": "2024-08-29",
+          "quotedPrice": "2000能买个二手的3080 10G"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-3080-ti",
+      "historicalLowCNY": 3600,
+      "historicalLowDate": "2024-12-18",
+      "historicalLowPeriod": "2024年末二手买断",
+      "historicalLowNote": "买家明确称索泰3080 Ti PGF OC以3600元入手，随后描述外观、压力测试正常且判断无拆修；仍属个人自述，不能独立排除矿史。",
+      "historicalLowSources": [
+        {
+          "label": "关于3080ti系列显卡锁算力版本",
+          "url": "https://www.chiphell.com/archiver/tid-2659273.html",
+          "kind": "社区购买记录",
+          "publishedAt": "2024-12-18",
+          "quotedPrice": "3080 Ti PGF OC，3600元入手"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3070",
+      "historicalLowCNY": 1300,
+      "historicalLowDate": "2026-08-23",
+      "historicalLowPeriod": "2026年8月社区样本行情",
+      "historicalLowNote": "低于已有1500元记录；媒体汇总社区样本称3070约1300元，无具体订单。",
+      "historicalLowSources": [
+        {
+          "label": "5060Ti涨价与老卡皇二手行情",
+          "url": "https://post.m.smzdm.com/p/apqxovew/",
+          "kind": "社区行情汇总",
+          "publishedAt": "2026-08-23",
+          "quotedPrice": "3070约1300元"
+        },
+        {
+          "label": "3050 6G上市了",
+          "url": "https://ngabbs.com/read.php?tid=39194835",
+          "kind": "社区行情",
+          "publishedAt": "2024-02-03",
+          "quotedPrice": "1500可以买一张3070；矿渣3070不早1500了"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "nvidia-rtx-3070-ti",
+      "historicalLowCNY": 2000,
+      "historicalLowDate": "2024-09-26",
+      "historicalLowPeriod": "2024年二手买断",
+      "historicalLowNote": "NGA二手过渡卡讨论中，用户列出自己持有的EVGA 3070 Ti FTW为2000元；语境明确为二手，但未附订单和矿史。",
+      "historicalLowSources": [
+        {
+          "label": "个人观点：当前等待50系最佳二手过渡显卡",
+          "url": "https://ngabbs.com/read.php?tid=41804140",
+          "kind": "社区行情",
+          "publishedAt": "2024-09-26",
+          "quotedPrice": "2000元的EVGA 3070 Ti FTW"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3060-12gb",
+      "historicalLowCNY": 1200,
+      "historicalLowDate": "2026-01",
+      "historicalLowPeriod": "2026年初二手行情回溯",
+      "historicalLowNote": "低于已有1800元记录；正文明确称3060 12G从年初1200元涨到1400–1600元，1200元为回溯点价。",
+      "historicalLowSources": [
+        {
+          "label": "新卡断供二手涨价选购指南",
+          "url": "https://post.m.smzdm.com/p/ad7vn8qp/",
+          "kind": "媒体行情回溯",
+          "publishedAt": null,
+          "quotedPrice": "3060 12G从年初的1200元涨到1400–1600元"
+        },
+        {
+          "label": "个人观点：当前等待50系最佳二手过渡显卡",
+          "url": "https://ngabbs.com/read.php?tid=41804140",
+          "kind": "社区行情",
+          "publishedAt": "2024-09-26",
+          "quotedPrice": "1800只能买到3060 12G"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-rtx-3060-ti",
+      "historicalLowCNY": 1200,
+      "historicalLowDate": "2026-08-23",
+      "historicalLowPeriod": "2026年8月社区卖出记录",
+      "historicalLowNote": "低于已有1400元记录；媒体汇总称有人刚以1200元卖出3060 Ti，是卖出自述而非买单。",
+      "historicalLowSources": [
+        {
+          "label": "5060Ti涨价与老卡皇二手行情",
+          "url": "https://post.m.smzdm.com/p/apqxovew/",
+          "kind": "社区卖出记录",
+          "publishedAt": "2026-08-23",
+          "quotedPrice": "有人刚1200元出了一张3060Ti"
+        },
+        {
+          "label": "3050 6G上市了",
+          "url": "https://ngabbs.com/read.php?tid=39194835",
+          "kind": "社区行情",
+          "publishedAt": "2024-02-03",
+          "quotedPrice": "1400元档与3060 Ti/6700 XT矿渣混战"
+        },
+        {
+          "label": "2024年了，这些200元到1500元价位二手显卡的确不错",
+          "url": "https://www.sohu.com/a/759880393_128753",
+          "kind": "社区装机文",
+          "publishedAt": "2024-02-24",
+          "quotedPrice": "3060 Ti大约1500元左右"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-rtx-2080-ti",
+      "historicalLowCNY": 1100,
+      "historicalLowDate": "2025-12-17",
+      "historicalLowPeriod": "2025年12月社区行情回复",
+      "historicalLowNote": "低于已有1500元记录；回复明确1100元为原装2080 Ti 11G但有矿，不混入22G魔改版。",
+      "historicalLowSources": [
+        {
+          "label": "二手显卡性价比讨论",
+          "url": "https://www.chiphell.com/thread-2765629-1-1.html",
+          "kind": "社区行情",
+          "publishedAt": "2025-12-17",
+          "quotedPrice": "1100元的2080ti 11G原装卡，但有矿"
+        },
+        {
+          "label": "2024年了入手2080s理智么？",
+          "url": "https://ngabbs.com/read.php?tid=41456500",
+          "kind": "社区行情",
+          "publishedAt": "2024-08-28",
+          "quotedPrice": "现在1500可以买2080 Ti"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-rtx-2060",
+      "historicalLowCNY": 500,
+      "historicalLowDate": "2024-02-24",
+      "historicalLowPeriod": "2024年初个别二手买断",
+      "historicalLowNote": "搜狐文章转述网友以500元买到RTX 2060 6G，容量明确且未提故障；但文章同时称其“不可多得”，属于孤立捡漏，不能当作普遍行情。",
+      "historicalLowSources": [
+        {
+          "label": "2024年了，这些200元到1500元价位二手显卡的确不错",
+          "url": "https://www.sohu.com/a/759880393_128753",
+          "kind": "社区装机文",
+          "publishedAt": "2024-02-24",
+          "quotedPrice": "500元买到RTX 2060 6G"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtx-1660-super",
+      "historicalLowCNY": 650,
+      "historicalLowDate": "2026",
+      "historicalLowPeriod": "2026年二手行情",
+      "historicalLowNote": "低于已有900元记录；1660 Super为650–850元，取下限，无具体订单。",
+      "historicalLowSources": [
+        {
+          "label": "新卡断供二手涨价选购指南",
+          "url": "https://post.m.smzdm.com/p/ad7vn8qp/",
+          "kind": "二手行情",
+          "publishedAt": null,
+          "quotedPrice": "GTX 1660 Super在650–850元"
+        },
+        {
+          "label": "二手卡涨成这样有人买么？",
+          "url": "https://ngabbs.com/read.php?tid=39648244",
+          "kind": "社区行情",
+          "publishedAt": "2024-03-23",
+          "quotedPrice": "1660S/Ti也九百了；900块的1660S矿"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-gtx-1080-ti",
+      "historicalLowCNY": 620,
+      "historicalLowDate": "2026-08-23",
+      "historicalLowPeriod": "2026年8月社区购买记录汇总",
+      "historicalLowNote": "低于已有1000元记录；媒体汇总明确有人620元收到1080 Ti，同时主流区间为700–950元。",
+      "historicalLowSources": [
+        {
+          "label": "5060Ti涨价与老卡皇二手行情",
+          "url": "https://post.m.smzdm.com/p/apqxovew/",
+          "kind": "社区购买记录汇总",
+          "publishedAt": "2026-08-23",
+          "quotedPrice": "有620元收到的1080Ti"
+        },
+        {
+          "label": "一千块的二手1080TI如何",
+          "url": "https://ngabbs.com/read.php?tid=41730898",
+          "kind": "社区行情",
+          "publishedAt": "2024-09-20",
+          "quotedPrice": "一千块的二手1080 Ti"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-rx-7900-xtx",
+      "historicalLowCNY": 3784,
+      "historicalLowDate": "2026-01-15",
+      "historicalLowPeriod": "2026年1月15日天猫券后公开价",
+      "historicalLowNote": "讯景海外版Pro 24GB全新券后3784元，非二手成交；另有2026年7月回帖自述前阵子3999元购买红魔。不依赖“马上跌破4000元”视频，也不把该标题猜成3999。",
+      "historicalLowSources": [
+        {
+          "label": "讯景7900 XTX海外版Pro 3784元",
+          "url": "https://www.smzdm.com/p/166732146/",
+          "kind": "历史促销",
+          "publishedAt": "2026-01-15",
+          "quotedPrice": "3784元（需用券）"
+        },
+        {
+          "label": "Chiphell：7900 XTX公版讨论",
+          "url": "https://www.chiphell.com/forum.php?mod=viewthread&tid=2854856&extra=page%3D1&mobile=2",
+          "kind": "社区购买记录",
+          "publishedAt": "2026-07-31",
+          "quotedPrice": "前阵子刚3999买了红魔"
+        },
+        {
+          "label": "这次amd的新卡到底有没有替代79xtx的旗舰卡？",
+          "url": "https://www.chiphell.com/thread-2660250-1-1.html",
+          "kind": "社区行情",
+          "publishedAt": "2024-12-23",
+          "quotedPrice": "7900 XTX二手都到5700了"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-rx-7900-xt",
+      "historicalLowCNY": 4000,
+      "historicalLowDate": "2025-05-17",
+      "historicalLowPeriod": "2025年5月17日京东券后价",
+      "historicalLowNote": "讯景7900 XT 20GB全新单卡满减到手4000元，低于已有4450元二手挂牌；需凑约100元商品领券后退单，未附订单。",
+      "historicalLowSources": [
+        {
+          "label": "讯景RX 7900 XT限时特惠",
+          "url": "https://diy.zol.com.cn/983/9835834.html",
+          "kind": "历史促销",
+          "publishedAt": "2025-05-17",
+          "quotedPrice": "到手价4000元"
+        },
+        {
+          "label": "大手子们，请问7900xtx和7900xt的合理价格是多少",
+          "url": "https://ngabbs.com/read.php?tid=41228147",
+          "kind": "社区挂牌",
+          "publishedAt": "2024-08-12",
+          "quotedPrice": "7900 XT星空4500元，收货退50元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-rx-6800-xt",
+      "historicalLowCNY": 2000,
+      "historicalLowDate": "2024-06-25",
+      "historicalLowPeriod": "2024年6月天猫促销",
+      "historicalLowNote": "撼讯红龙16GB公开实付价2000元，低于已有2100元记录；正文优惠写成“满1件打0折”显然异常，且无订单，证据强度较弱。",
+      "historicalLowSources": [
+        {
+          "label": "撼讯RX 6800 XT红龙促销",
+          "url": "https://www.smzdm.com/p/117421175/",
+          "kind": "历史促销",
+          "publishedAt": "2024-06-25",
+          "quotedPrice": "实付低至2000元"
+        },
+        {
+          "label": "买二手的6950XT有什么需要注意的吗？",
+          "url": "https://ngabbs.com/read.php?tid=39420692",
+          "kind": "社区购买记录",
+          "publishedAt": "2024-02-27",
+          "quotedPrice": "2023年8月购买6800 XT技嘉丐，2100元"
+        },
+        {
+          "label": "6800xt公版现在值多少？",
+          "url": "https://www.qingdan.com/post/276928",
+          "kind": "社区行情",
+          "publishedAt": "2024-09-01",
+          "quotedPrice": "二手2100–2400元区间"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-rx-6800",
+      "historicalLowCNY": 2000,
+      "historicalLowDate": "2024-09-26",
+      "historicalLowPeriod": "2024年二手买断",
+      "historicalLowNote": "NGA二手卡讨论中，用户列出自己持有的华擎幻影6800为2000元；未附交易凭证，同帖及其他讨论提示Navi 21核心风险。",
+      "historicalLowSources": [
+        {
+          "label": "个人观点：当前等待50系最佳二手过渡显卡",
+          "url": "https://ngabbs.com/read.php?tid=41804140",
+          "kind": "社区行情",
+          "publishedAt": "2024-09-26",
+          "quotedPrice": "2000元的6800华擎幻影"
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-6700-xt",
+      "historicalLowCNY": 1200,
+      "historicalLowDate": "2024-11-26",
+      "historicalLowPeriod": "2024年末二手买断",
+      "historicalLowNote": "搜狐社区文称无锡本地交易数据中6700 XT 12G二手价已触及1200元；地域和样本范围有限，未给具体成交卡况。",
+      "historicalLowSources": [
+        {
+          "label": "2024款6700XT 12G显卡震撼回归，二手市场机遇不容错过",
+          "url": "https://www.sohu.com/a/830321526_121924584",
+          "kind": "社区装机文",
+          "publishedAt": "2024-11-26",
+          "quotedPrice": "6700 XT 12G二手市场价格触及1200元"
+        }
+      ]
+    },
+    {
+      "id": "amd-rx-5700-xt",
+      "historicalLowCNY": 700,
+      "historicalLowDate": "2024-02-24",
+      "historicalLowPeriod": "2024年初二手/矿卡行情",
+      "historicalLowNote": "两篇2024年指南均给出700元下限；取区间下限，推翻已有900元购入记录但不代表单笔700元成交。",
+      "historicalLowSources": [
+        {
+          "label": "2024年200–1500元二手显卡",
+          "url": "https://www.sohu.com/a/759880393_128753",
+          "kind": "社区装机文",
+          "publishedAt": "2024-02-24",
+          "quotedPrice": "700–800元价位5700 XT"
+        },
+        {
+          "label": "二手显卡选购指南",
+          "url": "http://news.duote.com/202403/513788.html",
+          "kind": "社区行情转载",
+          "publishedAt": "2024-03-03",
+          "quotedPrice": "5700 XT为700–900元左右"
+        },
+        {
+          "label": "900元拿下5700XT，性价比如何？二手显卡市场分析",
+          "url": "https://www.sohu.com/a/829741846_121798711",
+          "kind": "社区装机文",
+          "publishedAt": "2024-11-24",
+          "quotedPrice": "用户以900元购入二手RX 5700 XT"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "amd-rx-580-8gb",
+      "historicalLowCNY": 200,
+      "historicalLowDate": "2024-02-24",
+      "historicalLowPeriod": "2024年初二手/矿卡买断",
+      "historicalLowNote": "搜狐文章将RX 580 8G列为200元价位，并转述用户提到的200元RX 580；未区分2048SP/2304SP，也无具体卡况，证据强度较低。",
+      "historicalLowSources": [
+        {
+          "label": "2024年了，这些200元到1500元价位二手显卡的确不错",
+          "url": "https://www.sohu.com/a/759880393_128753",
+          "kind": "社区装机文",
+          "publishedAt": "2024-02-24",
+          "quotedPrice": "200元价位RX 580 8G；用户提到200元RX 580"
+        }
+      ]
+    },
+    {
+      "id": "amd-radeon-vii",
+      "historicalLowCNY": 1000,
+      "historicalLowDate": "2025-02-15",
+      "historicalLowPeriod": "2025年初二手买断",
+      "historicalLowNote": "Chiphell帖子在讨论全新Radeon Pro VII时明确区分消费级镭7，称二手镭7约1000元；为约数行情而非具体成交，不能与Pro VII或MI50混用。",
+      "historicalLowSources": [
+        {
+          "label": "花3200大元买了张全新的4-5年前的A卡，Radeon VII",
+          "url": "https://www.chiphell.com/thread-2672509-1-1.html",
+          "kind": "社区行情",
+          "publishedAt": "2025-02-15",
+          "quotedPrice": "现在二手镭7就1000块钱的样子"
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-e3-1230-v3",
+      "historicalLowCNY": 70,
+      "historicalLowDate": "2024-06-12",
+      "historicalLowPeriod": "2024年6月",
+      "historicalLowNote": "文章列单颗约70元；正式版/ES未注明，无订单或S-spec，属社区行情而非明确成交。",
+      "historicalLowSources": [
+        {
+          "label": "巫妖王之怒中怒——爽玩魔兽怀旧服电脑配置分析&选购建议",
+          "url": "https://post.smzdm.com/p/apm25mrx/",
+          "kind": "社区文章",
+          "publishedAt": "2024-06-12",
+          "quotedPrice": "E3 1230V3——70元左右"
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-e3-1270-v5",
+      "historicalLowCNY": 70,
+      "historicalLowDate": "2025-01-04",
+      "historicalLowPeriod": "2025年初",
+      "historicalLowNote": "文章称当时70元；正式版/ES未注明，无订单或S-spec，作者最终购买的是另一型号，因此不是1270 V5成交凭证。",
+      "historicalLowSources": [
+        {
+          "label": "E3神教永垂不朽，15元的E3处理器有I5水平？",
+          "url": "https://post.m.smzdm.com/p/a6proe8z/",
+          "kind": "社区文章",
+          "publishedAt": "2025-01-04",
+          "quotedPrice": "70块的E3 1270V5"
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-e3-1270-v6",
+      "historicalLowCNY": 170,
+      "historicalLowDate": "2024-05-17",
+      "historicalLowPeriod": "2024年5月",
+      "historicalLowNote": "用户自述刚以170元换入一颗并已使用；正式版/ES未注明，无订单或S-spec，单次个人购买不代表普遍成交价。",
+      "historicalLowSources": [
+        {
+          "label": "某鱼捡“垃圾”之组合---超微X11SSH-F+CC150",
+          "url": "https://www.chiphell.com/forum.php?action=printable&mod=viewthread&tid=2603020",
+          "kind": "社区回帖",
+          "publishedAt": "2024-05-17",
+          "quotedPrice": "我刚170元换了一颗E3-1270V6"
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-e5-2690-v3",
+      "historicalLowCNY": 50,
+      "historicalLowDate": "2023-11-21",
+      "historicalLowPeriod": "2023年11月（早于优先窗口）",
+      "historicalLowNote": "标题写50元、正文写50多元并有同型号实测；正式版/ES未注明，无订单或S-spec，属于约价且时间早于优先窗口。",
+      "historicalLowSources": [
+        {
+          "label": "50元E5-2690V3多核性能6000分",
+          "url": "https://www.toutiao.com/article/7303610175959859749/",
+          "kind": "社区评测",
+          "publishedAt": "2023-11-21",
+          "quotedPrice": "50元／50多元RMB"
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-e5-2620-v4",
+      "historicalLowCNY": 8,
+      "historicalLowDate": "2024-12-15",
+      "historicalLowPeriod": "2024年12月",
+      "historicalLowNote": "视频标题明确8元且有上机测试；正式版/ES未注明，未见订单或S-spec，无法排除单店短期价。",
+      "historicalLowSources": [
+        {
+          "label": "8元的8核16线程E5-2620V4处理器简单体验测试",
+          "url": "https://www.bilibili.com/video/BV14BqfYkETV/",
+          "kind": "社区视频",
+          "publishedAt": "2024-12-15",
+          "quotedPrice": "8元"
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-e5-2650-v4",
+      "historicalLowCNY": 12,
+      "historicalLowDate": null,
+      "historicalLowPeriod": "2023年（2024年8月回帖追述）",
+      "historicalLowNote": "用户自述2023年以12元购买；正式版/ES未注明，无订单、数量或S-spec，实际购买时间早于优先窗口。",
+      "historicalLowSources": [
+        {
+          "label": "某鱼上大量5元一块的六七代赛扬是咋回事啊",
+          "url": "https://www.chiphell.com/forum.php?action=printable&mod=viewthread&tid=2629312",
+          "kind": "社区回帖",
+          "publishedAt": "2024-08-23",
+          "quotedPrice": "去年买的：12元 2650V4 12核"
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-e5-2680-v4",
+      "historicalLowCNY": 100,
+      "historicalLowDate": "2023-05-06",
+      "historicalLowPeriod": "2023年5月（早于优先窗口）",
+      "historicalLowNote": "作者以100元×2购买两颗并装入DELL T430，折合单颗100元；正式版/ES未注明，无订单或S-spec，时间早于优先窗口。",
+      "historicalLowSources": [
+        {
+          "label": "突发奇想，如何能降低e5 2680 v4的待机功率",
+          "url": "https://www.chiphell.com/forum.php?action=printable&mod=viewthread&tid=2514387",
+          "kind": "社区帖子",
+          "publishedAt": "2023-05-06",
+          "quotedPrice": "100元×2，买了两个E5 2680 V4"
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-e5-2697-v4",
+      "historicalLowCNY": 350,
+      "historicalLowDate": "2024-05-23",
+      "historicalLowPeriod": "2024年5月",
+      "historicalLowNote": "配置为两颗、CPU合计700元，折350元/颗；已实际装机，正式版/ES未注明，无订单或S-spec。",
+      "historicalLowSources": [
+        {
+          "label": "精粤x99双路主板，实现PVE虚拟化和显卡直通",
+          "url": "https://jizhong.plus/post/2024/05/x99-pve-gpu-passthrough",
+          "kind": "个人博客实装",
+          "publishedAt": "2024-05-23",
+          "quotedPrice": "E5-2697V4×2；CPU七百"
+        }
+      ]
+    },
+    {
+      "id": "intel-xeon-e5-2666-v3",
+      "historicalLowCNY": 38,
+      "historicalLowDate": "2024-10",
+      "historicalLowPeriod": "2024年10月（2025年5月回帖追述）",
+      "historicalLowNote": "用户自述2024年10月38元买入；正式版/ES未注明，无订单或S-spec。文中故障最终指向寨板及显卡插槽，未据此认定为坏U。",
+      "historicalLowSources": [
+        {
+          "label": "终于把e5卖了，可以随便骂e5了爽",
+          "url": "https://tieba.baidu.com/p/9704764904",
+          "kind": "社区帖子",
+          "publishedAt": "2025-05-11",
+          "quotedPrice": "2024年10月……38元买的2666v3"
+        }
+      ]
+    },
+    {
+      "id": "amd-epyc-7302",
+      "historicalLowCNY": 660,
+      "historicalLowDate": null,
+      "historicalLowPeriod": "2023年（2024年8月回帖追述）",
+      "historicalLowNote": "用户在2024年回帖中称“去年660拿下”；正式版/ES及是否带厂商锁未注明，无订单或实物编码，实际购买落在2023年。",
+      "historicalLowSources": [
+        {
+          "label": "最近挺火的cpu 7k62,有没什么缺陷?",
+          "url": "https://www.chiphell.com/forum.php?action=printable&mod=viewthread&tid=2611431",
+          "kind": "社区回帖",
+          "publishedAt": "2024-08-01",
+          "quotedPrice": "去年660拿下的"
+        }
+      ]
+    },
+    {
+      "id": "amd-epyc-7452",
+      "historicalLowCNY": 1900,
+      "historicalLowDate": null,
+      "historicalLowPeriod": "2023年底（2024年8月回帖追述）",
+      "historicalLowNote": "用户称2023年底以1900元卖出；正式版/ES、锁状态和数量未注明，无订单或实物编码，是个人卖出记录而非商家可复现报价。",
+      "historicalLowSources": [
+        {
+          "label": "最近挺火的cpu 7k62,有没什么缺陷?",
+          "url": "https://www.chiphell.com/forum.php?action=printable&mod=viewthread&tid=2611431",
+          "kind": "社区回帖",
+          "publishedAt": "2024-08-07",
+          "quotedPrice": "去年年底7452才卖了1900"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-v100-sxm2-16gb",
+      "historicalLowCNY": 400,
+      "historicalLowDate": "2025-12-13",
+      "historicalLowPeriod": "2025年12月社区二手行情",
+      "historicalLowNote": "严格对应V100 SXM2 16GB。原文称“不到400元”，另述350–400元；记录上界400元而非猜成399元。转接板和散热另购，不得用于PCIe版。",
+      "historicalLowSources": [
+        {
+          "label": "Chiphell：P100与V100 16GB价格讨论",
+          "url": "https://www.chiphell.com/forum.php?mod=viewthread&action=printable&tid=2764991",
+          "kind": "社区行情",
+          "publishedAt": "2025-12-13",
+          "quotedPrice": "V100 SXM2 16GB不到400元；另述350–400元"
+        }
+      ],
+      "historicalLowQualifier": "upper-bound"
+    },
+    {
+      "id": "nvidia-tesla-m40",
+      "historicalLowCNY": 380,
+      "historicalLowDate": "2024",
+      "historicalLowPeriod": "2024年初（2025年3月回溯）",
+      "historicalLowNote": "正文明确M40 24GB从2024年初至2025年3月由380元涨至约1200元；作者本人入手700元，因此380元是回溯市场低价而非其实付价。",
+      "historicalLowSources": [
+        {
+          "label": "一年爆涨3倍！Tesla M40 24G实测",
+          "url": "https://cloud.tencent.com/developer/article/2505446",
+          "kind": "个人评测回溯",
+          "publishedAt": "2025-03-17",
+          "quotedPrice": "2024年初最低380元；作者入手700元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-tesla-t10-16gb",
+      "historicalLowCNY": 1000,
+      "historicalLowDate": "2025-12-13",
+      "historicalLowPeriod": "2025年12月社区二手行情",
+      "historicalLowNote": "回帖明确“T10现在1000”，对应前文Tesla T10 16G；属于当时正常二手行情口述，无订单、品牌或成色证明。",
+      "historicalLowSources": [
+        {
+          "label": "Chiphell：P100与V100价格讨论中的T10回复",
+          "url": "https://www.chiphell.com/forum.php?mod=viewthread&action=printable&tid=2764991",
+          "kind": "社区行情",
+          "publishedAt": "2025-12-13",
+          "quotedPrice": "Tesla T10 16G现在1000元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-tesla-k20",
+      "historicalLowCNY": 90,
+      "historicalLowDate": "2026",
+      "historicalLowPeriod": "2026年原版约90元；另有2025年100元购买回溯及2026年百元档视频",
+      "historicalLowNote": "取媒体所述原版算力卡约90元；用户提供的2026-11-03视频标题为100元，另有2025年100元购买回溯。均为正常二手整卡约数，无订单；散热、供电转接、显示输出和魔改费用另计。",
+      "historicalLowSources": [
+        {
+          "label": "搭载5G显存的Tesla K20二手行情",
+          "url": "https://post.smzdm.com/p/axk5pped/",
+          "kind": "媒体二手行情",
+          "publishedAt": null,
+          "quotedPrice": "原版算力卡约90元"
+        },
+        {
+          "label": "26年底最强的100块显卡，Tesla K20（仅限DX11）",
+          "url": "https://www.bilibili.com/video/BV1qV4g6tERh/",
+          "kind": "社区视频标题报价",
+          "publishedAt": "2026-11-03",
+          "quotedPrice": "100块"
+        },
+        {
+          "label": "100元“泰坦心脏”复活计划！Tesla K20魔改评测",
+          "url": "https://www.bilibili.com/video/BV1FvgvzkEsd/",
+          "kind": "社区购买回溯",
+          "publishedAt": "2025-07-21",
+          "quotedPrice": "2025年花100块淘来被动散热Tesla K20"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "amd-alveo-v80",
+      "historicalLowCNY": 68744,
+      "historicalLowDate": "2024-05-16",
+      "historicalLowPeriod": "2024年5月量产上市",
+      "historicalLowNote": "完整Alveo V80加速卡9495美元建议零售价，媒体折合约68744元；是新品MSRP及汇率换算，不是二手成交。",
+      "historicalLowSources": [
+        {
+          "label": "AMD宣布量产Alveo V80计算加速卡",
+          "url": "https://finance.sina.com.cn/tech/mobile/n/n/2024-05-16/doc-inavinqn2678228.shtml",
+          "kind": "媒体行情",
+          "publishedAt": "2024-05-16",
+          "quotedPrice": "9495美元，折合人民币约68744元"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "amd-alveo-u55c",
+      "historicalLowCNY": 5546.87,
+      "historicalLowDate": "2023-10-01",
+      "historicalLowPeriod": "2023年10月分销商页面标价（早于优先窗口）",
+      "historicalLowNote": "完整A-U55C-P00G-PQ-G服务器加速卡，内地含税单价5546.87元并显示库存38；需联系客服确认交期，无成交订单，价格显著低于官方价，证据有限。",
+      "historicalLowSources": [
+        {
+          "label": "百汇芯城 A-U55C-P00G-PQ-G",
+          "url": "http://icbh.com.cn/productdetail/A-U55C-P00G-PQ-G=723064",
+          "kind": "分销商标价",
+          "publishedAt": "2023-10-01",
+          "quotedPrice": "内地含税单价￥5546.87"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-epyc-7742",
+      "historicalLowCNY": 8200,
+      "historicalLowDate": "2023-12-07",
+      "historicalLowPeriod": "2023年12月汇总表所载行情",
+      "historicalLowNote": "汇总表列EPYC-7742为8200元；价格来自淘宝、大部分为二手拆盒，未注明厂商锁、S-spec及ES/QS，也不是逐颗成交凭证。",
+      "historicalLowSources": [
+        {
+          "label": "AMD高端处理器价格表",
+          "url": "https://soonblog.com/post/134.html",
+          "kind": "社区行情汇总",
+          "publishedAt": "2023-12-07",
+          "quotedPrice": "EPYC-7742：8200元"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "amd-epyc-7b13",
+      "historicalLowCNY": 3600,
+      "historicalLowDate": "2025-04-23",
+      "historicalLowPeriod": "2025年4月社区淘宝行情",
+      "historicalLowNote": "取3600–3900元下限；另一用户指出3000多元品相较差、好品相约4000元，因此下限不是好品相成交价，未注明锁状态和订单。",
+      "historicalLowSources": [
+        {
+          "label": "Chiphell：EPYC 7Y43这颗U怎么样?",
+          "url": "https://www.chiphell.com/forum.php?mod=viewthread&tid=2690632&extra=page%3D1&mobile=2",
+          "kind": "社区行情",
+          "publishedAt": "2025-04-23",
+          "quotedPrice": "7B13淘宝价格3600–3900元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "amd-epyc-7543",
+      "historicalLowCNY": 7350,
+      "historicalLowDate": "2023-12-07",
+      "historicalLowPeriod": "2023年12月汇总表所载行情",
+      "historicalLowNote": "表中为EPYC-7543而非7543P；淘宝二手/拆盒口径，未注明锁状态、S-spec及ES/QS，不能视为已证实成交。",
+      "historicalLowSources": [
+        {
+          "label": "AMD高端处理器价格表",
+          "url": "https://soonblog.com/post/134.html",
+          "kind": "社区行情汇总",
+          "publishedAt": "2023-12-07",
+          "quotedPrice": "EPYC-7543：7350元"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "amd-epyc-7763",
+      "historicalLowCNY": 5600,
+      "historicalLowDate": "2025-10-06",
+      "historicalLowPeriod": "2025年10月作者查询淘宝售价时",
+      "historicalLowNote": "作者在服务器租赁体验文中另列7763单颗淘宝售价5600元，并非租赁费；未给店铺、订单、锁状态或正式版证明。",
+      "historicalLowSources": [
+        {
+          "label": "Tarekcloud EPYC购买体验",
+          "url": "https://catcat.blog/tarekcloud-hk-epyc-benchmark",
+          "kind": "个人博客行情",
+          "publishedAt": "2025-10-06",
+          "quotedPrice": "目前7763售价5600元"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "amd-epyc-9654",
+      "historicalLowCNY": 22000,
+      "historicalLowDate": "2023-12-07",
+      "historicalLowPeriod": "2023年12月汇总表所载行情",
+      "historicalLowNote": "明确为EPYC-9654而非9654P；淘宝二手/拆盒口径，未注明锁状态、S-spec和ES/QS，无逐颗成交凭证。",
+      "historicalLowSources": [
+        {
+          "label": "AMD高端处理器价格表",
+          "url": "https://soonblog.com/post/134.html",
+          "kind": "社区行情汇总",
+          "publishedAt": "2023-12-07",
+          "quotedPrice": "EPYC-9654：22000元"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "amd-threadripper-pro-3995wx",
+      "historicalLowCNY": 23000,
+      "historicalLowDate": "2023-12-07",
+      "historicalLowPeriod": "2023年12月汇总表所载行情",
+      "historicalLowNote": "表中Ryzen-3995WX为23000元；淘宝二手/拆盒口径，未附订单或S-spec，不与约17000元整机价混用。",
+      "historicalLowSources": [
+        {
+          "label": "AMD高端处理器价格表",
+          "url": "https://soonblog.com/post/134.html",
+          "kind": "社区行情汇总",
+          "publishedAt": "2023-12-07",
+          "quotedPrice": "Ryzen-3995WX：23000元"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "nvidia-dgx-spark-gb10-128gb",
+      "historicalLowCNY": 30000,
+      "historicalLowDate": "2025-04-20",
+      "historicalLowPeriod": "2025年4月国内预售订购",
+      "historicalLowNote": "该记录本身是完整桌面AI主机，采用128GB+1TB整机订购价30000元；5000元仅为定金，未将整机价拆成GB10芯片价；预售不证明最终成交。",
+      "historicalLowSources": [
+        {
+          "label": "珑京引进英伟达个人AI超级计算机DGX Spark",
+          "url": "https://www.ithome.com/0/846/652.htm",
+          "kind": "媒体订购行情",
+          "publishedAt": "2025-04-20",
+          "quotedPrice": "128GB+1TB整机订购价30000元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "ibm-ac922-6x-v100-16gb",
+      "historicalLowCNY": 8000,
+      "historicalLowDate": "2026-06-12",
+      "historicalLowPeriod": "2026年6月转载实测所述售价",
+      "historicalLowNote": "明确为IBM AC922整台6×V100、总显存96GB，对应6×16GB；8000元按整台服务器收录，不做单卡分摊，未附成交订单。",
+      "historicalLowSources": [
+        {
+          "label": "IBM AC922 6卡V100 96G显存实测",
+          "url": "https://www.233leyuan.com/post-detail/2065443714083373056",
+          "kind": "媒体转载实测",
+          "publishedAt": "2026-06-12",
+          "quotedPrice": "6卡V100、总显存96G服务器售价8000元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "huawei-atlas-800t-a3-8x-910c",
+      "historicalLowCNY": 3340000,
+      "historicalLowDate": "2026-03-26",
+      "historicalLowPeriod": "2026年3月26日政府采购合同签订",
+      "historicalLowNote": "合同主标的为Atlas 800T A3计算集群、数量8、单价334万元；采用主标的整机单价，不用含其他内容的合同总额除以8。",
+      "historicalLowSources": [
+        {
+          "label": "人工智能智算集群采购项目合同公告",
+          "url": "http://zfcg.szggzy.com:8081/gsgg/002002/002002001/20260327/d9e50914-4348-42b2-bdaf-c9a81daf9b9a.html",
+          "kind": "政府采购合同",
+          "publishedAt": "2026-03-27",
+          "quotedPrice": "Atlas 800T A3主标的单价3340000元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "huawei-ascend-910b",
+      "historicalLowCNY": 70000,
+      "historicalLowDate": "2024-06-18",
+      "historicalLowPeriod": "2024年6月媒体所述当年单卡价格",
+      "historicalLowNote": "媒体报道910B单卡约7万元；同文另列分销商约12万元，7万元为媒体行情而非逐单成交，未套用到910B2/B3/B4。",
+      "historicalLowSources": [
+        {
+          "label": "英伟达急了，准备应对最坏情况",
+          "url": "https://huacheng.gz-cmc.com/pages/2024/06/18/a1f847b4366c42f09533ec2df8536f54.html",
+          "kind": "媒体行情",
+          "publishedAt": "2024-06-18",
+          "quotedPrice": "昇腾910B单卡价格在7万元人民币左右"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "huawei-atlas-300i-3000",
+      "historicalLowCNY": 1900,
+      "historicalLowDate": "2026-12-08",
+      "historicalLowPeriod": "2026年12月8日检索可见淘宝挂牌",
+      "historicalLowNote": "明确为Atlas 300I 3000、32GB单卡，页面显示1人付款；型号3000面向ARM/鲲鹏平台，不能当成x86版3010。",
+      "historicalLowSources": [
+        {
+          "label": "淘宝：昇腾Atlas 300I 3000 32GB",
+          "url": "https://guangtao.taobao.com/product-01610a02569a810facf7e1d387f97cfd1e2e39f3291089b8d0ba7a801b45c5ee.html",
+          "kind": "电商挂牌",
+          "publishedAt": null,
+          "quotedPrice": "1900元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "huawei-atlas-300i-pro",
+      "historicalLowCNY": 8797.79,
+      "historicalLowDate": "2026-02-10",
+      "historicalLowPeriod": "2026年2月10日京东促销",
+      "historicalLowNote": "Atlas 300I Pro 24GB单卡，8842元基础上PLUS立减44.21元；是促销报价而非成交订单。",
+      "historicalLowSources": [
+        {
+          "label": "昇腾Atlas 300I Pro AI推理卡特惠",
+          "url": "https://diy.zol.com.cn/1132/11329863.html",
+          "kind": "媒体促销",
+          "publishedAt": "2026-02-10",
+          "quotedPrice": "实付8797.79元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "moore-threads-mtt-s80",
+      "historicalLowCNY": 1195,
+      "historicalLowDate": "2024-10-15",
+      "historicalLowPeriod": "2024年双十一京东促销",
+      "historicalLowNote": "16GB单卡，活动价1299元叠100元券及PLUS优惠后，正文直接给出1195元；不是闲鱼二手最低价。",
+      "historicalLowSources": [
+        {
+          "label": "摩尔线程MTT S80国产显卡1195元新低",
+          "url": "https://finance.sina.com.cn/tech/digi/2024-10-15/doc-incsrcxz0888141.shtml",
+          "kind": "媒体促销",
+          "publishedAt": "2024-10-15",
+          "quotedPrice": "到手价1195元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "moore-threads-mtt-s70",
+      "historicalLowCNY": 870,
+      "historicalLowDate": "2024-06-01",
+      "historicalLowPeriod": "2024年6月促销",
+      "historicalLowNote": "7GB单卡官方促销899元，媒体称叠加平台优惠可能约870元；约价并非已核验成交。",
+      "historicalLowSources": [
+        {
+          "label": "摩尔线程MTT S70国产游戏显卡暴降千元",
+          "url": "https://news.mydrivers.com/1/983/983393.htm",
+          "kind": "媒体促销",
+          "publishedAt": "2024-06-01",
+          "quotedPrice": "叠加优惠可能870元左右到手"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "moore-threads-mtt-s30",
+      "historicalLowCNY": 279,
+      "historicalLowDate": "2026-07-28",
+      "historicalLowPeriod": "2026年7月检索页所示淘宝在售报价",
+      "historicalLowNote": "独立条目明确为MTT S30 4GB，279元并显示32人付款；付款人数不等于该SKU逐单成交证明。",
+      "historicalLowSources": [
+        {
+          "label": "淘宝：摩尔线程MTT S30 4GB",
+          "url": "https://guangtao.taobao.com/product-a964cf5f5f9fadff67a8b8055f4c75c78e41ab5870888803fe991af49fc3dcbf.html",
+          "kind": "电商挂牌",
+          "publishedAt": "2026-07-28",
+          "quotedPrice": "279元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "moore-threads-mtt-s3000",
+      "historicalLowCNY": 21999,
+      "historicalLowDate": "2026-12-08",
+      "historicalLowPeriod": "2026年12月8日检索可见淘宝单卡挂牌",
+      "historicalLowNote": "独立商品明确为MTT S3000并含保修/开票表述；未显示成交，未采用S3000/S4000混合链接的低价。",
+      "historicalLowSources": [
+        {
+          "label": "淘宝：摩尔线程MTT S3000",
+          "url": "https://www.taobao.com/list/item/MjN1UmN5bStRZE9xT0d2M3J3c1BWQT09.htm",
+          "kind": "电商挂牌",
+          "publishedAt": null,
+          "quotedPrice": "21999元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "lisuan-7g100",
+      "historicalLowCNY": 2688,
+      "historicalLowDate": "2026-07-31",
+      "historicalLowPeriod": "2026年7月31日零售版京东开售",
+      "historicalLowNote": "LX 7G100零售版12GB GDDR6，京东官方定价2688元；低于5月创始版国补后不高于2969元，且不是二手溢价。",
+      "historicalLowSources": [
+        {
+          "label": "砺算携LX 7G100消费显卡零售版首秀ChinaJoy",
+          "url": "https://www.pingwest.com/a/316075",
+          "kind": "媒体促销",
+          "publishedAt": "2026-07-31",
+          "quotedPrice": "京东2688元全面开售不加价"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "kunlunxin-p800-oam",
+      "historicalLowCNY": 100000,
+      "historicalLowDate": "2025-07-08",
+      "historicalLowPeriod": "2025年7月媒体获得渠道价格",
+      "historicalLowNote": "腾讯科技援引知情人士称P800单卡约10万元、可能略高；属于渠道约价，非公开成交，不采用8卡整机160万元分摊。",
+      "historicalLowSources": [
+        {
+          "label": "背靠百度，昆仑芯IPO前“换血”",
+          "url": "https://news.futunn.com/post/58925758",
+          "kind": "媒体渠道行情",
+          "publishedAt": "2025-07-08",
+          "quotedPrice": "P800单卡在10万元左右"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "metax-c550-oam",
+      "historicalLowCNY": 45500,
+      "historicalLowDate": "2024",
+      "historicalLowPeriod": "2024全年实际销售均价",
+      "historicalLowNote": "厂商披露C550板卡2024年销售4256张、平均4.55万元/张（不含税）；是实际平均买断价，不是单笔最低成交。",
+      "historicalLowSources": [
+        {
+          "label": "沐曦首轮审核问询函回复：分型号销量及单价",
+          "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202508/002078_20250827_OO1E.pdf",
+          "kind": "厂商披露",
+          "publishedAt": "2025-08-27",
+          "quotedPrice": "曦云C550板卡2024年单价4.55万元/张（不含税）"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "metax-c500-pcie",
+      "historicalLowCNY": 37000,
+      "historicalLowDate": "2025-03",
+      "historicalLowPeriod": "2025年第一季度实际销售均价",
+      "historicalLowNote": "厂商披露C500板卡销售7380张、平均3.70万元/张（不含税）；大客户批量优惠拉低均价，不是单笔最低成交。",
+      "historicalLowSources": [
+        {
+          "label": "沐曦首轮审核问询函回复：分型号销量及单价",
+          "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202508/002078_20250827_OO1E.pdf",
+          "kind": "厂商披露",
+          "publishedAt": "2025-08-27",
+          "quotedPrice": "曦云C500板卡2025年1–3月单价3.70万元/张（不含税）"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "metax-n260",
+      "historicalLowCNY": 21200,
+      "historicalLowDate": "2025-03",
+      "historicalLowPeriod": "2025年第一季度实际销售均价",
+      "historicalLowNote": "厂商披露N260板卡销售47张、平均2.12万元/张（不含税）；2024年均价2.27万元更高，均价不是单笔最低成交。",
+      "historicalLowSources": [
+        {
+          "label": "沐曦首轮审核问询函回复：分型号销量及单价",
+          "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202508/002078_20250827_OO1E.pdf",
+          "kind": "厂商披露",
+          "publishedAt": "2025-08-27",
+          "quotedPrice": "曦思N260板卡2025年1–3月单价2.12万元/张（不含税）"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "metax-n100",
+      "historicalLowCNY": 2300,
+      "historicalLowDate": "2025-03",
+      "historicalLowPeriod": "2025年第一季度实际销售均价",
+      "historicalLowNote": "厂商披露N100板卡销售1303张、平均0.23万元/张（不含税）；均价不是单笔最低成交。",
+      "historicalLowSources": [
+        {
+          "label": "沐曦首轮审核问询函回复：分型号销量及单价",
+          "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202508/002078_20250827_OO1E.pdf",
+          "kind": "厂商披露",
+          "publishedAt": "2025-08-27",
+          "quotedPrice": "曦思N100板卡2025年1–3月单价0.23万元/张（不含税）"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "tianshu-zhicai-100-pcie",
+      "historicalLowCNY": 24400,
+      "historicalLowDate": "2022",
+      "historicalLowPeriod": "2022全年天垓Gen 1销售均价",
+      "historicalLowNote": "2022年训练线仅Gen 1，媒体据上市资料给出均价约2.44万元；不是单笔成交，也未套到OAM条目。",
+      "historicalLowSources": [
+        {
+          "label": "天数智芯披露十年造芯路",
+          "url": "https://www.sfccn.com/2025/12-23/xNMDE0NDlfMjA5MDcxNw.html",
+          "kind": "媒体引述上市资料",
+          "publishedAt": "2025-12-23",
+          "quotedPrice": "2022年训练类产品平均售价约2.44万元"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "iluvatar-corex-bi-v100",
+      "historicalLowCNY": 24400,
+      "historicalLowDate": "2022",
+      "historicalLowPeriod": "2022全年天垓Gen 1销售均价",
+      "historicalLowNote": "BI-V100即天垓100 PCIe卡；2022年训练线仅Gen 1，均价约2.44万元，属于实际销售均值而非单笔最低成交。",
+      "historicalLowSources": [
+        {
+          "label": "天数智芯披露十年造芯路",
+          "url": "https://www.sfccn.com/2025/12-23/xNMDE0NDlfMjA5MDcxNw.html",
+          "kind": "媒体引述上市资料",
+          "publishedAt": "2025-12-23",
+          "quotedPrice": "2022年训练类产品平均售价约2.44万元"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "hygon-k100-super",
+      "historicalLowCNY": 5000,
+      "historicalLowDate": "2026-06-28",
+      "historicalLowPeriod": "2026年6月28日文章所述闲鱼二手档位",
+      "historicalLowNote": "仅用于最匹配的64GB完整版K100条目；正文称5k左右二手，非订单价。原文明示机房长期满载、主板SN/BIOS/固件锁、40GB冒充64GB、无官方保及返修风险，不能套到32GB AI版。",
+      "historicalLowSources": [
+        {
+          "label": "海光K100价差巨大完整原因",
+          "url": "https://blog.csdn.net/zhangfeng1133/article/details/162398576",
+          "kind": "媒体风险分析",
+          "publishedAt": "2026-06-28",
+          "quotedPrice": "5k左右闲鱼二手；主要讨论K100-AI完整版64GB"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "moore-threads-mtt-s4000",
+      "historicalLowCNY": 56800,
+      "historicalLowDate": "2026-07-28",
+      "historicalLowPeriod": "2026年7月检索页所示淘宝在售报价",
+      "historicalLowNote": "独立条目明确为MTT S4000 48GB，56800元；显示0人付款，故只是单卡挂牌而非成交。",
+      "historicalLowSources": [
+        {
+          "label": "淘宝：摩尔线程MTT S4000 48GB",
+          "url": "https://guangtao.taobao.com/product-a964cf5f5f9fadff67a8b8055f4c75c78e41ab5870888803fe991af49fc3dcbf.html",
+          "kind": "电商挂牌",
+          "publishedAt": "2026-07-28",
+          "quotedPrice": "56800元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "huawei-ascend-910c",
+      "historicalLowCNY": 90000,
+      "historicalLowDate": "2026",
+      "historicalLowPeriod": "2026年初（2026年9月报道回溯）",
+      "historicalLowNote": "媒体引述知情人士称910C由年初约9万元涨至11万元以上，取年初约价；不是订单成交价。",
+      "historicalLowSources": [
+        {
+          "label": "单卡最高超25万，华为AI芯片大涨价",
+          "url": "https://cj.sina.cn/articles/view/5953190046/162d6789e06703rt96",
+          "kind": "媒体回溯",
+          "publishedAt": "2026-09-11",
+          "quotedPrice": "昇腾910C由年初约9万元升至11万元以上"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "cambricon-mlu270-s4",
+      "historicalLowCNY": 9999,
+      "historicalLowDate": "2025-07-11",
+      "historicalLowPeriod": "2025年7月11日京东报价",
+      "historicalLowNote": "明确为MLU270-S4 16GB单卡9999元；不是当前闲鱼聚簇价，也未混入MLU270-F4。",
+      "historicalLowSources": [
+        {
+          "label": "寒武纪MLU270-S4 16GB国产智能加速卡",
+          "url": "https://www.smzdm.com/p/152966091/",
+          "kind": "电商促销爆料",
+          "publishedAt": "2025-07-11",
+          "quotedPrice": "9999元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "huawei-atlas-300v",
+      "historicalLowCNY": 2000,
+      "historicalLowDate": "2026-09-22",
+      "historicalLowPeriod": "2026年9月社区二手行情",
+      "historicalLowNote": "正文对比表列Atlas 300V 24G二手2000–4000元，取下限；不是成交证明。文章存在300V/Pro混称，故不用于300V Pro条目。",
+      "historicalLowSources": [
+        {
+          "label": "Atlas 300V 24G推理加速卡部署YOLO",
+          "url": "https://blog.csdn.net/weixin_29032337/article/details/166446582",
+          "kind": "社区行情",
+          "publishedAt": "2026-09-22",
+          "quotedPrice": "Atlas 300V 24G二手价2000–4000元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "huawei-atlas-300v-pro",
+      "historicalLowCNY": 3000,
+      "historicalLowDate": "2026-09-24",
+      "historicalLowPeriod": "2026年9月社区二手行情",
+      "historicalLowNote": "正文将标准PCIe Atlas 300V Pro列为约3000–4500元，取下限；半高300V及无底板模组价格均未混入。",
+      "historicalLowSources": [
+        {
+          "label": "Atlas 300V 24G推理卡部署YOLO模型实战",
+          "url": "https://blog.csdn.net/weixin_26824299/article/details/166631566",
+          "kind": "社区行情",
+          "publishedAt": "2026-09-24",
+          "quotedPrice": "Atlas 300V Pro标准PCIe卡约3000–4500元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "huawei-atlas-300v-pro-48gb",
+      "historicalLowCNY": 5200,
+      "historicalLowDate": "2026-12-08",
+      "historicalLowPeriod": "2026年12月8日检索可见二手平台挂牌",
+      "historicalLowNote": "明确为Atlas 300V Pro 48GB、全新拆机带原包装，5200元；页面标记待官方检测，非成交价。另有2026-08-04京东券后9099元旁证。",
+      "historicalLowSources": [
+        {
+          "label": "器灵：Atlas 300V Pro 48G全新拆机带原包装",
+          "url": "https://qlsoulmate.com/usedgpu/?q=Atlas%20300V",
+          "kind": "二手挂牌",
+          "publishedAt": null,
+          "quotedPrice": "5200元，99新，48GB"
+        },
+        {
+          "label": "华为昇腾Atlas 300V Pro显卡限时特惠",
+          "url": "https://diy.zol.com.cn/1226/12269424.html",
+          "kind": "媒体促销",
+          "publishedAt": "2026-08-04",
+          "quotedPrice": "京东券后9099元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "hygon-z100",
+      "historicalLowCNY": 15000,
+      "historicalLowDate": "2026-12-08",
+      "historicalLowPeriod": "2026年12月8日检索可见淘宝挂牌",
+      "historicalLowNote": "商品选项明确为DCU Z100 32G，15000元；标题虽同时写Z100/L，但所选容量和型号为Z100，未将Z100L价格混入，未见成交凭证。",
+      "historicalLowSources": [
+        {
+          "label": "淘宝：海光DCU Z100 32G",
+          "url": "https://pcdetail.taobao.com/eHdLNUVUZDkvd2hFclVkSzIrUVdkQT09.html",
+          "kind": "电商挂牌",
+          "publishedAt": null,
+          "quotedPrice": "DCU Z100 32G，15000元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-rx-7800-xt",
+      "historicalLowCNY": 2700,
+      "historicalLowDate": "2026-09-01",
+      "historicalLowPeriod": "2026年9月文章所列二手挂牌",
+      "historicalLowNote": "讯景海外版Pro成色极新，邮寄2770元、自提2700元，取自提价；称支持个人送保，未显示成交。",
+      "historicalLowSources": [
+        {
+          "label": "讯景二手卡保修与挂单调查",
+          "url": "https://post.m.smzdm.com/p/a82x7zpq/",
+          "kind": "媒体挂牌回溯",
+          "publishedAt": "2026-09-01",
+          "quotedPrice": "邮寄2770元、自提2700元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-rx-9070-xt",
+      "historicalLowCNY": 3670,
+      "historicalLowDate": "2026-06-24",
+      "historicalLowPeriod": "2026年6月近新二手买断",
+      "historicalLowNote": "用户明确称3670元收到瀚铠9070 XT星空，2026年1月行货、基本全新；无订单截图。",
+      "historicalLowSources": [
+        {
+          "label": "Chiphell：9070 XT二手价格讨论",
+          "url": "https://www.chiphell.com/forum.php?mod=viewthread&tid=2831488&extra=page%3D1&ordertype=1&mobile=2",
+          "kind": "社区购买记录",
+          "publishedAt": "2026-06-24",
+          "quotedPrice": "瀚铠9070 XT星空3670元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-rx-9070",
+      "historicalLowCNY": 3699,
+      "historicalLowDate": "2025-10-17",
+      "historicalLowPeriod": "2025年10月17日京东券后价",
+      "historicalLowNote": "盈通9070樱瞳花嫁OC 16GB全新单卡券后3699元，属于公开促销报价而非二手成交。",
+      "historicalLowSources": [
+        {
+          "label": "盈通RX 9070京东特惠",
+          "url": "https://m.zol.com.cn/article/10639179.html",
+          "kind": "历史促销",
+          "publishedAt": "2025-10-17",
+          "quotedPrice": "实付低至3699元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-rx-9060-xt-8gb",
+      "historicalLowCNY": 2200,
+      "historicalLowDate": "2025-06-18",
+      "historicalLowPeriod": "2025年6月上市后实际行情",
+      "historicalLowNote": "正文明确区分9060 XT 8GB与16GB，8GB官方价2199元、实际约2200元，取实际行情约数。",
+      "historicalLowSources": [
+        {
+          "label": "5060 Ti与9060 XT选购对比",
+          "url": "https://www.sohu.com/a/905228817_121623754",
+          "kind": "媒体行情",
+          "publishedAt": "2025-06-18",
+          "quotedPrice": "9060 XT 8GB实际约2200元"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "amd-rx-7900-gre",
+      "historicalLowCNY": 3343,
+      "historicalLowDate": "2025-10-09",
+      "historicalLowPeriod": "2025年10月拼多多促销",
+      "historicalLowNote": "讯景7900 GRE海外版16GB全新特价3343元，未附订单或二手卡况。",
+      "historicalLowSources": [
+        {
+          "label": "讯景RX 7900 GRE 3343元",
+          "url": "http://diy.zol.com.cn/1059/10596793.html",
+          "kind": "历史促销",
+          "publishedAt": "2025-10-09",
+          "quotedPrice": "特价3343元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-rx-7700-xt",
+      "historicalLowCNY": 2400,
+      "historicalLowDate": "2025-02-04",
+      "historicalLowPeriod": "2025年2月二手买断",
+      "historicalLowNote": "NGA用户明确称2400元二手购入白色花嫁7700 XT并上机使用；同帖另有2500元实际售出记录。",
+      "historicalLowSources": [
+        {
+          "label": "二手7700 XT显卡讨论",
+          "url": "https://ngabbs.com/read.php?tid=43191924",
+          "kind": "社区购买记录",
+          "publishedAt": "2025-02-04",
+          "quotedPrice": "2400二手入了个白色花嫁"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-rx-7600-xt",
+      "historicalLowCNY": 1800,
+      "historicalLowDate": "2026-06-20",
+      "historicalLowPeriod": "2026年618公开成交行情",
+      "historicalLowNote": "媒体汇总7600 XT 16GB的618价格为1800–2000元，取区间下限，不是单笔1800元订单。",
+      "historicalLowSources": [
+        {
+          "label": "2026年618显卡价格观察",
+          "url": "https://www.xinjiyou.com/news/1523.html",
+          "kind": "媒体行情",
+          "publishedAt": "2026-06-20",
+          "quotedPrice": "RX 7600 XT 16GB 1800–2000元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "amd-rx-7600",
+      "historicalLowCNY": 1600,
+      "historicalLowDate": "2024-07-04",
+      "historicalLowPeriod": "2024年7月新卡行情",
+      "historicalLowNote": "NGA回复将6650 XT/7600新卡价格并列为1600元左右，非独立成交订单，容量为7600标准8GB。",
+      "historicalLowSources": [
+        {
+          "label": "正式服电脑配置讨论",
+          "url": "https://ngabbs.com/read.php?tid=40764854",
+          "kind": "社区行情",
+          "publishedAt": "2024-07-04",
+          "quotedPrice": "6650 XT/7600价格在1600元附近"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "amd-rx-6950-xt",
+      "historicalLowCNY": 3500,
+      "historicalLowDate": "2024-04-24",
+      "historicalLowPeriod": "2024年4月二手行情",
+      "historicalLowNote": "NGA配置建议明确写6950 XT二手3500元；是社区可购行情，不是实际成交或回收价。",
+      "historicalLowSources": [
+        {
+          "label": "备机配置求助",
+          "url": "https://ngabbs.com/read.php?tid=39965730",
+          "kind": "社区行情",
+          "publishedAt": "2024-04-24",
+          "quotedPrice": "6950 XT二手3500元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-rx-6900-xt",
+      "historicalLowCNY": 2999,
+      "historicalLowDate": "2024-02-06",
+      "historicalLowPeriod": "2024年2月二手挂牌",
+      "historicalLowNote": "Chiphell用户称在小黄鱼看到一张2999元6900 XT；未给品牌、成色及成交证明，同帖另有3000元矿渣行情。",
+      "historicalLowSources": [
+        {
+          "label": "3000元左右显卡讨论",
+          "url": "https://www.chiphell.com/archiver/tid-2582705.html",
+          "kind": "社区挂牌",
+          "publishedAt": "2024-02-06",
+          "quotedPrice": "小黄鱼看到一张2999的6900 XT"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-rx-6750-xt",
+      "historicalLowCNY": 2100,
+      "historicalLowDate": "2024-01-23",
+      "historicalLowPeriod": "2024年1月社区行情",
+      "historicalLowNote": "NGA用户称6750 XT约2100元；是约数行情而非成交，低于同期2566.53元新卡促销。",
+      "historicalLowSources": [
+        {
+          "label": "6650 XT与6750 GRE选购",
+          "url": "https://ngabbs.com/read.php?tid=39075648",
+          "kind": "社区行情",
+          "publishedAt": "2024-01-23",
+          "quotedPrice": "6750 XT 2100差不多"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "amd-rx-6750-gre-12gb",
+      "historicalLowCNY": 1500,
+      "historicalLowDate": "2025-11",
+      "historicalLowPeriod": "2025年11月二手挂牌（2026年9月回溯）",
+      "historicalLowNote": "媒体回溯明确为6750 GRE 12G“帮朋友转卖1500出”，未显示最终成交；与10G版本严格分开。",
+      "historicalLowSources": [
+        {
+          "label": "讯景二手卡挂单调查",
+          "url": "https://post.m.smzdm.com/p/a82x7zpq/",
+          "kind": "媒体挂牌回溯",
+          "publishedAt": "2026-09-01",
+          "quotedPrice": "6750 GRE 12G转卖1500元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-rx-6700-10gb",
+      "historicalLowCNY": 1000,
+      "historicalLowDate": "2024-09-22",
+      "historicalLowPeriod": "2024年9月二手行情",
+      "historicalLowNote": "少数派指南将RX 6700/XL 10GB列入1000–1500元档，取下限；未给具体单卡成交价。",
+      "historicalLowSources": [
+        {
+          "label": "二手显卡选购攻略2024暑期版",
+          "url": "https://sspai.com/post/92481",
+          "kind": "社区行情",
+          "publishedAt": "2024-09-22",
+          "quotedPrice": "RX 6700（XL）10GB位于1000–1500元档"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "amd-rx-6650-xt",
+      "historicalLowCNY": 1350,
+      "historicalLowDate": "2024-01-07",
+      "historicalLowPeriod": "2024年初新卡史低回溯",
+      "historicalLowNote": "NGA用户称6650 XT新卡史低1350元、二手价格相近；取明确的新卡史低，不是二手成交订单。",
+      "historicalLowSources": [
+        {
+          "label": "3000–3500元主机配置讨论",
+          "url": "https://ngabbs.com/read.php?tid=38922298",
+          "kind": "社区行情",
+          "publishedAt": "2024-01-07",
+          "quotedPrice": "6650 XT新的史低1350元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-rx-6600-xt",
+      "historicalLowCNY": 1000,
+      "historicalLowDate": "2024-02-24",
+      "historicalLowPeriod": "2024年初二手行情",
+      "historicalLowNote": "二手指南把6600 XT列为1000元价位，另一篇2024年3月指南给1100–1400元；1000元仅作价位上限线索，非具体成交。",
+      "historicalLowSources": [
+        {
+          "label": "2024年200–1500元二手显卡",
+          "url": "https://www.sohu.com/a/759880393_128753",
+          "kind": "社区装机文",
+          "publishedAt": "2024-02-24",
+          "quotedPrice": "1000元价位RX 6600 XT"
+        },
+        {
+          "label": "二手显卡选购指南",
+          "url": "http://news.duote.com/202403/513788.html",
+          "kind": "社区行情转载",
+          "publishedAt": "2024-03-03",
+          "quotedPrice": "6600 XT 1100–1400元左右"
+        }
+      ],
+      "historicalLowQualifier": "upper-bound"
+    },
+    {
+      "id": "amd-rx-6600",
+      "historicalLowCNY": 850,
+      "historicalLowDate": "2024-09-22",
+      "historicalLowPeriod": "2024年9月二手可购行情",
+      "historicalLowNote": "少数派正文明确称可850元在闲鱼蹲二手6600；不是当前最低标价，也未附具体成交。",
+      "historicalLowSources": [
+        {
+          "label": "二手显卡选购攻略2024暑期版",
+          "url": "https://sspai.com/post/92481",
+          "kind": "社区行情",
+          "publishedAt": "2024-09-22",
+          "quotedPrice": "850元闲鱼蹲二手"
+        },
+        {
+          "label": "二手显卡选购指南",
+          "url": "http://news.duote.com/202403/513788.html",
+          "kind": "社区行情转载",
+          "publishedAt": "2024-03-03",
+          "quotedPrice": "6600为850–950元左右"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-rx-6500-xt",
+      "historicalLowCNY": 600,
+      "historicalLowDate": "2024-08-04",
+      "historicalLowPeriod": "2024年8月二手行情",
+      "historicalLowNote": "NGA用户明确回复6500 XT二手约600元；另一讨论给出闲鱼约600元，未附订单。",
+      "historicalLowSources": [
+        {
+          "label": "1060和580档次的非矿平替讨论",
+          "url": "https://ngabbs.com/read.php?tid=41116918",
+          "kind": "社区行情",
+          "publishedAt": "2024-08-04",
+          "quotedPrice": "6500 XT二手600左右"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "amd-rx-6400",
+      "historicalLowCNY": 700,
+      "historicalLowDate": "2024-02-11",
+      "historicalLowPeriod": "2024年2月新卡行情",
+      "historicalLowNote": "NGA主帖明确为拼多多RX 6400约700元；是新卡公开行情，不是二手成交。",
+      "historicalLowSources": [
+        {
+          "label": "现在RX 6400能买吗",
+          "url": "https://ngabbs.com/read.php?tid=39277128",
+          "kind": "社区行情",
+          "publishedAt": "2024-02-11",
+          "quotedPrice": "多多700元左右"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "amd-rx-5700",
+      "historicalLowCNY": 600,
+      "historicalLowDate": "2024-03-03",
+      "historicalLowPeriod": "2024年3月二手行情",
+      "historicalLowNote": "指南明确区分5700与5700 XT，5700为600–700元左右，取下限，无具体成交卡况。",
+      "historicalLowSources": [
+        {
+          "label": "二手显卡选购指南",
+          "url": "http://news.duote.com/202403/513788.html",
+          "kind": "社区行情转载",
+          "publishedAt": "2024-03-03",
+          "quotedPrice": "RX 5700为600–700元左右"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "amd-rx-5600-xt",
+      "historicalLowCNY": 500,
+      "historicalLowDate": "2024-02-24",
+      "historicalLowPeriod": "2024年初二手/矿卡行情",
+      "historicalLowNote": "指南将5600 XT列入500–600元档，取下限；另一篇2025年1月文章认为500元左右合理，均无逐笔订单。",
+      "historicalLowSources": [
+        {
+          "label": "2024年200–1500元二手显卡",
+          "url": "https://www.sohu.com/a/759880393_128753",
+          "kind": "社区装机文",
+          "publishedAt": "2024-02-24",
+          "quotedPrice": "500–600元价位5600 XT"
+        },
+        {
+          "label": "500元5600 XT二手矿卡讨论",
+          "url": "https://post.smzdm.com/p/ag57mzpd/",
+          "kind": "社区行情",
+          "publishedAt": "2025-01-04",
+          "quotedPrice": "500左右算合适价格"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "amd-rx-5500-xt",
+      "historicalLowCNY": 450,
+      "historicalLowDate": "2024-03-03",
+      "historicalLowPeriod": "2024年3月二手行情",
+      "historicalLowNote": "正文同时点名8G和4G版并给约450元，故8G条目仅作合并行情，不能视为独立8G成交证明。",
+      "historicalLowSources": [
+        {
+          "label": "二手显卡选购指南",
+          "url": "http://news.duote.com/202403/513788.html",
+          "kind": "社区行情转载",
+          "publishedAt": "2024-03-03",
+          "quotedPrice": "RX 5500 XT 8G/4G版450元左右"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "amd-rx-590",
+      "historicalLowCNY": 300,
+      "historicalLowDate": "2024-02-24",
+      "historicalLowPeriod": "2024年初二手行情",
+      "historicalLowNote": "指南将RX 590列入300–400元价位并取下限；另一篇指南称590/590 GME已超过300元，方向一致但无成交凭证。",
+      "historicalLowSources": [
+        {
+          "label": "2024年200–1500元二手显卡",
+          "url": "https://www.sohu.com/a/759880393_128753",
+          "kind": "社区装机文",
+          "publishedAt": "2024-02-24",
+          "quotedPrice": "300–400元价位RX 590"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "amd-rx-vega-56",
+      "historicalLowCNY": 400,
+      "historicalLowDate": "2024-03-03",
+      "historicalLowPeriod": "2024年3月二手行情",
+      "historicalLowNote": "指南分别列出Vega 56为400–500元、Vega 64为600–800元，取56下限；未附具体卡况或成交。",
+      "historicalLowSources": [
+        {
+          "label": "二手显卡选购指南",
+          "url": "http://news.duote.com/202403/513788.html",
+          "kind": "社区行情转载",
+          "publishedAt": "2024-03-03",
+          "quotedPrice": "Vega 56为400–500元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "amd-rx-vega-64",
+      "historicalLowCNY": 600,
+      "historicalLowDate": "2024-03-03",
+      "historicalLowPeriod": "2024年3月二手行情",
+      "historicalLowNote": "Vega 64公开区间600–800元，取下限；没有与Vega 56混用，也无具体成交证明。",
+      "historicalLowSources": [
+        {
+          "label": "二手显卡选购指南",
+          "url": "http://news.duote.com/202403/513788.html",
+          "kind": "社区行情转载",
+          "publishedAt": "2024-03-03",
+          "quotedPrice": "Vega 64为600–800元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "amd-rx-560-4gb",
+      "historicalLowCNY": 200,
+      "historicalLowDate": "2024-09-22",
+      "historicalLowPeriod": "2024年9月二手行情",
+      "historicalLowNote": "指南把RX 560放在200元及以下档，并在同段讨论4GB显存；仅作4GB版本价位上限，不是精确成交。",
+      "historicalLowSources": [
+        {
+          "label": "二手显卡选购攻略2024暑期版",
+          "url": "https://sspai.com/post/92481",
+          "kind": "社区行情",
+          "publishedAt": "2024-09-22",
+          "quotedPrice": "RX 560位于200元及以下档"
+        }
+      ],
+      "historicalLowQualifier": "upper-bound"
+    },
+    {
+      "id": "amd-radeon-pro-w7900",
+      "historicalLowCNY": 9999,
+      "historicalLowDate": "2026-01-13",
+      "historicalLowPeriod": "2026年1月二手挂牌报道",
+      "historicalLowNote": "正文称全新未拆封挂牌2万元、二手成色低至9999元，取二手9999元；未展示具体订单、来源或卡况，需谨慎复核。",
+      "historicalLowSources": [
+        {
+          "label": "闲鱼W7900 48G价格调查",
+          "url": "https://post.smzdm.com/p/a0v8eep8/",
+          "kind": "媒体挂牌",
+          "publishedAt": "2026-01-13",
+          "quotedPrice": "二手成色低至9999元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-radeon-pro-w7800",
+      "historicalLowCNY": 6758,
+      "historicalLowDate": "2026-08-05",
+      "historicalLowPeriod": "2026年8月单卡挂牌",
+      "historicalLowNote": "32GB单卡挂牌6758元顺丰包邮，卖家声称全新未拆封；原文明确质疑渠道、翻新或返修可能，未成交且不能独立证明货源正常。",
+      "historicalLowSources": [
+        {
+          "label": "6758元AMD W7800 32G",
+          "url": "https://post.m.smzdm.com/p/a6zw7dlg/",
+          "kind": "媒体挂牌",
+          "publishedAt": "2026-08-05",
+          "quotedPrice": "6758元顺丰包邮"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-radeon-pro-w6800",
+      "historicalLowCNY": 3800,
+      "historicalLowDate": "2026-08-07",
+      "historicalLowPeriod": "2026年8月二手挂牌",
+      "historicalLowNote": "W6800标准PCIe 32GB裸卡3800元包邮，卖家称功能正常、无拆无修；企业拆机、有使用痕迹，未显示成交。",
+      "historicalLowSources": [
+        {
+          "label": "3800元32G专业卡W6800",
+          "url": "https://post.m.smzdm.com/p/anvqdd83/",
+          "kind": "媒体挂牌",
+          "publishedAt": "2026-08-07",
+          "quotedPrice": "二手卖家挂3800元包邮"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-radeon-pro-wx8200",
+      "historicalLowCNY": 881,
+      "historicalLowDate": "2025-02-04",
+      "historicalLowPeriod": "2025年2月4日聚合挂牌快照",
+      "historicalLowNote": "WX8200 8GB公开挂牌881元并显示11人付款；标题含议价，最终实付和卡况未知，不采用其他型号混入报价。",
+      "historicalLowSources": [
+        {
+          "label": "WX8200显卡商品价格快照",
+          "url": "https://www.easyhaitao.com/items-wx8200%E6%98%BE%E5%8D%A1",
+          "kind": "电商聚合挂牌",
+          "publishedAt": "2025-02-04",
+          "quotedPrice": "WX8200 8GB 881元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-radeon-pro-w7600",
+      "historicalLowCNY": 4999,
+      "historicalLowDate": "2026-05-17",
+      "historicalLowPeriod": "2026年5月17日商家报价快照",
+      "historicalLowNote": "ZOL dated listing明确W7600 8GB两家商家报价4999元；是普通新卡商家报价，不是二手成交。",
+      "historicalLowSources": [
+        {
+          "label": "ZOL专业显卡报价快照",
+          "url": "https://detail.zol.com.cn/vga_advSearch/subcate6_1_s5354_9_1__2.html",
+          "kind": "商家行情",
+          "publishedAt": "2026-05-17",
+          "quotedPrice": "W7600 8GB 4999元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "amd-radeon-pro-w7500",
+      "historicalLowCNY": 3699,
+      "historicalLowDate": "2026-05-17",
+      "historicalLowPeriod": "2026年5月17日商家报价快照",
+      "historicalLowNote": "ZOL dated listing明确W7500 8GB报价3699元；不是二手成交，也未与W7600混用。",
+      "historicalLowSources": [
+        {
+          "label": "ZOL专业显卡报价快照",
+          "url": "https://detail.zol.com.cn/vga_advSearch/subcate6_1_s5354_9_1__2.html",
+          "kind": "商家行情",
+          "publishedAt": "2026-05-17",
+          "quotedPrice": "W7500 8GB 3699元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "intel-arc-a770-16gb",
+      "historicalLowCNY": 1100,
+      "historicalLowDate": null,
+      "historicalLowPeriod": "2026年6–8月社区成交及挂牌（8月回溯）",
+      "historicalLowNote": "媒体汇总近两月B站评论，A770 16G约1100元且明确提到1100元购买全新旗舰版的成交；无订单原图直链。",
+      "historicalLowSources": [
+        {
+          "label": "A750涨价与Arc二手行情表",
+          "url": "https://post.m.smzdm.com/p/ad726v2x/",
+          "kind": "媒体社区回溯",
+          "publishedAt": "2026-08-15",
+          "quotedPrice": "A770 16G 1100元上下，有1100元全新成交"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "intel-arc-a750",
+      "historicalLowCNY": 650,
+      "historicalLowDate": "2026-07-26",
+      "historicalLowPeriod": "2026年7月26日评论区购买记录",
+      "historicalLowNote": "媒体正文转引用户“650拿下的全新”，为明确单卡购买自述；低于同年4月840元二手视频线索，无订单截图。",
+      "historicalLowSources": [
+        {
+          "label": "A750从840元到1100元行情调查",
+          "url": "https://post.m.smzdm.com/p/ad726v2x/",
+          "kind": "媒体社区回溯",
+          "publishedAt": "2026-08-15",
+          "quotedPrice": "7月26日用户称650元拿下全新"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "intel-arc-a580",
+      "historicalLowCNY": 1000,
+      "historicalLowDate": "2024-09-22",
+      "historicalLowPeriod": "2024年9月二手行情",
+      "historicalLowNote": "少数派指南将Arc A580/A750/A770 8GB列入1000–1500元档，取A580区间下限；不是具体成交。",
+      "historicalLowSources": [
+        {
+          "label": "二手显卡选购攻略2024暑期版",
+          "url": "https://sspai.com/post/92481",
+          "kind": "社区行情",
+          "publishedAt": "2024-09-22",
+          "quotedPrice": "Arc A580位于1000–1500元档"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "intel-arc-a380",
+      "historicalLowCNY": 480,
+      "historicalLowDate": "2024-11-24",
+      "historicalLowPeriod": "2024年11月正常二手挂牌",
+      "historicalLowNote": "A380 6G自用卡、9.9新、盒在，480元当面交易且不接刀；卖家称游戏和CAD可用，未显示最终成交。",
+      "historicalLowSources": [
+        {
+          "label": "瑞安论坛A380 6G出售",
+          "url": "https://bbs.ruian.com/thread-8807510-1-1.html",
+          "kind": "社区挂牌",
+          "publishedAt": "2024-11-24",
+          "quotedPrice": "480元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "intel-arc-a310",
+      "historicalLowCNY": 565.66,
+      "historicalLowDate": "2024-08-25",
+      "historicalLowPeriod": "2024年8月25日京东券后价",
+      "historicalLowNote": "撼与科技Arc A310单卡叠加优惠后正文实付565.66元；页面正文编码异常但型号、日期及价格数字可读取。",
+      "historicalLowSources": [
+        {
+          "label": "Intel Arc A310显卡促销",
+          "url": "https://diy.zol.com.cn/894/8945220.html",
+          "kind": "历史促销",
+          "publishedAt": "2024-08-25",
+          "quotedPrice": "实付565.66元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "intel-arc-b580",
+      "historicalLowCNY": 1300,
+      "historicalLowDate": "2026-08",
+      "historicalLowPeriod": "2026年8月二手挂牌（9月回溯）",
+      "historicalLowNote": "B站评论回溯称一个月前闲鱼1300元没人要、9月已涨至1800元，取8月1300元；是社区行情而非已证明成交。",
+      "historicalLowSources": [
+        {
+          "label": "B580二手从1300涨至1800元",
+          "url": "https://post.m.smzdm.com/p/ak8kgov4/",
+          "kind": "媒体社区回溯",
+          "publishedAt": null,
+          "quotedPrice": "一个月前闲鱼1300元没人要"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "intel-arc-b570",
+      "historicalLowCNY": 1000,
+      "historicalLowDate": null,
+      "historicalLowPeriod": "2026年8月社区二手行情",
+      "historicalLowNote": "媒体汇总表写B570为1000元以内，只能记为上限，不能写成1000元成交；未混入A770 8G价格。",
+      "historicalLowSources": [
+        {
+          "label": "Arc二手行情速查表",
+          "url": "https://post.m.smzdm.com/p/ad726v2x/",
+          "kind": "媒体社区回溯",
+          "publishedAt": "2026-08-15",
+          "quotedPrice": "B570 1000元以内"
+        }
+      ],
+      "historicalLowQualifier": "upper-bound"
+    },
+    {
+      "id": "intel-arc-pro-b60",
+      "historicalLowCNY": 5199,
+      "historicalLowDate": "2026-01-12",
+      "historicalLowPeriod": "2026年1月12日个人零售开售",
+      "historicalLowNote": "蓝戟Arc Pro B60 BS 24G正式面向个人用户开售5199元，同页TF为5299元、铭瑄为6499元，取最低明确单卡价。",
+      "historicalLowSources": [
+        {
+          "label": "Arc Pro B60 24GB开售",
+          "url": "https://www.ithome.com/0/912/590.htm",
+          "kind": "媒体零售行情",
+          "publishedAt": "2026-01-12",
+          "quotedPrice": "B60 BS 24G 5199元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-rtx-6000-ada",
+      "historicalLowCNY": 42000,
+      "historicalLowDate": "2026-03",
+      "historicalLowPeriod": "2026年3月回顾的二手挂牌",
+      "historicalLowNote": "RTX 6000 Ada 48GB单卡二手挂牌42000元；正文称无人问津，不是成交价，且文章带租赁推广属性。",
+      "historicalLowSources": [
+        {
+          "label": "自购RTX 6000 Ada与租赁成本对比",
+          "url": "https://www.starverse-ai.com/guide/archives/2869",
+          "kind": "二手挂牌",
+          "publishedAt": "2026-03-08",
+          "quotedPrice": "二手平台挂42000元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-rtx-5090",
+      "historicalLowCNY": 20000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月市场参考",
+      "historicalLowNote": "32GB型号；取20000–25000元参考区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "行情汇总",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "约2–2.5万元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-5090d",
+      "historicalLowCNY": 19000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月市场参考",
+      "historicalLowNote": "5090D 32GB，不混入后续V2；取19000–23000元区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "行情汇总",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "约1.9–2.3万元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-5080",
+      "historicalLowCNY": 9500,
+      "historicalLowDate": "2026-05-18",
+      "historicalLowPeriod": "2026年5月10–17日成交记录汇总",
+      "historicalLowNote": "明确为ROG Strix RTX 5080，取9500–10200元区间下限；媒体称数据综合电商及二手平台。",
+      "historicalLowSources": [
+        {
+          "label": "2026年5月显卡行情",
+          "url": "https://post.smzdm.com/p/agg09mxw/",
+          "kind": "成交行情",
+          "publishedAt": "2026-05-18",
+          "quotedPrice": "9500–10200元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-5070-ti",
+      "historicalLowCNY": 6800,
+      "historicalLowDate": "2026-05-18",
+      "historicalLowPeriod": "2026年5月10–17日成交记录汇总",
+      "historicalLowNote": "明确为TUF RTX 5070 Ti 16GB，取6800–7200元区间下限。",
+      "historicalLowSources": [
+        {
+          "label": "2026年5月显卡行情",
+          "url": "https://post.smzdm.com/p/agg09mxw/",
+          "kind": "成交行情",
+          "publishedAt": "2026-05-18",
+          "quotedPrice": "6800–7200元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-5070",
+      "historicalLowCNY": 4500,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月市场参考",
+      "historicalLowNote": "12GB型号；取4500–5500元参考区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "行情汇总",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "约4.5–5.5千元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-4080-super",
+      "historicalLowCNY": 7000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月市场参考",
+      "historicalLowNote": "16GB型号；取7000–8000元区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "行情汇总",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "约7–8千元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-4070-ti-super",
+      "historicalLowCNY": 5500,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月市场参考",
+      "historicalLowNote": "16GB型号；取5500–6500元区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "行情汇总",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "约5.5–6.5千元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-4070-super",
+      "historicalLowCNY": 4000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月市场参考",
+      "historicalLowNote": "12GB型号；取4000–4500元区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "行情汇总",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "约4–4.5千元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-4060-ti-16gb",
+      "historicalLowCNY": 2700,
+      "historicalLowDate": "2026-03-26",
+      "historicalLowPeriod": "2026年3月二手行情",
+      "historicalLowNote": "16GB版本，取正文2700–2900元区间下限；文章其他表格存在更宽口径，未据此继续压低。",
+      "historicalLowSources": [
+        {
+          "label": "2026年个人AI爱好者显卡选购指南",
+          "url": "https://blog.51cto.com/u_16213690/14601515",
+          "kind": "二手行情",
+          "publishedAt": "2026-05-15",
+          "quotedPrice": "RTX 4060Ti 16G二手2700–2900元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-3090-ti",
+      "historicalLowCNY": 7000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月二手参考",
+      "historicalLowNote": "3090 Ti 24GB二手约7000元，无订单及品牌成色信息。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "二手行情",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "二手约7千元"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "nvidia-titan-v",
+      "historicalLowCNY": 1200,
+      "historicalLowDate": "2026-09-09",
+      "historicalLowPeriod": "2026年9月媒体转述收藏帖",
+      "historicalLowNote": "媒体正文转述小红书收藏帖称TITAN V现仅需1200元；不是拍卖签名卡，也无订单凭证。",
+      "historicalLowSources": [
+        {
+          "label": "显卡六周涨21%，TITAN V只剩1200元",
+          "url": "https://post.m.smzdm.com/p/a5roe7dk/",
+          "kind": "媒体转述",
+          "publishedAt": "2026-09-09",
+          "quotedPrice": "TITAN V现仅需1200元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-titan-rtx",
+      "historicalLowCNY": 3000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月二手参考",
+      "historicalLowNote": "TITAN RTX 24GB，取二手3000–4000元区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "二手行情",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "二手约3–4千元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-5060-ti-16gb",
+      "historicalLowCNY": 3400,
+      "historicalLowDate": "2026-03-26",
+      "historicalLowPeriod": "2026年3月二手行情",
+      "historicalLowNote": "明确为5060 Ti 16GB，取3400–3800元区间下限；文章内另有3200元表述，口径不一致，故采用开头明确标注的区间。",
+      "historicalLowSources": [
+        {
+          "label": "2026年个人AI爱好者显卡选购指南",
+          "url": "https://blog.51cto.com/u_16213690/14601515",
+          "kind": "二手行情",
+          "publishedAt": "2026-05-15",
+          "quotedPrice": "二手价格约3400–3800元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-5060",
+      "historicalLowCNY": 2169,
+      "historicalLowDate": "2026-05-18",
+      "historicalLowPeriod": "2026年5月促销成交记录",
+      "historicalLowNote": "华硕TUF RTX 5060 8GB在拼多多出现2169元成交记录；属于新卡促销而非二手。",
+      "historicalLowSources": [
+        {
+          "label": "2026年5月显卡行情",
+          "url": "https://post.smzdm.com/p/agg09mxw/",
+          "kind": "成交行情",
+          "publishedAt": "2026-05-18",
+          "quotedPrice": "2169元成交，区间2169–2300元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-rtx-a6000",
+      "historicalLowCNY": 25000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月市场参考",
+      "historicalLowNote": "RTX A6000 48GB，取25000–35000元区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "行情汇总",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "约2.5–3.5万元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-a5000",
+      "historicalLowCNY": 12000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月市场参考",
+      "historicalLowNote": "RTX A5000 24GB，取12000–18000元区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "行情汇总",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "约1.2–1.8万元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-a4500",
+      "historicalLowCNY": 6000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月二手参考",
+      "historicalLowNote": "RTX A4500 20GB，取二手6000–8000元区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "二手行情",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "二手约6–8千元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-a4000",
+      "historicalLowCNY": 3000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月二手参考",
+      "historicalLowNote": "RTX A4000 16GB，取二手3000–4000元区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "二手行情",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "二手约3–4千元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-pro-6000-blackwell",
+      "historicalLowCNY": 75000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月市场参考",
+      "historicalLowNote": "RTX PRO 6000 Blackwell 96GB，取75000–90000元区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "行情汇总",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "约7.5–9万元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-pro-5000-blackwell-72gb",
+      "historicalLowCNY": 50000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月市场参考",
+      "historicalLowNote": "明确为72GB版本，取50000–65000元区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "行情汇总",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "约5–6.5万元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-5060-ti-8gb",
+      "historicalLowCNY": 2800,
+      "historicalLowDate": "2026-05-18",
+      "historicalLowPeriod": "2026年5月10–17日成交记录汇总",
+      "historicalLowNote": "明确为TUF RTX 5060 Ti 8GB，取2800–2950元区间下限。",
+      "historicalLowSources": [
+        {
+          "label": "2026年5月显卡行情",
+          "url": "https://post.smzdm.com/p/agg09mxw/",
+          "kind": "成交行情",
+          "publishedAt": "2026-05-18",
+          "quotedPrice": "2800–2950元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-4080",
+      "historicalLowCNY": 6000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月二手参考",
+      "historicalLowNote": "RTX 4080 16GB，取二手6000–7000元区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "二手行情",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "二手约6–7千元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-4070",
+      "historicalLowCNY": 2800,
+      "historicalLowDate": "2024-03-09",
+      "historicalLowPeriod": "2024年3月朋友间单卡转让",
+      "historicalLowNote": "使用半年的影驰大将4070无箱，朋友拟2800元转让；属于明确单卡要约，未确认最终付款。",
+      "historicalLowSources": [
+        {
+          "label": "2800的二手4070值得买吗",
+          "url": "https://ngabbs.com/read.php?tid=39519638",
+          "kind": "社区转让",
+          "publishedAt": "2024-03-09",
+          "quotedPrice": "影驰大将4070，2800元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-rtx-4060-ti-8gb",
+      "historicalLowCNY": 2600,
+      "historicalLowDate": "2024-02-10",
+      "historicalLowPeriod": "2024年2月二手定价讨论",
+      "historicalLowNote": "铭瑄电竞之心4060 Ti 8GB盒说全、无划痕破损；回复建议挂2600元，是建议挂牌而非成交。",
+      "historicalLowSources": [
+        {
+          "label": "4060ti出二手应该是多少钱啊",
+          "url": "https://ngabbs.com/read.php?tid=39271014",
+          "kind": "社区挂牌建议",
+          "publishedAt": "2024-02-10",
+          "quotedPrice": "你挂一个2600"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-rtx-4060",
+      "historicalLowCNY": 2000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月市场参考",
+      "historicalLowNote": "RTX 4060 8GB市场参考约2000元，无逐条订单或成色信息。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "行情汇总",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "约2千元"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "nvidia-rtx-3080-12gb",
+      "historicalLowCNY": 2800,
+      "historicalLowDate": "2025-05-09",
+      "historicalLowPeriod": "2025年5月媒体整理二手矿卡行情",
+      "historicalLowNote": "正文明确区分3080 12GB，二手矿卡约2800元；属于媒体转述，无具体品牌、订单或卡况。",
+      "historicalLowSources": [
+        {
+          "label": "RTX3080 12G GPU价格多少",
+          "url": "http://ddd.cn/tech/d13562940.html",
+          "kind": "媒体行情",
+          "publishedAt": "2025-05-09",
+          "quotedPrice": "二手矿卡约2800元"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "nvidia-rtx-3050",
+      "historicalLowCNY": 1000,
+      "historicalLowDate": "2024-12-21",
+      "historicalLowPeriod": "2024年12月二手选购讨论",
+      "historicalLowNote": "回复称3050 8GB为1000元以内综合最好的卡；只能记录1000元上限，不能猜成999元。",
+      "historicalLowSources": [
+        {
+          "label": "求推荐个二手显卡",
+          "url": "https://ngabbs.com/read.php?tid=42796904",
+          "kind": "社区行情",
+          "publishedAt": "2024-12-21",
+          "quotedPrice": "3050 8G版1000以内"
+        }
+      ],
+      "historicalLowQualifier": "upper-bound"
+    },
+    {
+      "id": "nvidia-rtx-2080-super",
+      "historicalLowCNY": 1600,
+      "historicalLowDate": "2024-04-26",
+      "historicalLowPeriod": "2024年上半年二手行情",
+      "historicalLowNote": "2080 Super 8GB市场价约1600元，无具体成交订单。",
+      "historicalLowSources": [
+        {
+          "label": "2024年上半年二手显卡有哪些不翻车",
+          "url": "https://www.dians.net/thread-3212.htm",
+          "kind": "社区行情",
+          "publishedAt": "2024-04-26",
+          "quotedPrice": "目前市场价约1600元左右"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "nvidia-rtx-2070-super",
+      "historicalLowCNY": 1200,
+      "historicalLowDate": "2024-12-06",
+      "historicalLowPeriod": "2024年12月社区购买回顾",
+      "historicalLowNote": "贴吧用户自述1200元买入全原2070 Super；无订单截图，未说明矿史。",
+      "historicalLowSources": [
+        {
+          "label": "二手自用的2080S大概啥价位",
+          "url": "https://tieba.baidu.com/p/9309919655",
+          "kind": "社区购买记录",
+          "publishedAt": "2024-12-06",
+          "quotedPrice": "我1200买的2070S全原"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-rtx-2060-super",
+      "historicalLowCNY": 800,
+      "historicalLowDate": "2025-03-13",
+      "historicalLowPeriod": "2025年3月二手行情",
+      "historicalLowNote": "2060 Super二手800–1200元，取公开区间下限，不是单笔成交。",
+      "historicalLowSources": [
+        {
+          "label": "二手显卡购买全攻略",
+          "url": "https://post.smzdm.com/p/a24nxrgn/",
+          "kind": "社区行情",
+          "publishedAt": "2025-03-13",
+          "quotedPrice": "二手价格800–1200元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-gtx-1650",
+      "historicalLowCNY": 400,
+      "historicalLowDate": "2026",
+      "historicalLowPeriod": "2026年二手行情",
+      "historicalLowNote": "GTX 1650二手400–650元，取下限；正文提醒GDDR5/GDDR6版本差异，报价未进一步细分。",
+      "historicalLowSources": [
+        {
+          "label": "2026年3000块买电脑",
+          "url": "https://post.m.smzdm.com/p/ak8drxm9/",
+          "kind": "媒体行情",
+          "publishedAt": null,
+          "quotedPrice": "二手市场400–650元能收到"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-gtx-1080",
+      "historicalLowCNY": 500,
+      "historicalLowDate": "2024-01",
+      "historicalLowPeriod": "2024年初二手行情",
+      "historicalLowNote": "普通版/公版GTX 1080为500–800元，取下限；主流成交仍为600–700元。",
+      "historicalLowSources": [
+        {
+          "label": "1080显卡多少钱",
+          "url": "https://www.elecfans.com/zt/81727/",
+          "kind": "媒体行情",
+          "publishedAt": null,
+          "quotedPrice": "2024年初普通版/公版500–800元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-gtx-1070-ti",
+      "historicalLowCNY": 500,
+      "historicalLowDate": "2024-02-24",
+      "historicalLowPeriod": "2024年初二手行情",
+      "historicalLowNote": "文章将1070与1070 Ti合写为500–600元，取下限；不是独立成交，证据强度有限。",
+      "historicalLowSources": [
+        {
+          "label": "2024年这些200元到1500元价位二手显卡",
+          "url": "https://www.sohu.com/a/759880393_128753",
+          "kind": "社区装机文",
+          "publishedAt": "2024-02-24",
+          "quotedPrice": "GTX1070和1070Ti在500–600元价位"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-gtx-1070",
+      "historicalLowCNY": 500,
+      "historicalLowDate": "2024-02-24",
+      "historicalLowPeriod": "2024年初二手行情",
+      "historicalLowNote": "文章将1070与1070 Ti合写为500–600元，取下限；无具体品牌及成交凭证。",
+      "historicalLowSources": [
+        {
+          "label": "2024年这些200元到1500元价位二手显卡",
+          "url": "https://www.sohu.com/a/759880393_128753",
+          "kind": "社区装机文",
+          "publishedAt": "2024-02-24",
+          "quotedPrice": "GTX1070和1070Ti在500–600元价位"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-gtx-1060-6gb",
+      "historicalLowCNY": 500,
+      "historicalLowDate": "2024-02-24",
+      "historicalLowPeriod": "2024年初二手行情",
+      "historicalLowNote": "1060 6GB列入500–600元档，取下限；并非独立成交记录。",
+      "historicalLowSources": [
+        {
+          "label": "2024年这些200元到1500元价位二手显卡",
+          "url": "https://www.sohu.com/a/759880393_128753",
+          "kind": "社区装机文",
+          "publishedAt": "2024-02-24",
+          "quotedPrice": "500–600元：GTX1060 6G"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-gtx-1050-ti",
+      "historicalLowCNY": 460,
+      "historicalLowDate": "2026-03-28",
+      "historicalLowPeriod": "2026年3月二手市场表列价",
+      "historicalLowNote": "表格明确列1050 Ti为460元；属于市场参考点价，无逐条成交凭证。",
+      "historicalLowSources": [
+        {
+          "label": "500元以内16款二手显卡选购指南",
+          "url": "https://post.m.smzdm.com/p/aggm4p33/",
+          "kind": "媒体行情",
+          "publishedAt": "2026-03-28",
+          "quotedPrice": "GTX 1050 Ti 460元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-titan-xp",
+      "historicalLowCNY": 800,
+      "historicalLowDate": "2026-08-23",
+      "historicalLowPeriod": "2026年8月社区样本行情",
+      "historicalLowNote": "媒体汇总称TITAN Xp为800元出头；按约数记800元，未把“出头”拆成精确值。",
+      "historicalLowSources": [
+        {
+          "label": "5060Ti涨价与老卡皇二手行情",
+          "url": "https://post.m.smzdm.com/p/apqxovew/",
+          "kind": "社区行情汇总",
+          "publishedAt": "2026-08-23",
+          "quotedPrice": "Titan XP 800元出头就能摸到"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "nvidia-titan-x-pascal",
+      "historicalLowCNY": 800,
+      "historicalLowDate": "2026-12-07",
+      "historicalLowPeriod": "2026年12月淘宝单卡挂牌",
+      "historicalLowNote": "商品标题同时写GTX TITAN X 12GB与TITAN X Pascal 12G，标价800元且显示4人付款；页面未细分成色。",
+      "historicalLowSources": [
+        {
+          "label": "NVIDIA 16G显存卡商品列表",
+          "url": "https://guangtao.taobao.com/product-e359fae62935163b2e492619f349515d063bdc080dcbe40ef6b73fe15160532c.html",
+          "kind": "电商挂牌",
+          "publishedAt": "2026-12-07",
+          "quotedPrice": "TITAN X Pascal 12G，800元，4人付款"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-rtx-4090d",
+      "historicalLowCNY": 13000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月市场参考",
+      "historicalLowNote": "4090D 24GB，取13000–17000元区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "行情汇总",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "约1.3–1.7万元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-2070",
+      "historicalLowCNY": 1000,
+      "historicalLowDate": "2024-12-17",
+      "historicalLowPeriod": "2024年12月社区实购",
+      "historicalLowNote": "用户已以1000元买入七彩虹2070 8GB，3DMark通过率99%；矿史无法排除。",
+      "historicalLowSources": [
+        {
+          "label": "买完了一千的七彩虹2070 8g",
+          "url": "https://ngabbs.com/read.php?tid=42760475",
+          "kind": "社区购买记录",
+          "publishedAt": "2024-12-17",
+          "quotedPrice": "一千元买入七彩虹2070 8G"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-rtx-2060-12gb",
+      "historicalLowCNY": 1000,
+      "historicalLowDate": "2024-12-31",
+      "historicalLowPeriod": "2024年12月论坛成员转让",
+      "historicalLowNote": "七彩虹战斧豪华版2060 12GB由论坛成员拟1000元转让；卖家称已用一年无问题，未确认最终成交。",
+      "historicalLowSources": [
+        {
+          "label": "泥潭老哥卖我2060 12g 1000元合理吗",
+          "url": "https://ngabbs.com/read.php?tid=42887177",
+          "kind": "社区转让",
+          "publishedAt": "2024-12-31",
+          "quotedPrice": "2060 12G 1000元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-gtx-1650-super",
+      "historicalLowCNY": 650,
+      "historicalLowDate": "2024-04-26",
+      "historicalLowPeriod": "2024年上半年二手行情",
+      "historicalLowNote": "1650 Super 4GB市场价约650元，无具体成交订单。",
+      "historicalLowSources": [
+        {
+          "label": "2024年上半年二手显卡有哪些不翻车",
+          "url": "https://www.dians.net/thread-3212.htm",
+          "kind": "社区行情",
+          "publishedAt": "2024-04-26",
+          "quotedPrice": "目前市场价约650元左右"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "nvidia-gtx-1630",
+      "historicalLowCNY": 500,
+      "historicalLowDate": "2026-03-28",
+      "historicalLowPeriod": "2026年3月二手市场参考",
+      "historicalLowNote": "正文称GTX 1630价格接近500元，按约数记录；未进入表格作为独立点价。",
+      "historicalLowSources": [
+        {
+          "label": "500元以内16款二手显卡选购指南",
+          "url": "https://post.m.smzdm.com/p/aggm4p33/",
+          "kind": "媒体行情",
+          "publishedAt": "2026-03-28",
+          "quotedPrice": "GTX 1630价格接近500元"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "nvidia-gtx-1060-3gb",
+      "historicalLowCNY": 400,
+      "historicalLowDate": "2026-03-28",
+      "historicalLowPeriod": "2026年3月二手市场表列价",
+      "historicalLowNote": "表格明确列1060 3GB为400元；属于市场参考点价，无订单。",
+      "historicalLowSources": [
+        {
+          "label": "500元以内16款二手显卡选购指南",
+          "url": "https://post.m.smzdm.com/p/aggm4p33/",
+          "kind": "媒体行情",
+          "publishedAt": "2026-03-28",
+          "quotedPrice": "GTX 1060 3G 400元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-gtx-1050",
+      "historicalLowCNY": 270,
+      "historicalLowDate": "2026-03-28",
+      "historicalLowPeriod": "2026年3月二手市场表列价",
+      "historicalLowNote": "表格明确列GTX 1050为270元；属于市场参考点价，无订单。",
+      "historicalLowSources": [
+        {
+          "label": "500元以内16款二手显卡选购指南",
+          "url": "https://post.m.smzdm.com/p/aggm4p33/",
+          "kind": "媒体行情",
+          "publishedAt": "2026-03-28",
+          "quotedPrice": "GTX 1050 270元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-gt-1030",
+      "historicalLowCNY": 220,
+      "historicalLowDate": "2026-03-28",
+      "historicalLowPeriod": "2026年3月二手市场表列价",
+      "historicalLowNote": "明确为GT 1030 2GD5，表列220元；不混入DDR4或4GB版本。",
+      "historicalLowSources": [
+        {
+          "label": "500元以内16款二手显卡选购指南",
+          "url": "https://post.m.smzdm.com/p/aggm4p33/",
+          "kind": "媒体行情",
+          "publishedAt": "2026-03-28",
+          "quotedPrice": "GT 1030 2GD5 220元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-gtx-980-ti",
+      "historicalLowCNY": 500,
+      "historicalLowDate": "2026-03-28",
+      "historicalLowPeriod": "2026年3月二手市场表列价",
+      "historicalLowNote": "表格明确列980 Ti为500元；属于市场参考点价，无订单。",
+      "historicalLowSources": [
+        {
+          "label": "500元以内16款二手显卡选购指南",
+          "url": "https://post.m.smzdm.com/p/aggm4p33/",
+          "kind": "媒体行情",
+          "publishedAt": "2026-03-28",
+          "quotedPrice": "GTX 980 Ti 500元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-gtx-970",
+      "historicalLowCNY": 220,
+      "historicalLowDate": "2024-09-22",
+      "historicalLowPeriod": "2024年二手淡季行情",
+      "historicalLowNote": "正文给出970淡季220元、旺季300元，220元是明确淡季点价而非区间推算。",
+      "historicalLowSources": [
+        {
+          "label": "二手显卡选购攻略2024暑期版",
+          "url": "https://sspai.com/post/92481",
+          "kind": "社区行情",
+          "publishedAt": "2024-09-22",
+          "quotedPrice": "淡季220元、旺季300元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-rtx-3050-6gb",
+      "historicalLowCNY": 1100,
+      "historicalLowDate": "2026-10",
+      "historicalLowPeriod": "2026年10月媒体转述闲鱼行情",
+      "historicalLowNote": "明确为3050 6GB，媒体称闲鱼行情约1100元；无逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "技嘉3050 6G登顶日本销量榜",
+          "url": "https://post.m.smzdm.com/p/avgp2de4/",
+          "kind": "媒体行情",
+          "publishedAt": null,
+          "quotedPrice": "闲鱼3050 6G行情大约1100元"
+        }
+      ],
+      "historicalLowQualifier": "approx"
+    },
+    {
+      "id": "nvidia-rtx-3060-8gb",
+      "historicalLowCNY": 1400,
+      "historicalLowDate": "2026",
+      "historicalLowPeriod": "2026年上半年二手行情",
+      "historicalLowNote": "来源将3060 8G/12G合写为1400–1500元，取下限；没有为8GB单独取样，证据较弱。",
+      "historicalLowSources": [
+        {
+          "label": "新卡断供二手涨价选购指南",
+          "url": "https://post.m.smzdm.com/p/ad7vn8qp/",
+          "kind": "媒体行情",
+          "publishedAt": null,
+          "quotedPrice": "3060 8G/12G在1400–1500元区间"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-quadro-p6000",
+      "historicalLowCNY": 3000,
+      "historicalLowDate": "2024",
+      "historicalLowPeriod": "2024年页面所述二手行情",
+      "historicalLowNote": "Quadro P6000 24GB二手约3000–5000元，取下限；页面为聚合问答，无具体成交。",
+      "historicalLowSources": [
+        {
+          "label": "P6000处理器/显卡问答",
+          "url": "https://www.elecfans.com/zt/84830/",
+          "kind": "媒体行情",
+          "publishedAt": null,
+          "quotedPrice": "二手市场约3000–5000元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-quadro-m6000-24gb",
+      "historicalLowCNY": 1755,
+      "historicalLowDate": "2026-07-28",
+      "historicalLowPeriod": "2026年7月淘宝单卡挂牌",
+      "historicalLowNote": "商品标题明确M6000 24G并写全新二手都有，标价1755元；页面没有拆分新旧各自价格，证据强度有限。",
+      "historicalLowSources": [
+        {
+          "label": "二手Quadro专业显卡商品列表",
+          "url": "https://guangtao.taobao.com/product-d28eed2b2fa2a42ce5b7bd6b9a5381a641963d5697db7b3592c9f6437a741054.html",
+          "kind": "电商挂牌",
+          "publishedAt": "2026-07-28",
+          "quotedPrice": "M6000 24G全新二手都有，1755元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-quadro-gv100",
+      "historicalLowCNY": 5857.83,
+      "historicalLowDate": "2026-07-28",
+      "historicalLowPeriod": "2026年7月淘宝二手挂牌",
+      "historicalLowNote": "商品标题明确为二手Quadro GV100 32GB工作站卡，标价5857.83元；0人付款，不是成交。",
+      "historicalLowSources": [
+        {
+          "label": "二手Quadro专业显卡商品列表",
+          "url": "https://guangtao.taobao.com/product-d28eed2b2fa2a42ce5b7bd6b9a5381a641963d5697db7b3592c9f6437a741054.html",
+          "kind": "二手挂牌",
+          "publishedAt": "2026-07-28",
+          "quotedPrice": "二手Quadro GV100 32GB，5857.83元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-quadro-rtx-8000",
+      "historicalLowCNY": 16999,
+      "historicalLowDate": "2026-07-28",
+      "historicalLowPeriod": "2026年7月淘宝二手挂牌",
+      "historicalLowNote": "二手拆机Quadro RTX 8000单卡标价16999元；0人付款，不是成交。",
+      "historicalLowSources": [
+        {
+          "label": "二手Quadro专业显卡商品列表",
+          "url": "https://guangtao.taobao.com/product-d28eed2b2fa2a42ce5b7bd6b9a5381a641963d5697db7b3592c9f6437a741054.html",
+          "kind": "二手挂牌",
+          "publishedAt": "2026-07-28",
+          "quotedPrice": "二手拆机Quadro RTX8000，16999元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-quadro-rtx-6000",
+      "historicalLowCNY": 12000,
+      "historicalLowDate": "2026-10-24",
+      "historicalLowPeriod": "2026年10月二手行情",
+      "historicalLowNote": "Quadro RTX 6000 24GB二手12000–15000元，取下限；媒体提醒拆机卡及矿卡风险。",
+      "historicalLowSources": [
+        {
+          "label": "NVIDIA Quadro RTX 6000选购指南",
+          "url": "https://www.gpu114.com/article/1671.html",
+          "kind": "媒体行情",
+          "publishedAt": "2026-10-24",
+          "quotedPrice": "二手市场可下探至1.2万–1.5万元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-a1000",
+      "historicalLowCNY": 1800,
+      "historicalLowDate": "2026-08-07",
+      "historicalLowPeriod": "2026年8月二手选购参考",
+      "historicalLowNote": "桌面RTX A1000 8GB，二手成色靠谱1800–2500元，取下限；不混入移动版或MXM版。",
+      "historicalLowSources": [
+        {
+          "label": "广州丽泰RTX A1000专业显卡解析",
+          "url": "https://www.gzlitai.net/244.html",
+          "kind": "媒体行情",
+          "publishedAt": "2026-08-07",
+          "quotedPrice": "二手成色靠谱1800–2500元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-2000-ada",
+      "historicalLowCNY": 5000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月市场参考",
+      "historicalLowNote": "RTX 2000 Ada 16GB，取5000–6000元区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "行情汇总",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "约5–6千元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-4000-ada",
+      "historicalLowCNY": 12000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月市场参考",
+      "historicalLowNote": "RTX 4000 Ada 20GB，取12000–15000元区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "行情汇总",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "约1.2–1.5万元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-5000-ada",
+      "historicalLowCNY": 25000,
+      "historicalLowDate": "2026-11-02",
+      "historicalLowPeriod": "2026年11月市场参考",
+      "historicalLowNote": "RTX 5000 Ada 32GB，取25000–30000元区间下限，非逐条成交。",
+      "historicalLowSources": [
+        {
+          "label": "显卡算力排行榜2026",
+          "url": "https://wogaosuni.cn/suanli/",
+          "kind": "行情汇总",
+          "publishedAt": "2026-11-02",
+          "quotedPrice": "约2.5–3万元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-quadro-gp100",
+      "historicalLowCNY": 2600,
+      "historicalLowDate": "2026-07-28",
+      "historicalLowPeriod": "2026年7月淘宝二手挂牌",
+      "historicalLowNote": "商品明确为二手Quadro GP100 16GB，标价2600元；0人付款，不是成交。",
+      "historicalLowSources": [
+        {
+          "label": "二手Quadro专业显卡商品列表",
+          "url": "https://guangtao.taobao.com/product-d28eed2b2fa2a42ce5b7bd6b9a5381a641963d5697db7b3592c9f6437a741054.html",
+          "kind": "二手挂牌",
+          "publishedAt": "2026-07-28",
+          "quotedPrice": "二手Quadro GP100 16G，2600元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-gtx-980",
+      "historicalLowCNY": 400,
+      "historicalLowDate": "2024-09-22",
+      "historicalLowPeriod": "2024年二手选购行情",
+      "historicalLowNote": "正文称GTX 980不到400元可轻松买；只能记录400元上限，不能猜成399元。",
+      "historicalLowSources": [
+        {
+          "label": "二手显卡选购攻略2024暑期版",
+          "url": "https://sspai.com/post/92481",
+          "kind": "社区行情",
+          "publishedAt": "2024-09-22",
+          "quotedPrice": "不到400元轻松买"
+        }
+      ],
+      "historicalLowQualifier": "upper-bound"
+    },
+    {
+      "id": "nvidia-rtx-2080-ti-22gb-mod",
+      "historicalLowCNY": 1700,
+      "historicalLowDate": "2026-03-26",
+      "historicalLowPeriod": "2026年3月魔改卡二手行情",
+      "historicalLowNote": "明确为2080 Ti 22G魔改版，取1700–1900元区间下限；改装质量及官方保修风险另计。",
+      "historicalLowSources": [
+        {
+          "label": "2026年个人AI爱好者显卡选购指南",
+          "url": "https://blog.51cto.com/u_16213690/14601515",
+          "kind": "二手行情",
+          "publishedAt": "2026-05-15",
+          "quotedPrice": "2080Ti 22G魔改1700–1900元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    },
+    {
+      "id": "nvidia-rtx-3080-20gb-mod",
+      "historicalLowCNY": 2500,
+      "historicalLowDate": "2025-12-16",
+      "historicalLowPeriod": "2025年12月社区二手行情",
+      "historicalLowNote": "标题及回复明确为3080 20G魔改2500元；属于扩容改装卡而非原装卡，不冒充普通维修卡成交。",
+      "historicalLowSources": [
+        {
+          "label": "1500元2080ti 22g、2500元3080 20g",
+          "url": "https://www.chiphell.com/thread-2765629-1-1.html",
+          "kind": "社区行情",
+          "publishedAt": "2025-12-16",
+          "quotedPrice": "2500元3080 20G"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-rtx-3060-laptop-12gb-desktop-mod",
+      "historicalLowCNY": 860,
+      "historicalLowDate": "2026-08-17",
+      "historicalLowPeriod": "2026年8月魔改卡成交记录转述",
+      "historicalLowNote": "媒体转述大量3060M 12G移动核心桌面改装卡成交价860元；无官方质保，不是原生桌面3060。",
+      "historicalLowSources": [
+        {
+          "label": "二手3060与4070 Ti Super新老倒挂",
+          "url": "https://post.smzdm.com/p/a03qoo98/",
+          "kind": "媒体成交转述",
+          "publishedAt": "2026-09-28",
+          "quotedPrice": "3060M魔改成交价860元"
+        }
+      ],
+      "historicalLowQualifier": "exact"
+    },
+    {
+      "id": "nvidia-rtx-3080-laptop-16gb-desktop-mod",
+      "historicalLowCNY": 1500,
+      "historicalLowDate": "2026-03-26",
+      "historicalLowPeriod": "2026年3月移动核心改装卡行情",
+      "historicalLowNote": "明确为3080M 16G桌面改装卡，综合表列1500–2200元并取下限；正文其他位置为1600–1800元，口径有差异。",
+      "historicalLowSources": [
+        {
+          "label": "2026年个人AI爱好者显卡选购指南",
+          "url": "https://blog.51cto.com/u_16213690/14601515",
+          "kind": "二手行情",
+          "publishedAt": "2026-05-15",
+          "quotedPrice": "3080m 16G综合表1500–2200元"
+        }
+      ],
+      "historicalLowQualifier": "range-low"
+    }
+  ]
+}

@@ -14,12 +14,12 @@
 - 多页面：硬件参数页、LLM 数据页、Agent 工具页、模型 × 工具与模型 × 硬件关联表共用一套静态发布方式。
 - 任意字段排序：点击表头或使用排序字段下拉框。
 - 全局搜索：型号、架构、显存、备注等字段都会参与搜索。
-- 字段筛选：可添加多个条件，支持文本包含和数值比较。
+- 字段筛选：可添加多个条件，支持文本包含和数值比较；硬件页支持“组内且、组间或”的比较组，并可用 `AND/且`、`OR/或` 文本规则编辑同一组条件。
 - 列设置：显示或隐藏任意字段。
 - 紧凑表格：所有表格默认使用紧凑模式，可切换的表格保留标准模式选项。
 - 价格更新：支持粘贴 JSON，或读取 `data/prices.json`。
 - 数据导入/导出：用 JSON 合并 GPU 数据，按 `id` 覆盖。
-- 本地持久化：导入和价格更新会保存到浏览器 `localStorage`。数据带种子版本号（`src/islands/FlatTable.ts` 的 `GPU_SEED_VERSION`），修改 `data/gpus.json` 种子数据后递增该值，旧缓存会被丢弃并重新加载最新种子。
+- 本地持久化：导入和价格更新会保存到浏览器 `localStorage`。数据带种子版本号（`src/islands/FlatTable.ts` 的 `GPU_SEED_VERSION`），修改 `data/gpus.json` 或史低价种子数据后递增该值，旧缓存会被丢弃并重新加载最新种子。
 
 ## 本地使用
 
@@ -79,7 +79,7 @@ npm run check
 
 ## 硬件算力数据核验
 
-硬件页的 `data/gpus.json` 当前包含 298 条记录。2026-12-07 快照中，83 条通过显式型号别名、显存和形态匹配到 [GetDeploying GPU 数据集](https://getdeploying.com/dataset/gpu-models)，另对 H100/H200、MI300A、Gaudi、Quadro GP100、部分 Intel Arc 等 16 条记录使用厂商规格页人工修正；DRIVE PG199 采用 TechPowerUp 与社区实机数据交叉核验。GetDeploying 数据按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用，具体规格来源和推算规则见 `scripts/sync-gpu-compute.mjs` 与 `REFERENCE_SOURCES.md`。
+硬件页的 `data/gpus.json` 当前包含 343 条记录。2026-12-07 快照中的 298 条记录里，83 条通过显式型号别名、显存和形态匹配到 [GetDeploying GPU 数据集](https://getdeploying.com/dataset/gpu-models)，另对 H100/H200、MI300A、Gaudi、Quadro GP100、部分 Intel Arc、Atlas 300I/300V 等 21 条记录使用厂商规格页人工修正；DRIVE PG199 采用 TechPowerUp 与社区实机数据交叉核验。2026-12-08 又从两篇低价 AI 硬件社区回答补入 39 条原厂型号、移动/扩容/解锁变体和整机平台，并新增 Atlas 300I（3000）、300V 与 300V Pro 48GB，按部件证据保留 300V Pro 24GB；社区变体保持未核验状态，不冒充原厂 SKU。2026-12-09 按官方资料补入 Tesla K20、昆仑芯 K100/K200。GetDeploying 数据按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用，具体规格来源和推算规则见 `scripts/sync-gpu-compute.mjs` 与 `REFERENCE_SOURCES.md`。
 
 在线拉取并写回硬件算力：
 
@@ -97,6 +97,8 @@ node scripts/sync-gpu-compute.mjs --offline --dry-run
 脚本只匹配置信度足够的型号，不会把未匹配项强行映射到相近产品。FP64、FP32、TF32、FP16、BF16、FP8、FP4 和 INT8 均区分稠密与结构化稀疏列；稠密列不含稀疏加速，FP16/BF16 使用 FP32 累加口径。页面符号约定：`×` 表示无原生硬件支持，`—` 表示厂商未公布或尚未核验，`≈` 表示按同架构或同源倍率推算。未知和不支持值不会作为 0 参与派生指标或数值筛选。
 
 硬件页另设「限制 / 屏蔽」与「屏蔽原型 / 上限」列，不使用高、中、低等模糊潜力评分。`hardwareLimits` 记录客观限制，`unlockPrototype` 记录同芯片或同板原型，`unlockCeiling` 说明不可混同的实际边界，`unlockSources` 同时接受厂商、同期媒体、规格数据库和社区文档，并以来源 `kind` 区分。首批覆盖 CMP 30/40/50/90/170HX 与 100HX-210；社区报告的解锁结果只写入 `unlockNotes`，不会改写原厂算力字段。
+
+「史低价」来自 `data/gpu-historical-lows.json`，目前收录 192 条有公开来源的记录。口径是已见公开记录的最低单卡/单颗买断价，不是绝对历史成交承诺：排除租赁、回收、配件、维修/坏卡、整机分摊和异型号，区间报价保留下限及证据限制；`≈` 表示约数，`<` 表示只有公开上限，不能把“不到 400”写成 399。不得直接用闲鱼最低标价；若项目现有价格快照低于社区历史记录，则取较低值，并在来源中明确标为项目快照。单元格悬停显示数值口径、价格时段、条件和全部来源，`—` 表示尚无可靠记录。
 
 厂商图标保存在 `public/icons/vendors/`，`src/lib/hardware-vendors.ts` 统一中英文别名、官网与图标；缺少图标的厂商使用文字占位，不再依赖远程 favicon。
 

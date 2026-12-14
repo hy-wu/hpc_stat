@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-10",
+  "updated": "2026-12-15",
   "note": "榜单元数据：论文/链接/题目构成/运行方式/自测难度。records 覆盖与成本统计由页面运行时从 benchmarks.json 计算。缺失字段表示未核实，不要随意编造。",
   "selfRunLevels": {
     "easy": "题集公开 + 判分简单，纯 API 即可",
@@ -1953,6 +1953,59 @@
       "aggregators": [
         "官方"
       ]
+    },
+    "openphysics": {
+      "venue": "arXiv 预印本",
+      "arxiv": "2612.18501",
+      "links": [
+        {
+          "label": "论文",
+          "url": "https://arxiv.org/abs/2612.18501"
+        },
+        {
+          "label": "官网/榜单",
+          "url": "https://openrsi.foundation/openrsi-physics/"
+        },
+        {
+          "label": "代码",
+          "url": "https://github.com/OpenRSI-Foundation/openphysics-bench"
+        },
+        {
+          "label": "任务数据（gated）",
+          "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench"
+        }
+      ],
+      "domain": "物理研究（开放问题）",
+      "itemSource": "物理研究任务（41 开放 + 9 复现）",
+      "numItems": "50 任务（Lite 20）",
+      "numItemsNum": 50,
+      "capabilities": "自主科研 · 开放物理问题 · 验证器判分",
+      "evalMode": "0-100 分（L0-L4 里程碑）；Full/Lite",
+      "runMode": "官方托管评测（6h/任务，8 CPU，30GB）",
+      "toolDeps": "Codex CLI / Claude Code / Antigravity CLI / Grok Build",
+      "envDeps": "官方私有环境（Harbor 任务包）",
+      "agentScope": "agent × 模型（20 配置）",
+      "selfRun": "hard",
+      "selfRunNote": "题集 gated 申请；代码与评测框架开源，需 6h/任务与多模型推理预算",
+      "aggregators": [
+        "官方"
+      ],
+      "otherInfo": "1,200 次运行；GPT-6.2 Astra 50.9 居首；35 项新科学结果；成本仅 3 个配置在正文披露",
+      "released": "2026",
+      "modalities": {
+        "text": 1,
+        "search": 3,
+        "code": 1,
+        "tools": 1,
+        "image": 0,
+        "pdf": 0,
+        "video": 0,
+        "audio": 0
+      },
+      "openOnly": false,
+      "refusalNote": "开放物理研究任务；官方未公布拒答口径",
+      "refusal": "未公布",
+      "listUpdated": "2026-12-11"
     }
   }
 }

@@ -10,6 +10,8 @@ export interface FilterRule {
   value: string;
 }
 
+export type FilterRuleGroup = FilterRule[];
+
 export type SortDirection = "asc" | "desc";
 
 /** Operator options for rule UI dropdowns. */

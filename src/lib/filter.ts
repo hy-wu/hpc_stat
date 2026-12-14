@@ -5,7 +5,7 @@
  * behavioral differences explicit via RuleEngineOptions.
  */
 import type { FieldDef } from "../types/fields";
-import type { FilterRule, RuleOp } from "../types/common";
+import type { FilterRule, FilterRuleGroup, RuleOp } from "../types/common";
 import { getNestedValue } from "./format";
 
 export interface RuleEngineOptions {
@@ -37,44 +37,65 @@ export function matchesRules<T>(
   fields: FieldDef[],
   opts: RuleEngineOptions,
 ): boolean {
+  return rules.every((rule) => matchesRule(row, rule, fields, opts));
+}
+
+/** Test OR between groups and AND within each group. */
+export function matchesRuleGroups<T>(
+  row: T,
+  groups: FilterRuleGroup[],
+  fields: FieldDef[],
+  opts: RuleEngineOptions,
+): boolean {
+  const activeGroups = groups
+    .map((group) => group.filter((rule) => rule.value.trim()))
+    .filter((group) => group.length > 0);
+  if (!activeGroups.length) return true;
+  return activeGroups.some((group) => group.every((rule) => matchesRule(row, rule, fields, opts)));
+}
+
+function matchesRule<T>(
+  row: T,
+  rule: FilterRule,
+  fields: FieldDef[],
+  opts: RuleEngineOptions,
+): boolean {
   const get = opts.getValue ?? getNestedValue;
-  return rules.every((rule) => {
-    const field = fields.find((f) => f.key === rule.field);
-    const actual = get(row, rule.field);
-    const expected = rule.value;
-    if (!expected) return true;
+  const field = fields.find((f) => f.key === rule.field);
+  const actual = get(row, rule.field);
+  const expected = rule.value;
+  if (!expected) return true;
 
-    if (field?.type === "number") {
-      if (actual == null || actual === "") {
-        return opts.invalidNumberBehavior === "pass";
-      }
-      const left = Number(actual);
-      const right = Number(expected);
-      if (!Number.isFinite(left) || !Number.isFinite(right)) {
-        return opts.invalidNumberBehavior === "pass";
-      }
-      return evalNumericOp(rule.op, left, right);
+  if (field?.type === "number") {
+    if (actual == null || actual === "") {
+      return opts.invalidNumberBehavior === "pass";
     }
-
-    if (opts.booleanSupport && field?.type === "boolean") {
-      const left = Boolean(actual);
-      const normalized = expected.trim().toLowerCase();
-      const right = ["true", "1", "yes", "y", "是", "支持"].includes(normalized);
-      if (rule.op === "=") return left === right;
-      if (rule.op === "!=") return left !== right;
-      return false;
+    const left = Number(actual);
+    const right = Number(expected);
+    if (!Number.isFinite(left) || !Number.isFinite(right)) {
+      return opts.invalidNumberBehavior === "pass";
     }
+    return evalNumericOp(rule.op, left, right);
+  }
 
-    const left = String(actual ?? "").toLowerCase();
-    const right = expected.toLowerCase();
+  if (opts.booleanSupport && field?.type === "boolean") {
+    const left = Boolean(actual);
+    const normalized = expected.trim().toLowerCase();
+    const right = ["true", "1", "yes", "y", "是", "支持"].includes(normalized);
     if (rule.op === "=") return left === right;
-    if (rule.op === "!=") {
-      return opts.notEqualsSemantics === "not-contains"
-        ? !left.includes(right)
-        : left !== right;
-    }
-    return left.includes(right);
-  });
+    if (rule.op === "!=") return left !== right;
+    return false;
+  }
+
+  const left = String(actual ?? "").toLowerCase();
+  const right = expected.toLowerCase();
+  if (rule.op === "=") return left === right;
+  if (rule.op === "!=") {
+    return opts.notEqualsSemantics === "not-contains"
+      ? !left.includes(right)
+      : left !== right;
+  }
+  return left.includes(right);
 }
 
 function evalNumericOp(op: RuleOp, left: number, right: number): boolean {
